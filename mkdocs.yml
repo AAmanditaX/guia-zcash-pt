@@ -1,8 +1,9 @@
 site_name: Guia Zcash PT
-site_description: Um guia em português do Brasil para entender Zcash e privacidade financeira, sem jargão.
-# Depois de publicar, troque pelos seus dados reais:
-# site_url: https://SEU-USUARIO.github.io/guia-zcash-pt/
-# repo_url: https://github.com/SEU-USUARIO/guia-zcash-pt
+site_description: Um guia em português para entender a Zcash e a privacidade financeira, sem jargão.
+site_url: https://aamanditax.github.io/guia-zcash-pt/
+repo_url: https://github.com/AAmanditaX/guia-zcash-pt
+repo_name: AAmanditaX/guia-zcash-pt
+edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -25,6 +26,7 @@ theme:
     - search.suggest
     - search.highlight
     - content.tooltips
+    - content.action.edit
 
 plugins:
   - search:
@@ -32,10 +34,12 @@ plugins:
 
 markdown_extensions:
   - admonition
+  - def_list
   - pymdownx.details
   - pymdownx.superfences
   - abbr
   - attr_list
+  - tables
   - toc:
       permalink: true
 
@@ -43,10 +47,10 @@ nav:
   - Início: index.md
   - "Trilha 1 · Por que privacidade":
       - "1. Por que a privacidade financeira importa": trilha-1/01-por-que-privacidade.md
-      - "2. Blockchain sem jargão": trilha-1/02-blockchain-sem-jargao.md
-      - "3. Bitcoin é privado?": trilha-1/03-bitcoin-e-privado.md
-  - "Trilha 2 · Conhecendo o Zcash":
-      - "4. O que é Zcash e de onde veio": trilha-2/04-o-que-e-zcash.md
+      - "2. A blockchain sem jargão": trilha-1/02-blockchain-sem-jargao.md
+      - "3. O Bitcoin é privado?": trilha-1/03-bitcoin-e-privado.md
+  - "Trilha 2 · Conhecendo a Zcash":
+      - "4. O que é a Zcash e de onde veio": trilha-2/04-o-que-e-zcash.md
       - "5. Endereços transparentes e blindados": trilha-2/05-enderecos.md
       - "6. Como a privacidade funciona": trilha-2/06-como-funciona.md
   - "Trilha 3 · Na prática":
