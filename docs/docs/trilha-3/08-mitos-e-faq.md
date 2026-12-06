@@ -30,7 +30,7 @@ Ela tem uma relação de parentesco: foi construída a partir do código do Bitc
 
 ## Dá para mostrar uma transação privada a alguém, se eu quiser?
 
-Dá. Quem tem uma carteira blindada pode usar uma **chave de visualização** (há dois tipos, de entrada e completa, como vimos na [página 5](../trilha-2/05-enderecos.md)) para permitir que outra pessoa **veja** determinadas transações, **sem poder gastar o dinheiro**. A privacidade, portanto, não impede a transparência quando você a escolhe. Você decide quem vê o quê.
+Dá. Quem tem uma carteira blindada pode usar uma **chave de visualização** (há dois tipos, de entrada e completa, como vimos na [página 5](../trilha-2/05-enderecos.md)) para permitir que outra pessoa **veja** determinadas transações, **sem poder gastar o dinheiro**. A privacidade, portanto, não impede a transparência quando você a escolhe. Você decide quem vê o quê. Veja os cuidados na [página 13](../trilha-5/13-chaves-de-visualizacao.md).
 
 ## E se eu perder a minha frase-semente?
 

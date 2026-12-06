@@ -93,7 +93,7 @@ Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só de
 
 ---
 
-**Anterior:** [10. Como obter ZEC](../trilha-3/10-como-obter-zec.md) · **Voltar ao** [início](../index.md)
+**Anterior:** [10. Como obter ZEC](../trilha-3/10-como-obter-zec.md) · **Próxima:** [12. Pools: onde o dinheiro fica](../trilha-5/12-pools.md)
 
 ## Fontes
 

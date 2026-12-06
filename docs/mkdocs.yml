@@ -60,5 +60,8 @@ nav:
       - "10. Como obter ZEC": trilha-3/10-como-obter-zec.md
   - "Trilha 4 · O ecossistema":
       - "11. Quem cuida da Zcash": trilha-4/11-quem-cuida-da-zcash.md
+  - "Trilha 5 · Aprofundando":
+      - "12. Pools: onde o dinheiro fica": trilha-5/12-pools.md
+      - "13. Chaves de visualização": trilha-5/13-chaves-de-visualizacao.md
   - Glossário: glossario.md
   - Sobre este guia: sobre.md

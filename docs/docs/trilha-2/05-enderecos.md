@@ -48,7 +48,7 @@ Quando se envia valores para um endereço blindado, é possível anexar um **mem
 
 Privacidade não significa que ninguém jamais possa ver nada. Quem tem uma carteira blindada também pode gerar uma **chave de visualização**, que dá a outra pessoa o direito de **ver** as transações daquela carteira, **sem poder gastar o dinheiro**. Existem dois tipos: a chave de **entrada**, que mostra apenas o que entra, e a chave **completa**, que mostra o que entra e o que sai.
 
-É como entregar a alguém de confiança uma cópia da chave da janela, e não a do cofre: ela pode olhar lá dentro, mas não pode mexer em nada. Assim, você decide **quem vê o quê**.
+É como entregar a alguém de confiança uma cópia da chave da janela, e não a do cofre: ela pode olhar lá dentro, mas não pode mexer em nada. Assim, você decide **quem vê o quê**. Mais detalhes e cuidados na [página 13](../trilha-5/13-chaves-de-visualizacao.md).
 
 ## Um endereço só, vários tipos
 

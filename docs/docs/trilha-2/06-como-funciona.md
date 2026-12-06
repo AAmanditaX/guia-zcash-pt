@@ -56,7 +56,7 @@ Os primeiros zk-SNARKs, como os usados no lançamento da Zcash em 2016, precisav
 Em 2019, Sean Bowe, Jack Grigg e Daira Hopwood publicaram o **Halo**, uma forma de gerar provas de conhecimento zero **sem precisar dessa configuração inicial**. A pool Orchard, lançada em 2022, usa o Halo 2, uma evolução dessa técnica. É um avanço importante, porque reduz a confiança necessária no sistema.
 
 !!! info "Atualização de 2026: a pool Ironwood"
-    Em maio de 2026, uma auditoria encontrou uma falha no circuito de provas da Orchard. Os desenvolvedores corrigiram o problema e informaram que não havia evidência de que fundos de usuários tivessem sido afetados. Em **28 de julho de 2026**, a atualização **Ironwood** criou uma nova pool blindada, que usa o circuito corrigido e conta com verificação formal e auditorias independentes. A Orchard passou a aceitar apenas **saídas**: quem tinha saldo nela pode movê-lo para a Ironwood, passando pelo mecanismo de controle (o *turnstile*) que a Zcash já usava para esse tipo de migração.
+    Em maio de 2026, uma auditoria encontrou uma falha no circuito de provas da Orchard. Os desenvolvedores corrigiram o problema e informaram que não havia evidência de que fundos de usuários tivessem sido afetados. Em **28 de julho de 2026**, a atualização **Ironwood** criou uma nova pool blindada, que usa o circuito corrigido e conta com verificação formal e auditorias independentes. A Orchard passou a aceitar apenas **saídas**: quem tinha saldo nela pode movê-lo para a Ironwood, passando pelo mecanismo de controle (o *turnstile*) que a Zcash já usava para esse tipo de migração. A [página 12](../trilha-5/12-pools.md) explica as pools e a catraca.
 
 ## O que a criptografia protege, e o que ela não protege
 

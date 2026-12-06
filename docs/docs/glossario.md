@@ -42,7 +42,7 @@ Memorando
 :   Mensagem de texto curta, de até 512 bytes, que pode acompanhar uma transação para um endereço blindado. Fica protegida por criptografia e só pode ser lida por quem envia, por quem recebe e por quem tiver uma chave de visualização.
 
 Chave de visualização (*viewing key*)
-:   Chave que permite a quem a recebe *ver* transações de uma carteira blindada, sem poder gastar o dinheiro. Existem dois tipos: a chave de **entrada**, que mostra apenas o que entra, e a chave **completa**, que mostra o que entra e o que sai. Serve para compartilhar informações de forma seletiva, por exemplo com uma pessoa de confiança.
+:   Chave que permite a quem a recebe *ver* transações de uma carteira blindada, sem poder gastar o dinheiro. Existem dois tipos: a chave de **entrada**, que mostra apenas o que entra, e a chave **completa**, que mostra o que entra e o que sai. Serve para compartilhar informações de forma seletiva, por exemplo com uma pessoa de confiança. Veja a [página 13](trilha-5/13-chaves-de-visualizacao.md).
 
 ## Privacidade e criptografia
 
@@ -101,3 +101,12 @@ Carteira de hardware
 
 Assinatura múltipla (*multisig*)
 :   Forma de proteger uma conta em que a movimentação exige a aprovação de mais de uma chave. Algumas carteiras de Zcash oferecem isso.
+
+Catraca (*turnstile*)
+:   Regra da rede segundo a qual uma pool blindada só pode pagar o que já entrou nela. Limita o estrago caso uma pool tenha uma falha.
+
+Chave de gasto
+:   Chave que permite movimentar o dinheiro de uma conta. É derivada da frase-semente e nunca deve ser compartilhada.
+
+Divulgação seletiva
+:   Possibilidade de mostrar partes das suas transações a quem você escolher, por exemplo com uma chave de visualização, sem abrir mão da privacidade diante do público.
