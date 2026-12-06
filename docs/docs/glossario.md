@@ -92,3 +92,12 @@ Corretora (*exchange*)
 
 Troca (*swap*)
 :   Conversão de uma criptomoeda em outra, feita por um serviço ou dentro de uma carteira.
+
+Código aberto
+:   Software cujo código pode ser lido, examinado e verificado por qualquer pessoa. Não significa, por si só, que ele seja seguro, mas permite a conferência.
+
+Carteira de hardware
+:   Aparelho dedicado que guarda as suas chaves fora do computador e do celular. Para movimentar o dinheiro, é preciso confirmar no próprio aparelho.
+
+Assinatura múltipla (*multisig*)
+:   Forma de proteger uma conta em que a movimentação exige a aprovação de mais de uma chave. Algumas carteiras de Zcash oferecem isso.
