@@ -37,6 +37,9 @@ markdown_extensions:
   - def_list
   - pymdownx.details
   - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: docs/assets/diagramas
+      check_paths: true
   - abbr
   - attr_list
   - tables
@@ -65,4 +68,5 @@ nav:
       - "12. Pools: onde o dinheiro fica": trilha-5/12-pools.md
       - "13. Chaves de visualização": trilha-5/13-chaves-de-visualizacao.md
   - Glossário: glossario.md
+  - Galeria de diagramas: galeria.md
   - Sobre este guia: sobre.md

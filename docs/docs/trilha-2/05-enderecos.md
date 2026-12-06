@@ -29,6 +29,11 @@ O que a blockchain deixa à vista depende do tipo de endereço de quem envia e d
 | **Blindado → transparente** (chamado de "desblindar") | O valor e o endereço transparente de quem recebe ficam visíveis |
 | **Blindado → blindado** | Quem enviou, quem recebeu e o valor ficam protegidos |
 
+<figure style="margin:1.5em 0">
+--8<-- "quem-ve-o-que.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: o que fica à vista conforme o tipo de endereço de quem envia e de quem recebe.</figcaption>
+</figure>
+
 Em todos os casos, a **taxa** da transação aparece, e o fato de que ela aconteceu continua registrado. O que muda é o que o caderno da praça deixa ler sobre as pessoas envolvidas.
 
 !!! tip "Para guardar"

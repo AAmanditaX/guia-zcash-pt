@@ -18,6 +18,11 @@ Cada sala fechada foi construída em uma época, com a técnica disponível naqu
 
 ## As pools da Zcash
 
+<figure style="margin:1.5em 0">
+--8<-- "pools.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: as pools da Zcash e a situação de cada uma em dezembro de 2026.</figcaption>
+</figure>
+
 Segundo uma análise publicada em novembro de 2026, estas são as pools que existiram e a situação de cada uma:
 
 | Pool | Surgiu em | Sistema de provas | Situação em novembro de 2026 |
