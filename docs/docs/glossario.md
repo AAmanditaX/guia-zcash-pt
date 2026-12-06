@@ -60,3 +60,35 @@ Carimbo de gasto (*nullifier*, anulador)
 
 Halo
 :   Técnica de provas de conhecimento zero que dispensa a cerimônia de configuração inicial exigida pelos primeiros zk-SNARKs.
+
+## Ecossistema e governança
+
+Pool (pool blindada)
+:   Conjunto de valores guardados com a mesma tecnologia de privacidade. A Zcash teve várias ao longo do tempo (Sprout, Sapling, Orchard) e, desde julho de 2026, tem também a Ironwood.
+
+Ironwood
+:   Pool blindada criada pela atualização NU6.3, em 28 de julho de 2026, que usa o circuito de provas corrigido. A pool anterior, a Orchard, passou a aceitar apenas saídas.
+
+Atualização de rede (NU)
+:   Mudança nas regras da Zcash que passa a valer em um momento combinado, depois que as equipes publicam o software novo e as pessoas que operam a rede o instalam. A sigla vem de *Network Upgrade*, como em NU6.3 e NU7.
+
+ZIP
+:   *Zcash Improvement Proposal*, proposta de melhoria da Zcash. É um documento público em que qualquer pessoa pode sugerir uma mudança, que é discutida abertamente.
+
+Recompensa de bloco
+:   Moedas novas que a rede cria a cada bloco. Uma parte vai para quem minera, e outra parte financia o desenvolvimento da Zcash.
+
+Zcash Community Grants (ZCG)
+:   Comitê que escolhe e financia equipes independentes que trabalham em desenvolvimento e outros projetos de interesse público da Zcash.
+
+Coinholder
+:   Pessoa que tem ZEC. Na Zcash, os coinholders participam de votações sobre o uso de parte do fundo de desenvolvimento.
+
+Fundo controlado por coinholders
+:   Parcela de 12% da recompensa de bloco que, desde novembro de 2025, só pode ser usada conforme o voto de quem tem ZEC.
+
+Corretora (*exchange*)
+:   Serviço onde se deposita dinheiro para comprar e vender criptomoedas. Enquanto a moeda está na corretora, quem controla as chaves é a corretora.
+
+Troca (*swap*)
+:   Conversão de uma criptomoeda em outra, feita por um serviço ou dentro de uma carteira.

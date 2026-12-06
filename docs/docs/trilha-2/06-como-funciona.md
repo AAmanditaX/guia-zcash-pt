@@ -3,7 +3,7 @@
 !!! question "A pergunta desta página"
     Como é possível provar que uma transação é válida sem mostrar os detalhes dela?
 
-*Tempo de leitura: 8 minutos · Última revisão: novembro de 2026*
+*Tempo de leitura: 8 minutos · Última revisão: dezembro de 2026*
 
 ## O problema da carta lacrada
 
@@ -53,7 +53,10 @@ Em resumo, a rede confere três coisas sem abrir o envelope:
 
 Os primeiros zk-SNARKs, como os usados no lançamento da Zcash em 2016, precisavam de uma etapa inicial chamada **cerimônia de configuração**, em que participantes geravam parâmetros que o sistema usaria depois. Ela reuniu várias pessoas, justamente para reduzir a necessidade de confiar em uma só.
 
-Em 2019, Sean Bowe, Jack Grigg e Daira Hopwood publicaram o **Halo**, uma forma de gerar provas de conhecimento zero **sem precisar dessa configuração inicial**. A pool Orchard, ativa desde 2022, usa o Halo 2, uma evolução dessa técnica. É um avanço importante, porque reduz a confiança necessária no sistema.
+Em 2019, Sean Bowe, Jack Grigg e Daira Hopwood publicaram o **Halo**, uma forma de gerar provas de conhecimento zero **sem precisar dessa configuração inicial**. A pool Orchard, lançada em 2022, usa o Halo 2, uma evolução dessa técnica. É um avanço importante, porque reduz a confiança necessária no sistema.
+
+!!! info "Atualização de 2026: a pool Ironwood"
+    Em maio de 2026, uma auditoria encontrou uma falha no circuito de provas da Orchard. Os desenvolvedores corrigiram o problema e informaram que não havia evidência de que fundos de usuários tivessem sido afetados. Em **28 de julho de 2026**, a atualização **Ironwood** criou uma nova pool blindada, que usa o circuito corrigido e conta com verificação formal e auditorias independentes. A Orchard passou a aceitar apenas **saídas**: quem tinha saldo nela pode movê-lo para a Ironwood, passando pelo mecanismo de controle (o *turnstile*) que a Zcash já usava para esse tipo de migração.
 
 ## O que a criptografia protege, e o que ela não protege
 
@@ -81,3 +84,5 @@ Já temos a base para entender o que é a Zcash e como ela funciona. Na próxima
 - Sean Bowe, Jack Grigg e Daira Hopwood, [*Recursive Proof Composition without a Trusted Setup*](https://eprint.iacr.org/2019/1021) (2019): o Halo.
 - Eli Ben-Sasson e outros, [*Zerocash: Decentralized Anonymous Payments from Bitcoin*](https://eprint.iacr.org/2014/349) (2014): o desenho de pagamentos privados em que a Zcash se baseia.
 - [Zcash (Wikipedia)](https://en.wikipedia.org/wiki/Zcash): fonte complementar para a cerimônia de lançamento.
+- [Zcash activates Ironwood upgrade (The Block, em inglês)](https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934): ativação da Ironwood e restrição da Orchard.
+- [Zcash Ironwood and the Orchard bug (Cointelegraph, em inglês)](https://cointelegraph.com/news/zcash-ironwood-shielded-pool-orchard-bug): descoberta da falha e ausência de evidência de impacto nos fundos.

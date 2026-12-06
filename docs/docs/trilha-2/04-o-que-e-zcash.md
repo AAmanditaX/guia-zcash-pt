@@ -3,7 +3,7 @@
 !!! question "A pergunta desta página"
     O que é a Zcash, quem a criou e qual problema ela quer resolver?
 
-*Tempo de leitura: 6 minutos · Última revisão: novembro de 2026*
+*Tempo de leitura: 6 minutos · Última revisão: dezembro de 2026*
 
 ## Voltando ao caderno da praça
 
@@ -38,9 +38,9 @@ Do ponto de vista técnico, a Zcash foi construída a partir do código do Bitco
 
 ## Quem cuida da Zcash hoje
 
-A Zcash é um projeto de **código aberto**: qualquer pessoa pode ler o código, e não existe um único dono. Ao longo dos anos, diferentes organizações e equipes de desenvolvedores participaram do projeto, e esse cenário muda com o tempo.
+A Zcash é um projeto de **código aberto**: qualquer pessoa pode ler o código, e não existe um único dono. Ao longo dos anos, diferentes organizações e equipes participaram do projeto, e esse cenário mudou bastante em 2026.
 
-Por isso, em vez de listar nomes que podem estar desatualizados, recomendamos consultar o [site oficial da Zcash](https://z.cash) para saber quem mantém o quê no momento.
+Como o assunto é grande e se atualiza com frequência, ele tem página própria: [11. Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md).
 
 ## E agora?
 

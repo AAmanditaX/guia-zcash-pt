@@ -3,7 +3,7 @@
 !!! question "A pergunta desta página"
     Quais são as dúvidas mais comuns sobre a Zcash, e o que há de verdade em cada uma?
 
-*Tempo de leitura: 7 minutos · Última revisão: novembro de 2026*
+*Tempo de leitura: 7 minutos · Última revisão: dezembro de 2026*
 
 ## A Zcash é anônima?
 
@@ -38,7 +38,7 @@ Não há como recuperá-la. Não existe uma central, um suporte ou uma empresa q
 
 ## Quem controla a Zcash?
 
-Ninguém sozinho. É um projeto de **código aberto**, mantido por diferentes organizações e pela comunidade. Como vimos na [página 4](../trilha-2/04-o-que-e-zcash.md), esse cenário muda com o tempo, e o acervo do guia vai tratar do assunto em detalhes mais adiante.
+Ninguém sozinho. É um projeto de **código aberto**, mantido por diferentes organizações e pela comunidade. Quem faz o quê, quem financia e como as decisões são tomadas está na [página 11](../trilha-4/11-quem-cuida-da-zcash.md).
 
 ## Preciso saber programação para usar a Zcash?
 
@@ -46,7 +46,7 @@ Não. Uma carteira como as que vimos na [página 7](07-carteira.md) funciona com
 
 ## Como se obtém ZEC?
 
-Existem diferentes caminhos, e eles variam conforme o lugar e o momento. Esse assunto será tratado em uma página própria mais adiante.
+Existem diferentes caminhos, e eles variam conforme o lugar e o momento: pela corretora ou pela troca dentro da própria carteira. Veja o passo a passo na [página 10](10-como-obter-zec.md).
 
 ## É permitido usar a Zcash?
 

@@ -58,7 +58,7 @@ Segurança não é paranoia, é hábito. Com poucos cuidados repetidos, como gua
 
 ---
 
-**Anterior:** [8. Mitos e perguntas frequentes](08-mitos-e-faq.md) · **Voltar ao** [início](../index.md)
+**Anterior:** [8. Mitos e perguntas frequentes](08-mitos-e-faq.md) · **Próxima:** [10. Como obter ZEC](10-como-obter-zec.md)
 
 ## Fontes
 
