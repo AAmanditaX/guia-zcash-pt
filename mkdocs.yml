@@ -1,0 +1,72 @@
+site_name: Guia Zcash PT
+site_description: Um guia em português para entender a Zcash e a privacidade financeira, sem jargão.
+site_url: https://aamanditax.github.io/guia-zcash-pt/
+repo_url: https://github.com/AAmanditaX/guia-zcash-pt
+repo_name: AAmanditaX/guia-zcash-pt
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tooltips
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - def_list
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: docs/assets/diagramas
+      check_paths: true
+  - abbr
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Início: index.md
+  - "Trilha 1 · Por que privacidade":
+      - "1. Por que a privacidade financeira importa": trilha-1/01-por-que-privacidade.md
+      - "2. A blockchain sem jargão": trilha-1/02-blockchain-sem-jargao.md
+      - "3. O Bitcoin é privado?": trilha-1/03-bitcoin-e-privado.md
+  - "Trilha 2 · Conhecendo a Zcash":
+      - "4. O que é a Zcash e de onde veio": trilha-2/04-o-que-e-zcash.md
+      - "5. Endereços transparentes e blindados": trilha-2/05-enderecos.md
+      - "6. Como a privacidade funciona": trilha-2/06-como-funciona.md
+  - "Trilha 3 · Na prática":
+      - "7. Carteira, passo a passo": trilha-3/07-carteira.md
+      - "8. Mitos e perguntas frequentes": trilha-3/08-mitos-e-faq.md
+      - "9. Segurança e golpes": trilha-3/09-seguranca.md
+      - "10. Como obter ZEC": trilha-3/10-como-obter-zec.md
+  - "Trilha 4 · O ecossistema":
+      - "11. Quem cuida da Zcash": trilha-4/11-quem-cuida-da-zcash.md
+      - "14. Onde acompanhar a Zcash": trilha-4/14-onde-acompanhar.md
+  - "Trilha 5 · Aprofundando":
+      - "12. Pools: onde o dinheiro fica": trilha-5/12-pools.md
+      - "13. Chaves de visualização": trilha-5/13-chaves-de-visualizacao.md
+  - Glossário: glossario.md
+  - Galeria de diagramas: galeria.md
+  - Sobre este guia: sobre.md
