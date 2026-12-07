@@ -1,4 +1,4 @@
-<svg viewBox="0 0 760 320" width="100%" role="img" aria-labelledby="pools-t pools-d" xmlns="http://www.w3.org/2000/svg" style="max-width:760px;height:auto;display:block;margin:0 auto">
+<svg viewBox="0 0 760 320" width="100%" role="img" aria-labelledby="pools-t pools-d" xmlns="http://www.w3.org/2000/svg" style="height:auto;display:block;margin:0 auto">
 <title id="pools-t">Diagrama das pools da Zcash</title>
 <desc id="pools-d">Cinco compartimentos lado a lado: transparente (ativa), Sprout (fechada), Sapling (ativa), Orchard (só saída) e Ironwood (ativa). Uma seta mostra a migração da Orchard para a Ironwood. Uma faixa lembra a regra da catraca: cada pool blindada só paga o que já entrou nela.</desc>
 <text x="380" y="22" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">As pools da Zcash em dezembro de 2026</text>

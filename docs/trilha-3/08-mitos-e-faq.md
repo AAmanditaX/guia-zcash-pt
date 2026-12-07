@@ -58,6 +58,5 @@ As regras sobre criptoativos variam de lugar para lugar e mudam com o tempo. Est
 
 ## Fontes
 
-- [Zcash FAQ (ZecHub)](https://zechub.wiki/glossary-and-faqs/faq): privacidade em transações blindadas e seus limites.
 - [Zcash Basics (documentação)](https://zcash.readthedocs.io/en/latest/rtd_pages/basics.html): privacidade opcional e chave de visualização.
 - [Zcash (Wikipedia)](https://en.wikipedia.org/wiki/Zcash): relação com o código do Bitcoin e limite de moedas.

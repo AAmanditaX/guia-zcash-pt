@@ -82,14 +82,13 @@ Não há uma central de decisões. Existem alguns mecanismos que se complementam
 
 Em novembro de 2026, coinholders e painéis da comunidade votaram o futuro dos 8% que hoje vão para a ZCG. Entre as opções, a que reuniu maior apoio entre os coinholders foi redirecionar essa parcela para um novo cofre, chamado **Future Dev and Legal Defense Fund**. Os grupos organizadores chamaram o resultado de "consenso aproximado". **Ainda não é uma decisão final**: para valer, ela depende de uma atualização de rede (chamada NU 7.1) e de uma proposta futura que defina como o dinheiro do cofre poderá ser usado.
 
-Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só depois o software é atualizado.
+Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só depois o software é atualizado. A [página 15](../trilha-6/15-governanca-e-votacoes.md) explica esse caminho em detalhe.
 
 ## Onde acompanhar
 
 - A página [14. Onde acompanhar a Zcash](14-onde-acompanhar.md) reúne os canais e apresenta o **OpenZcash**, um painel de código aberto da comunidade sobre financiamento, governança e ecossistema.
 - [Fórum da Comunidade Zcash](https://forum.zcashcommunity.com): onde as propostas e os debates acontecem.
 - [Repositório das ZIPs](https://zips.z.cash): as propostas oficiais e o seu andamento.
-- [ZecHub](https://zechub.wiki/zcash-organizations/zcash-community-grants): material de apoio sobre as organizações e o ZCG, em inglês.
 - [Informações da rede (z.cash)](https://z.cash/network/): visão geral do financiamento e das organizações.
 
 ---
@@ -110,8 +109,9 @@ Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só de
 - [What is Zcash? (Chainstack, em inglês)](https://chainstack.com/what-is-zcash/): organizações que mantêm a Zcash em 2026 e linha do tempo da Ironwood e da NU7.
 - [What is Zcash? (whatiszcash.com, em inglês)](https://whatiszcash.com/): divisão da recompensa de bloco ao longo do tempo.
 - [Network Information (z.cash)](https://z.cash/network/): fundo de desenvolvimento, cofre (*lockbox*) e organizações.
-- [Zcash Community Grants (ZecHub, em inglês)](https://zechub.wiki/zcash-organizations/zcash-community-grants): papel da ZCG, administração pela FPF e fatia de 8%.
-- [Coinholder-directed retroactive grants (ZecHub, em inglês)](https://zechub.wiki/zcash-organizations/coinholder-directed-retroactive-grants): como o fundo controlado por coinholders funciona.
+- [NU6.1: Coinholder-Directed Retroactive Grants Program (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/nu6-1-coinholder-directed-retroactive-grants-program/51713): fatias de 8% (ZCG) e 12% (fundo dos coinholders) da ZIP 1016.
+- [Zcash (Blockworks Token Transparency, em inglês)](https://blockworks.com/token-transparency/filing/zcash): a FPF recebe e administra os 8% da ZCG.
+- [ZIP 1016: Community and Coinholder Funding Model (espelho, em inglês)](https://zcash-zips-qedit.netlify.app/zip-1016): como o fundo controlado por coinholders funciona.
 - [Zcash coinholders vote to cut off ZCG: now what? (Bankless, em inglês)](https://www.bankless.com/read/zcash-coinholders-vote-to-cut-off-zcg-now-what): resultado da votação de novembro de 2026 e próximos passos.
 - [Zcash holders back 25-second blocks in NU7 vote (crypto.news, em inglês)](https://crypto.news/zcash-holders-back-25-second-blocks-in-nu7-vote/): cadeia de votação criada pela Valar Group.
 - [Zcash activates Ironwood upgrade (The Block, em inglês)](https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934): ativação da Ironwood e organizações envolvidas.

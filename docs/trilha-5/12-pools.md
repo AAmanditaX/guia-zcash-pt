@@ -18,7 +18,7 @@ Cada sala fechada foi construída em uma época, com a técnica disponível naqu
 
 ## As pools da Zcash
 
-<figure style="margin:1.5em 0">
+<figure style="margin:1.5em 0;width:100%">
 --8<-- "pools.svg"
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: as pools da Zcash e a situação de cada uma em dezembro de 2026.</figcaption>
 </figure>

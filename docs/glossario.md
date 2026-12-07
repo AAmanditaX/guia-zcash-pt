@@ -90,6 +90,21 @@ Coinholder
 Fundo controlado por coinholders
 :   Parcela de 12% da recompensa de bloco que, desde novembro de 2025, só pode ser usada conforme o voto de quem tem ZEC.
 
+ZCAP
+:   *Zcash Community Advisory Panel*, painel consultivo de pessoas da comunidade, organizado pela Zcash Foundation. Dá opiniões em votações e elege parte do comitê da ZCG. Veja a [página 15](trilha-6/15-governanca-e-votacoes.md).
+
+Votação consultiva
+:   Consulta que mede o apoio da comunidade a uma ideia, sem alterar as regras da rede por si só. Para valer, a mudança precisa de uma ZIP e de uma atualização de rede.
+
+*Snapshot* (foto do saldo)
+:   Registro dos saldos em um momento anunciado, usado para saber quem pode votar numa consulta de coinholders e com que peso.
+
+Cofre (*lockbox*)
+:   Fundo em que parte da recompensa de bloco fica guardada, sem poder ser gasta até que regras definidas permitam.
+
+Divisão da recompensa (*halving*)
+:   Momento programado em que a recompensa de bloco cai pela metade. O próximo da Zcash está previsto para cerca de novembro de 2028.
+
 Corretora (*exchange*)
 :   Serviço onde se deposita dinheiro para comprar e vender criptomoedas. Enquanto a moeda está na corretora, quem controla as chaves é a corretora.
 

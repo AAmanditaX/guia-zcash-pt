@@ -22,7 +22,7 @@ Pense na sua carteira como uma casa:
 
 Na Zcash atual, há dois tipos principais, e eles formam uma escada: cada degrau mostra menos do que o de cima.
 
-<figure style="margin:1.5em 0">
+<figure style="margin:1.5em 0;width:100%">
 --8<-- "escada-chaves.svg"
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: a escada das chaves. Cada degrau mostra menos do que o de cima.</figcaption>
 </figure>
@@ -58,8 +58,7 @@ Por isso, compartilhe chaves de visualização **só com quem você confia** e *
 Isso depende da carteira. Nem todas permitem **exportar** uma chave de visualização, e nem todas permitem **importá-la** para acompanhar uma conta sem poder gastar (a chamada conta "somente visualização"). Alguns exemplos:
 
 - **Zodl:** a versão 3.15.0, para iOS e Android, passou a permitir **exportar** a chave de visualização pelas Configurações avançadas, em texto ou em código QR.
-- **Zkool:** aparece, na documentação da comunidade, como uma carteira que aceita **importar** esse tipo de chave.
-- **Zallet:** aparece, na mesma documentação, como uma que permite **exportar**.
+- **Zkool:** a documentação do projeto diz que ela aceita chaves de visualização completas unificadas, ou seja, permite **importar** uma conta para acompanhá-la.
 
 Confira sempre no site oficial da sua carteira, porque a lista muda.
 
@@ -79,7 +78,7 @@ O caminho antigo, pelos comandos do zcashd, deixou de funcionar com o fim do sup
 ## Fontes
 
 - [ZIP 316: Unified Addresses and Unified Viewing Keys (zips.z.cash, em inglês)](https://zips.z.cash/zip-0316): definição das chaves de visualização unificadas completa e de entrada, as pools que elas cobrem e a situação das revisões.
-- [Viewing Keys (ZecHub, em inglês)](https://zechub.wiki/zcash-tech/viewing-keys): o que cada tipo vê, alcance sobre a conta inteira, caráter irrevogável, efeito sobre o histórico e exportação e importação em carteiras.
+- [Zkool Documentation (hhanh00.github.io, em inglês)](https://hhanh00.github.io/zkool2/recipe/restore): suporte a chaves de visualização completas unificadas.
 - [Selective Disclosure in Zcash Explained (zec.eco, em inglês)](https://zec.eco/learn/selective-disclosure/): chaves de visualização como credencial de leitura que não gasta, e diferença de escopo entre elas.
 - [Anúncio da versão 3.15.0 da Zodl (suporte da Zodl no X, em inglês)](https://x.com/zodl_support/status/2104594394468786454): exportação da chave de visualização nas Configurações avançadas, com código QR e texto.
 - [Is anyone actually using viewing keys for business accounting? (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/is-anyone-actually-using-viewing-keys-for-business-accounting/56300): discussão sobre os dois tipos de chave no uso para contabilidade.

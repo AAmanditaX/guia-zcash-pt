@@ -17,7 +17,7 @@ Existem muitas carteiras para Zcash, e a lista muda com o tempo: surgem novas, o
 
 Para quem está começando, estes critérios ajudam:
 
-- **Suporte a endereços blindados**, para poder usar a privacidade da Zcash. Nem toda carteira que guarda ZEC oferece isso: as carteiras que aceitam muitas moedas, em geral, guardam apenas o lado transparente.
+- **Suporte a endereços blindados**, para poder usar a privacidade da Zcash. Nem toda carteira que guarda ZEC oferece isso. Segundo o OpenZcash, por exemplo, a Trezor e a Gem Wallet guardam apenas ZEC transparente.
 - **Código aberto**, para que qualquer pessoa possa examinar como a carteira funciona.
 - **Manutenção ativa**: atualizações recentes e uma equipe responsável por ela.
 - **Compatibilidade com as atualizações de 2026.** A carteira precisa estar na versão que acompanha as atualizações **Ironwood** e **NU7**, que vimos nas páginas [6](../trilha-2/06-como-funciona.md) e [11](../trilha-4/11-quem-cuida-da-zcash.md). Quem tinha saldo na antiga pool Orchard pode movê-lo para a Ironwood, e as carteiras compatíveis costumam avisar e oferecer essa migração.
@@ -31,18 +31,18 @@ A tabela abaixo reúne carteiras com suporte a endereços blindados, em ordem al
 |---|---|---|---|---|
 | **Noir** | Extensão do navegador Chrome | Parte da equipe da Rhea Finance. O desenvolvimento foi financiado por uma subvenção (*grant*) da Zcash Community Grants | Sim | Conecta a ZEC blindada a aplicativos de finanças descentralizadas (DeFi), como troca e empréstimo. Lançada em maio de 2026. |
 | **Vizor** | Computador (macOS, Windows e Linux); o site também informa versões para celular | KPLR, empresa que também desenvolve a carteira Keplr. O código fica na organização chainapsis, no GitHub | Sim (licença Apache-2.0) | Blindada por padrão. Funciona com as carteiras de hardware Ledger e Keystone. O site diz que ainda não teve auditoria formal de terceiros e que uma está planejada. |
-| **Zingo** | Celular (Android e iOS) e computador | Zingo Labs | Sim | Segundo a ZecHub, tem versão em português e em espanhol. |
+| **Zingo** | Celular (Android e iOS) e computador | Zingo Labs | Sim | Tem versão em português: o Fórum da Comunidade Zcash registra o suporte ao idioma desde a versão 1.3.5. Confira no aplicativo. |
 | **Zkool** | Celular e computador | Hanh (hhanh00), criador da YWallet | Sim | Várias contas, assinatura múltipla (FROST), suporte à Ledger e uso pela rede Tor. A documentação avisa que ela é mais difícil de usar. Indica ser sucessora da YWallet. Há um [guia da comunidade com capturas de tela](https://forum.zcashcommunity.com/t/guide-for-zkool-wallet-a-practical-guide-with-3-wallets-screenshots-real-funds/53155), de novembro de 2025, anterior à Ironwood. |
 | **Zodl** | Celular (Android e iOS) | ZODL (Zcash Open Development Lab) | Sim | Foco no uso blindado no celular. Tem troca (*swap*) dentro do aplicativo, como vimos na [página 10](10-como-obter-zec.md). |
 
 Existem ainda muitas outras, e várias chegaram em 2026. Alguns exemplos, sem pretender esgotar a lista:
 
-- **Carteiras que guardam várias moedas**, como a Cake Wallet, a Edge e a Unstoppable, que também listam a Zcash.
-- **Carteiras de hardware**, aparelhos que guardam as chaves fora do computador e do celular, como a Keystone e a Ledger.
-- **Carteiras no navegador**, como a Zillions.
-- **Ferramentas para pessoas desenvolvedoras**, como a **Zallet**, uma carteira de nó completo criada para substituir a carteira do zcashd e que ainda está em fase de testes (beta), segundo a ZecHub.
+- **Carteiras que guardam várias moedas**, como a Cake Wallet, a Edge e a Unstoppable, que, segundo o OpenZcash, também oferecem ZEC blindada.
+- **Carteiras de hardware**, aparelhos que guardam as chaves fora do computador e do celular. Segundo o OpenZcash, a Keystone e a Ledger funcionam com ZEC blindada em firmwares e aplicativos compatíveis, e a Trezor guarda apenas ZEC transparente.
+- **Carteiras no navegador**, como a Brave Wallet, que fica dentro do navegador Brave.
+- **Ferramentas para pessoas desenvolvedoras**, como a **Zallet**, uma carteira de nó completo criada para substituir a carteira do zcashd. Segundo a documentação oficial, ela está em desenvolvimento, com testes na fase alfa, e o repositório avisa que o código ainda não foi totalmente revisado.
 
-Para ver a lista mais completa e atualizada, que inclui o estado de cada carteira (se está em teste, por exemplo), consulte a [página de carteiras da ZecHub](https://zechub.wiki/using-zcash/wallets).
+Para ver uma lista mais ampla, com o estado de cada carteira, consulte a [seção de carteiras do OpenZcash](https://openzcash.org/wallets). Ela só considera capacidades documentadas e deixa como desconhecido o que não está comprovado. Este guia não verificou cada item dessa lista.
 
 !!! info "Sobre segurança das carteiras"
     Este guia não avalia a segurança de nenhuma carteira. Carteiras novas, ou que ainda estão em fase de testes (beta), podem ter menos tempo de uso e menos revisões. Procure saber se o projeto passou por uma **auditoria independente** e comece com valores pequenos.
@@ -105,7 +105,7 @@ Com a carteira pronta, vamos tratar das dúvidas mais comuns sobre a Zcash e de 
 
 - [Zodl is live on Google Play (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/zodl-is-live-on-google-play/54859): mudança de nome da carteira Zashi para Zodl, em 2026.
 - [Zcash Wallets (OpenZcash)](https://openzcash.org/wallets): lista de carteiras e suporte a endereços blindados, mantida pela comunidade.
-- [Wallets (ZecHub, em inglês)](https://zechub.wiki/using-zcash/wallets): lista comunitária com sistemas, código aberto, pools e estado de cada carteira, em dezembro de 2026.
+- [Zcash Wallets (OpenZcash, em inglês)](https://openzcash.org/wallets): lista de carteiras de software e de hardware, com plataformas e situação do suporte à ZEC blindada. O site informa que só considera capacidades documentadas.
 - [Vizor: Best Zcash desktop wallets (site do Vizor, em inglês)](https://vizor.cash/blog/zcash-desktop-wallet/): plataformas, licença, suporte a Ledger e Keystone e situação da auditoria. É a descrição do próprio projeto.
 - [Vizor wallet (GitHub, chainapsis)](https://github.com/chainapsis/vizor-wallet): código e licença da Vizor.
 - [Retroactive Grant Application: Vizor Wallet (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/retroactive-grant-application-vizor-wallet/57060): equipe responsável (KPLR), plataformas, recursos e licença, segundo a própria equipe.
@@ -113,7 +113,8 @@ Com a carteira pronta, vamos tratar das dúvidas mais comuns sobre a Zcash e de 
 - [Guide for Zkool wallet (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/guide-for-zkool-wallet-a-practical-guide-with-3-wallets-screenshots-real-funds/53155): guia de um usuário, com correções do desenvolvedor.
 - [Zcash Update post: 1 month live on Public Mainnet (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/zcash-update-post-1-month-live-on-public-mainnet/56280): apresentação da Noir pela própria equipe, junho de 2026.
 - [Rhea Finance: Zcash Gateway (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073): pedido de subvenção da Noir, com valor e etapas de pagamento, aprovado pela Zcash Community Grants.
-- [Zcash Shielded News, Vol. 11 (ZecHub)](https://zechub.substack.com/p/zcash-shielded-news-vol11-64a): atualização da Zingo e suporte a português e espanhol.
+- [Zingo! Release Announcements (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zingo-release-announcements/46895/10): suporte ao português na versão 1.3.5.
+- [Zallet (documentação oficial, em inglês)](https://zcash.github.io/wallet) e [repositório zcash/wallet (GitHub, em inglês)](https://github.com/zcash/wallet): carteira de nó completo em desenvolvimento, período de testes alfa e aviso de que o código não foi totalmente revisado.
 - [Blog da Zingo (Zingo Labs, em inglês)](https://zingolabs.org/zingo/blog/): descrição da Zingo como carteira blindada para iOS e Android, criada pela Zingo Labs.
 - [Zingo: release announcements (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698): a Zingo Labs e seus projetos.
 - [Zodl: Zcash Wallet (F-Droid, IzzyOnDroid)](https://apt.izzysoft.de/ftp/repo/fdroid/index/apk/co.electriccoin.zcash.foss?repo=main): autoria (ZODL) e licença MIT.

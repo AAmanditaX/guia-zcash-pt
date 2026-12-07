@@ -6,13 +6,14 @@ Aqui você não vai encontrar jargão solto. Cada conceito começa com uma image
 
 ## Por onde começar
 
-O guia tem cinco trilhas, pensadas para serem lidas em ordem:
+O guia tem seis trilhas, pensadas para serem lidas em ordem:
 
 1. **Por que privacidade.** Antes de falar da Zcash, falamos do problema: o que significa ter (ou não ter) privacidade no dinheiro.
 2. **Conhecendo a Zcash.** O que é, de onde veio e como a privacidade funciona, em linguagem simples.
 3. **Na prática.** Carteiras, mitos, perguntas frequentes, segurança e como obter ZEC.
 4. **O ecossistema.** Quem mantém a Zcash, quem a financia, como as decisões são tomadas e onde acompanhar tudo isso.
 5. **Aprofundando.** As pools onde o dinheiro fica e as chaves de visualização.
+6. **Governança.** Como a Zcash decide: propostas, financiamento e votações da comunidade.
 
 Cada página leva poucos minutos para ser lida e responde a uma pergunta só.
 

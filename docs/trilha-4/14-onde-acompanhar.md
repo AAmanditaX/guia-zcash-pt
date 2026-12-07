@@ -48,7 +48,7 @@ Ele foi criado por **Michael Guima (Michae2xl)**, que lidera a Zcash Brasil e ho
     2. **Ele é um projeto da comunidade.** O site se apresenta como um projeto próprio e, nas páginas que consultamos, não declara vínculo institucional com as organizações da [página 11](11-quem-cuida-da-zcash.md). O criador é uma pessoa conhecida e ativa na comunidade, o que ajuda a dar contexto, mas o ideal continua sendo conferir os dados na origem.
     3. **O Zarvis pode errar.** O próprio site avisa isso. Use as respostas como ponto de partida e confira nas fontes indicadas. E, como em qualquer lugar, **nunca digite frase-semente, chave privada ou chave de visualização** em um assistente ou site (veja a [página 9](../trilha-3/09-seguranca.md) e a [página 13](../trilha-5/13-chaves-de-visualizacao.md)).
 
-O site também tem uma seção de carteiras, com a situação do suporte a endereços blindados em cada uma. Ela pode ser lida junto com a [página 7](../trilha-3/07-carteira.md) e a lista da ZecHub, sem ser uma recomendação.
+O site também tem uma seção de carteiras, com a situação do suporte a endereços blindados em cada uma. Ela pode ser lida junto com a [página 7](../trilha-3/07-carteira.md), sem ser uma recomendação.
 
 ## As fontes de origem
 
@@ -61,7 +61,7 @@ Estes são os lugares onde as discussões e as decisões acontecem.
 | [**z.cash/network**](https://z.cash/network/) | Informações gerais da rede, avisos de atualização e visão geral do financiamento. |
 | **GitHub** ([zcash](https://github.com/zcash) e [ZcashFoundation](https://github.com/ZcashFoundation)) | O código dos programas e a conversa técnica sobre ele. O repositório do zcashd, programa que deixou de ter suporte em julho de 2026, continua lá com o aviso de fim de vida. |
 | **Sites e blogs das organizações** | Cada organização da [página 11](11-quem-cuida-da-zcash.md) publica os próprios comunicados. A Zcash Foundation, por exemplo, está em [zfnd.org](https://zfnd.org). |
-| [**ZecHub**](https://zechub.wiki/zcash-community/community-projects) | Wiki mantida pela comunidade, em inglês, com explicações, lista de carteiras e um catálogo de projetos da comunidade (explorador de blocos, painéis de estatísticas, materiais de estudo e mídia em outras línguas). |
+| [**ZecHub**](https://zechub.wiki/zcash-community/community-projects) | Wiki mantida pela comunidade, em inglês, com explicações, lista de carteiras e um catálogo de projetos da comunidade (explorador de blocos, painéis de estatísticas, materiais de estudo e mídia em outras línguas). Por ser mantida pela comunidade, algumas páginas podem estar desatualizadas: confira a data e a fonte. |
 
 !!! note "Reuniões abertas"
     - **Chamada Arborist:** reunião de desenvolvimento do protocolo, que acontece **quinzenalmente**. A ZecHub publica um resumo de cada uma.
@@ -94,7 +94,7 @@ Quando a rede passa por uma atualização (NU), como a NU7 de novembro de 2026, 
 | Se uma proposta já vale na rede | A ZIP, o anúncio da atualização e o z.cash/network |
 | Quem recebeu financiamento da ZCG | OpenZcash, conferindo na planilha pública da ZCG |
 | Qual versão da carteira usar | O site da própria carteira |
-| Como um conceito funciona | Este guia e a ZecHub |
+| Como um conceito funciona | Este guia e as fontes citadas em cada página |
 | Se uma mensagem é golpe | A [página 9](../trilha-3/09-seguranca.md) |
 
 ## Bons hábitos
@@ -105,7 +105,7 @@ Quando a rede passa por uma atualização (NU), como a NU7 de novembro de 2026, 
 
 ---
 
-**Anterior:** [13. Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md) · **Voltar ao** [início](../index.md)
+**Anterior:** [13. Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md) · **Próxima:** [15. Como a Zcash decide](../trilha-6/15-governanca-e-votacoes.md)
 
 ## Fontes
 
