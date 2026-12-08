@@ -3,6 +3,7 @@ site_description: Um guia em português para entender a Zcash e a privacidade fi
 site_url: https://aamanditax.github.io/guia-zcash-pt/
 repo_url: https://github.com/AAmanditaX/guia-zcash-pt
 repo_name: AAmanditaX/guia-zcash-pt
+copyright: '© 2026 Amanda Camargo · Textos e diagramas sob <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a> · Código sob licença MIT'
 edit_uri: edit/main/docs/
 
 theme:
