@@ -68,8 +68,10 @@ nav:
   - "Trilha 5 · Aprofundando":
       - "12. Pools: onde o dinheiro fica": trilha-5/12-pools.md
       - "13. Chaves de visualização": trilha-5/13-chaves-de-visualizacao.md
-  - "Trilha 6 · Governança":
+  - "Trilha 6 · Comunidade e futuro":
       - "15. Como a Zcash decide: governança e votações": trilha-6/15-governanca-e-votacoes.md
+      - "16. Participar da comunidade": trilha-6/16-participar-da-comunidade.md
+      - "17. Zcash no dia a dia": trilha-6/17-zcash-no-dia-a-dia.md
   - Glossário: glossario.md
   - Galeria de diagramas: galeria.md
   - Sobre este guia: sobre.md

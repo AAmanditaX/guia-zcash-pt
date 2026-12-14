@@ -13,7 +13,7 @@ O guia tem seis trilhas, pensadas para serem lidas em ordem:
 3. **Na prática.** Carteiras, mitos, perguntas frequentes, segurança e como obter ZEC.
 4. **O ecossistema.** Quem mantém a Zcash, quem a financia, como as decisões são tomadas e onde acompanhar tudo isso.
 5. **Aprofundando.** As pools onde o dinheiro fica e as chaves de visualização.
-6. **Governança.** Como a Zcash decide: propostas, financiamento e votações da comunidade.
+6. **Comunidade e futuro.** Como a Zcash decide, como participar da comunidade e como usar ZEC no dia a dia.
 
 Cada página leva poucos minutos para ser lida e responde a uma pergunta só.
 

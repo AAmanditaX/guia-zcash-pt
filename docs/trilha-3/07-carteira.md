@@ -3,7 +3,7 @@
 !!! question "A pergunta desta página"
     Como eu crio e uso uma carteira de Zcash com segurança?
 
-*Tempo de leitura: 8 minutos · Última revisão: dezembro de 2026*
+*Tempo de leitura: 10 minutos · Última revisão: dezembro de 2026*
 
 ## O que é uma carteira
 
@@ -29,11 +29,37 @@ A tabela abaixo reúne carteiras com suporte a endereços blindados, em ordem al
 
 | Carteira | Onde usar | Quem desenvolve | Código aberto | Destaques, segundo o projeto |
 |---|---|---|---|---|
-| **Noir** | Extensão do navegador Chrome | Parte da equipe da Rhea Finance. O desenvolvimento foi financiado por uma subvenção (*grant*) da Zcash Community Grants | Sim | Conecta a ZEC blindada a serviços financeiros que funcionam sem banco (DeFi), como troca e empréstimo. Lançada em maio de 2026, com o código aberto por completo em outubro. |
+| **Noir** | Extensão do navegador Chrome | Parte da equipe da Rhea Finance. O desenvolvimento foi financiado por uma subvenção (*grant*) da Zcash Community Grants | Sim | Além da ZEC, funciona com outras redes, como a Ethereum. Conecta a ZEC blindada a serviços financeiros que funcionam sem banco (DeFi), como troca e empréstimo. Funciona com as carteiras de hardware Ledger e Keystone, com alguns limites. Os relatórios de auditoria da empresa BlockSec são públicos. Lançada em maio de 2026, com o código aberto por completo em outubro. A versão para celular está prevista para o início de 2027. |
 | **Vizor** | Celular (Android e iOS) e computador (macOS, Windows e Linux) | KPLR, empresa que também desenvolve a carteira Keplr. O código fica na organização chainapsis, no GitHub | Sim (licença Apache-2.0) | Blindada por padrão. Funciona com as carteiras de hardware Ledger e Keystone. O site diz que ela ainda não passou por uma auditoria independente e que uma está planejada. |
 | **Zingo** | Celular (Android e iOS) e computador | Zingo Labs | Sim | Tem versão em português: o Fórum da Comunidade Zcash registra o suporte ao idioma desde a versão 1.3.5. Confira no aplicativo. |
-| **Zkool** | Celular e computador | Hanh (hhanh00), criador da YWallet | Sim | Várias contas, opção de exigir a aprovação de mais de uma pessoa para gastar (assinatura múltipla, com a técnica FROST), suporte à Ledger e uso pela rede Tor, que esconde o endereço de internet. A documentação avisa que ela é mais difícil de usar. Indica ser sucessora da YWallet. Há um [guia da comunidade com capturas de tela](https://forum.zcashcommunity.com/t/guide-for-zkool-wallet-a-practical-guide-with-3-wallets-screenshots-real-funds/53155), de novembro de 2025, anterior à Ironwood. |
-| **Zodl** | Celular (Android e iOS) | ZODL (Zcash Open Development Lab) | Sim | Foco no uso blindado no celular. Na App Store, os idiomas informados em dezembro de 2026 são inglês e espanhol. Tem troca (*swap*) dentro do aplicativo, como vimos na [página 10](10-como-obter-zec.md). |
+| **Zkool** | Celular e computador | Hanh (hhanh00), criador da YWallet | Sim | Várias contas, opção de exigir a aprovação de mais de uma pessoa para gastar (assinatura múltipla, com a técnica FROST) e suporte à Ledger. A documentação avisa que ela é mais difícil de usar. Indica ser sucessora da YWallet. Há um [guia da comunidade com capturas de tela](https://forum.zcashcommunity.com/t/guide-for-zkool-wallet-a-practical-guide-with-3-wallets-screenshots-real-funds/53155), de novembro de 2025, anterior à Ironwood. |
+| **Zodl** | Celular (Android e iOS) | ZODL (Zcash Open Development Lab) | Sim | Foco no uso blindado no celular. Na App Store, os idiomas informados em dezembro de 2026 são inglês e espanhol. Tem o CrossPay, para pagar com ZEC quem recebe em outra moeda. |
+
+### Troca de moedas e proteção do IP
+
+As cinco carteiras da tabela permitem **trocar** ZEC por outras criptomoedas, e vice-versa, sem sair do aplicativo. Todas usam o **NEAR Intents**, um serviço que explicamos na [página 17](../trilha-6/17-zcash-no-dia-a-dia.md).
+
+Elas diferem mais em outro ponto: a proteção do **endereço IP**, o número que identifica a sua conexão na internet. Os pagamentos blindados escondem os dados da transação, mas não escondem o IP. Para isso, algumas carteiras usam uma destas redes:
+
+- **Tor:** faz a conexão passar por vários computadores no caminho, para esconder de onde ela saiu.
+- **Nym:** também passa por vários computadores e, além disso, mistura as mensagens de muitas pessoas. Assim, fica mais difícil ligar quem enviou ao que foi enviado.
+
+| Carteira | Troca dentro do aplicativo | Proteção do IP |
+|---|---|---|
+| **Noir** | NEAR Intents | **Só na saída da Orchard**, a pool antiga. O recurso se chama envio privado (*Private Broadcast*), já vem ligado e usa o **ZeroIndexer**, explicado abaixo. Os pagamentos do dia a dia, feitos na Ironwood, e a sincronização usam a conexão comum. Para a migração, o aplicativo também sugere usar o NymVPN ou o Tor por fora. |
+| **Vizor** | NEAR Intents | **Tor**, opcional, no celular e no computador. No computador, cobre a sincronização e os envios e, se o Tor falhar, a carteira bloqueia a conexão direta. |
+| **Zingo** | NEAR Intents e outros serviços, reunidos pelo SwapKit | **Nym**. No celular, fica sempre ligada; no computador, dá para desligar, e ela volta ligada ao reabrir o programa. Cobre os pagamentos, mas não a sincronização nem as cotações de troca. |
+| **Zkool** | NEAR Intents | **Tor**, **Nym** ou outro intermediário, à escolha da pessoa, para falar com os servidores da Zcash. |
+| **Zodl** | NEAR Intents | **Tor**, opcional, em fase de testes (beta). Cobre os envios, os dados das transações e as cotações. |
+
+**Por que a Noir protege justamente a saída da Orchard?** Desde julho de 2026, nenhum valor novo entra na Orchard: o saldo que ainda está lá só pode sair, em geral migrando para a **Ironwood**, a pool atual. Nessa passagem, o **valor fica visível** na blockchain, como explica a [página 12](../trilha-5/12-pools.md). Se alguém também souber de qual IP veio o envio, pode ligar o valor à pessoa. Quem já tem todo o saldo na Ironwood não passa por essa etapa.
+
+É esse risco que o **ZeroIndexer** procura reduzir. Ele é um intermediário entre a carteira e a rede, e é um projeto novo, da Shielded Labs. A própria equipe avisa que a proteção ainda é parcial: quem fornece a sua internet, por exemplo, ainda pode ligar o seu IP ao envio. E, se o serviço falhar, a Noir envia pela conexão comum.
+
+!!! tip "Vale conferir nas configurações"
+    Quando a proteção é opcional, é você quem precisa ligá-la. Se puder, ative antes da primeira sincronização. A carteira pode ficar um pouco mais lenta, o que é normal.
+
+### Outras carteiras
 
 Existem ainda muitas outras, e várias chegaram em 2026. Alguns exemplos, sem pretender esgotar a lista:
 
@@ -119,4 +145,15 @@ Com a carteira pronta, vamos tratar das dúvidas mais comuns sobre a Zcash e de 
 - [Zingo: release announcements (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698): a Zingo Labs e seus projetos.
 - [Zodl: Zcash Wallet (F-Droid, IzzyOnDroid)](https://apt.izzysoft.de/ftp/repo/fdroid/index/apk/co.electriccoin.zcash.foss?repo=main): autoria (ZODL) e licença MIT.
 - [Zodl: Zcash Wallet (App Store, em inglês)](https://apps.apple.com/us/app/zodl-zcash-wallet/id1672392439): idiomas informados para a versão de iPhone.
+- [Vizor (site oficial, em inglês)](https://vizor.cash/): troca pelo NEAR Intents.
+- [Zcash Wallets With Tor (site da Vizor, em inglês)](https://vizor.cash/blog/zcash-tor-wallet/): como funciona o Tor na Vizor e comparação com outras carteiras, feita pela própria Vizor.
+- [Zingo para celular](https://github.com/zingolabs/zingo-mobile) e [Zingo para computador](https://github.com/zingolabs/zingo-pc) (GitHub, em inglês): serviços de troca e o que passa, ou não, pela rede Nym.
+- [Zkool (GitHub, em inglês)](https://github.com/hhanh00/zkool2): opções de conexão (direta, Tor, Nym ou intermediário) e troca pelo NEAR Intents.
+- [Noir (site oficial, em inglês)](https://www.zknoir.com/): redes, carteiras de hardware e versões previstas.
+- [Documentação da Noir (em inglês)](https://docs.zknoir.com/): troca pelo NEAR Intents, envio privado e limites de cada carteira de hardware.
+- [Noir (GitHub, em inglês)](https://github.com/NoirWallet/noir-wallet): código, aviso sobre o uso de NymVPN ou Tor e indicação das auditorias.
+- [Relatórios de auditoria da BlockSec (GitHub, em inglês)](https://github.com/blocksecteam/audit-reports): auditorias da Noir de junho e dezembro de 2026.
+- [ZeroIndexer (GitHub da Shielded Labs, em inglês)](https://github.com/ShieldedLabs/zero-indexer): como funciona, por que começou pela migração da Orchard para a Ironwood e o que ainda não protege.
+- [A rede Nym (site oficial, em inglês)](https://nym.com/mixnet): como ela mistura as mensagens de várias pessoas.
+- [Como ativar a proteção do Tor (suporte da Zodl, em inglês)](https://support.zodl.com/article/17-enabling-tor-protection): o que passa pelo Tor na Zodl.
 - [Zcash activates Ironwood (Forklog, em inglês)](https://forklog.com/en/news/zcash-activates-ironwood-update-following-critical-vulnerability): as carteiras compatíveis com a Ironwood oferecem a migração do saldo da Orchard.

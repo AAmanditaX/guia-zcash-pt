@@ -2,6 +2,10 @@
 
 O Guia Zcash PT nasceu de uma lacuna: existe muito pouco conteúdo sobre Zcash em língua portuguesa. A proposta é explicar o assunto com clareza para quem está começando.
 
+## Quem escreve
+
+O guia é escrito por **Amanda Camargo**, que faz parte do time de contribuidores da [Zcash Brasil](https://zcashbr.com/). O time cria conteúdo escrito, em áudio e em vídeo e leva o nome da Zcash ao público brasileiro.
+
 ## Aviso importante
 
 - Este guia tem finalidade **educativa**.

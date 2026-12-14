@@ -131,7 +131,7 @@ Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem
 
 ---
 
-**Anterior:** [14. Onde acompanhar a Zcash](../trilha-4/14-onde-acompanhar.md) · **Voltar ao** [início](../index.md)
+**Anterior:** [14. Onde acompanhar a Zcash](../trilha-4/14-onde-acompanhar.md) · **Próxima:** [16. Participar da comunidade](16-participar-da-comunidade.md)
 
 ## Fontes
 

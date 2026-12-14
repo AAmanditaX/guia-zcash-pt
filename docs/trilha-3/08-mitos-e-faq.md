@@ -11,7 +11,7 @@ A palavra mais precisa é **privada**. Nas transações entre endereços blindad
 
 - O **fato** de que a transação aconteceu e a **taxa** continuam visíveis. Por isso, o melhor é deixar que a carteira escolha a taxa por você: um valor diferente do comum chama atenção.
 - A privacidade pode ser reduzida quando há **ligação com transações transparentes**, como vimos na [página 5](../trilha-2/05-enderecos.md).
-- A criptografia da blockchain **não esconde o seu endereço de internet (IP)**. O IP é como o endereço do remetente em um envelope: mesmo sem ler a carta, quem observa a rede pode perceber que vários envios saíram do mesmo lugar. Para esconder esse endereço, existe a rede **Tor**, que faz a conexão passar por vários computadores no caminho. Algumas carteiras, como a Zodl, permitem ativá-la.
+- A criptografia da blockchain **não esconde o seu endereço de internet (IP)**. O IP é como o endereço do remetente em um envelope: mesmo sem ler a carta, quem observa a rede pode perceber que vários envios saíram do mesmo lugar. Para esconder esse endereço, existem redes como a **Tor** e a **Nym**, que fazem a conexão passar por vários computadores no caminho. Várias carteiras já oferecem essa proteção, como mostra a [página 7](07-carteira.md).
 - O que você mesmo **divulga** (como o seu endereço) não é protegido por ninguém.
 
 Em resumo: a Zcash oferece **privacidade forte para o que está na blockchain**, e a privacidade completa depende também de como cada pessoa a utiliza.

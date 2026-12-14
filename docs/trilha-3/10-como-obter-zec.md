@@ -33,9 +33,9 @@ Enquanto a ZEC estiver na corretora, quem controla as chaves é a corretora, e n
 
 ## Caminho 2: troca pela carteira
 
-Se você já tem outras criptomoedas, algumas carteiras de Zcash oferecem a troca (*swap*) dentro do próprio aplicativo. É o caso da **Zodl**, que usa o serviço NEAR Intents para converter dezenas de moedas e entregar o resultado em ZEC.
+Se você já tem outras criptomoedas, algumas carteiras de Zcash oferecem a troca (*swap*) dentro do próprio aplicativo. É o caso da **Noir**, da **Vizor**, da **Zingo**, da **Zkool** e da **Zodl**. Todas usam o serviço NEAR Intents, que converte outras moedas e entrega o resultado em ZEC. A [página 7](07-carteira.md) compara essas carteiras.
 
-O passo a passo, segundo a página de ajuda da Zodl:
+As telas mudam de uma para outra, mas a ideia é a mesma. Como exemplo, este é o passo a passo da Zodl, segundo a página de ajuda dela:
 
 1. Abra a Zodl e toque em **Swap** (troca).
 2. Escolha a criptomoeda de origem (por exemplo, BTC ou USDC) e informe o valor. Confira com cuidado o **token certo e a rede certa**.

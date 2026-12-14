@@ -64,6 +64,12 @@ Endereço IP
 Tor
 :   Rede que faz a sua conexão passar por vários computadores no caminho, para esconder o endereço IP. Algumas carteiras de Zcash permitem ativá-la.
 
+Nym
+:   Rede que também esconde o endereço IP e, além disso, mistura as mensagens de muitas pessoas, para dificultar que se descubra quem enviou o quê. Veja a comparação entre carteiras na [página 7](trilha-3/07-carteira.md).
+
+ZeroIndexer
+:   Intermediário criado pela Shielded Labs para reduzir a ligação entre o endereço IP de uma pessoa e os envios que ela faz. Começou pela migração de saldo da pool Orchard para a Ironwood, etapa em que o valor fica visível. É um projeto novo, e a proteção ainda é parcial.
+
 Selo (*note commitment*, compromisso da nota)
 :   O que a rede enxerga de cada valor guardado no lado blindado: uma marca que permite acompanhar o registro sem ler o seu conteúdo.
 
@@ -95,6 +101,12 @@ Recompensa de bloco
 
 Zcash Community Grants (ZCG)
 :   Comitê que escolhe e financia equipes independentes que trabalham em desenvolvimento e outros projetos de interesse público da Zcash.
+
+Subvenção (*grant*)
+:   Apoio financeiro dado a um projeto que beneficia a comunidade. Na Zcash, muitas são concedidas pela ZCG.
+
+*Bounty*
+:   Tarefa pequena com recompensa combinada, como traduzir um texto ou corrigir um erro.
 
 Coinholder
 :   Pessoa que tem ZEC. Na Zcash, os coinholders participam de votações sobre o uso de parte do fundo de desenvolvimento.
@@ -131,6 +143,15 @@ Troca (*swap*)
 
 Finanças descentralizadas (*DeFi*)
 :   Serviços financeiros, como troca e empréstimo, que funcionam por programas em uma blockchain, sem um banco no meio.
+
+NEAR Intents
+:   Serviço que troca uma criptomoeda por outra. A pessoa diz o que tem e o que quer receber, e vários participantes disputam quem oferece o melhor preço. É usado por várias carteiras de Zcash. Veja a [página 17](trilha-6/17-zcash-no-dia-a-dia.md).
+
+*Stablecoin* (moeda estável)
+:   Criptomoeda criada para acompanhar o valor de outra moeda, em geral o dólar. A USDC é um exemplo.
+
+P2P (pessoa a pessoa)
+:   Negociação feita diretamente entre duas pessoas, sem uma empresa que guarde o dinheiro no meio. A sigla vem de *peer-to-peer*.
 
 Código aberto
 :   Software cujo código pode ser lido, examinado e verificado por qualquer pessoa. Não significa, por si só, que ele seja seguro, mas permite a conferência.
