@@ -25,22 +25,22 @@ Para quem está começando, estes critérios ajudam:
 
 ### Algumas carteiras para conhecer
 
-A tabela abaixo reúne carteiras com suporte a endereços blindados, em ordem alfabética. Ela **não é um ranking nem uma recomendação**: cada pessoa tem um uso diferente. As informações vêm das páginas dos próprios projetos e de listas mantidas pela comunidade, e podem ter mudado quando você ler.
+A tabela abaixo reúne carteiras com suporte a endereços blindados, em ordem alfabética. Ela **não é um ranking nem uma recomendação**: cada pessoa tem um uso diferente. As informações vêm das páginas dos próprios projetos e de listas mantidas pela comunidade, e podem ter mudado quando você ler. Se algum termo for novo para você, consulte o [glossário](../glossario.md).
 
 | Carteira | Onde usar | Quem desenvolve | Código aberto | Destaques, segundo o projeto |
 |---|---|---|---|---|
-| **Noir** | Extensão do navegador Chrome | Parte da equipe da Rhea Finance. O desenvolvimento foi financiado por uma subvenção (*grant*) da Zcash Community Grants | Sim | Conecta a ZEC blindada a aplicativos de finanças descentralizadas (DeFi), como troca e empréstimo. Lançada em maio de 2026. |
-| **Vizor** | Computador (macOS, Windows e Linux); o site também informa versões para celular | KPLR, empresa que também desenvolve a carteira Keplr. O código fica na organização chainapsis, no GitHub | Sim (licença Apache-2.0) | Blindada por padrão. Funciona com as carteiras de hardware Ledger e Keystone. O site diz que ainda não teve auditoria formal de terceiros e que uma está planejada. |
+| **Noir** | Extensão do navegador Chrome | Parte da equipe da Rhea Finance. O desenvolvimento foi financiado por uma subvenção (*grant*) da Zcash Community Grants | Sim | Conecta a ZEC blindada a serviços financeiros que funcionam sem banco (DeFi), como troca e empréstimo. Lançada em maio de 2026, com o código aberto por completo em outubro. |
+| **Vizor** | Celular (Android e iOS) e computador (macOS, Windows e Linux) | KPLR, empresa que também desenvolve a carteira Keplr. O código fica na organização chainapsis, no GitHub | Sim (licença Apache-2.0) | Blindada por padrão. Funciona com as carteiras de hardware Ledger e Keystone. O site diz que ela ainda não passou por uma auditoria independente e que uma está planejada. |
 | **Zingo** | Celular (Android e iOS) e computador | Zingo Labs | Sim | Tem versão em português: o Fórum da Comunidade Zcash registra o suporte ao idioma desde a versão 1.3.5. Confira no aplicativo. |
-| **Zkool** | Celular e computador | Hanh (hhanh00), criador da YWallet | Sim | Várias contas, assinatura múltipla (FROST), suporte à Ledger e uso pela rede Tor. A documentação avisa que ela é mais difícil de usar. Indica ser sucessora da YWallet. Há um [guia da comunidade com capturas de tela](https://forum.zcashcommunity.com/t/guide-for-zkool-wallet-a-practical-guide-with-3-wallets-screenshots-real-funds/53155), de novembro de 2025, anterior à Ironwood. |
-| **Zodl** | Celular (Android e iOS) | ZODL (Zcash Open Development Lab) | Sim | Foco no uso blindado no celular. Tem troca (*swap*) dentro do aplicativo, como vimos na [página 10](10-como-obter-zec.md). |
+| **Zkool** | Celular e computador | Hanh (hhanh00), criador da YWallet | Sim | Várias contas, opção de exigir a aprovação de mais de uma pessoa para gastar (assinatura múltipla, com a técnica FROST), suporte à Ledger e uso pela rede Tor, que esconde o endereço de internet. A documentação avisa que ela é mais difícil de usar. Indica ser sucessora da YWallet. Há um [guia da comunidade com capturas de tela](https://forum.zcashcommunity.com/t/guide-for-zkool-wallet-a-practical-guide-with-3-wallets-screenshots-real-funds/53155), de novembro de 2025, anterior à Ironwood. |
+| **Zodl** | Celular (Android e iOS) | ZODL (Zcash Open Development Lab) | Sim | Foco no uso blindado no celular. Na App Store, os idiomas informados em dezembro de 2026 são inglês e espanhol. Tem troca (*swap*) dentro do aplicativo, como vimos na [página 10](10-como-obter-zec.md). |
 
 Existem ainda muitas outras, e várias chegaram em 2026. Alguns exemplos, sem pretender esgotar a lista:
 
 - **Carteiras que guardam várias moedas**, como a Cake Wallet, a Edge e a Unstoppable, que, segundo o OpenZcash, também oferecem ZEC blindada.
-- **Carteiras de hardware**, aparelhos que guardam as chaves fora do computador e do celular. Segundo o OpenZcash, a Keystone e a Ledger funcionam com ZEC blindada em firmwares e aplicativos compatíveis, e a Trezor guarda apenas ZEC transparente.
+- **Carteiras de hardware**, aparelhos que guardam as chaves fora do computador e do celular. Segundo o OpenZcash, a Keystone e a Ledger funcionam com ZEC blindada, desde que o aplicativo e o programa interno do aparelho (*firmware*) sejam compatíveis, e a Trezor guarda apenas ZEC transparente.
 - **Carteiras no navegador**, como a Brave Wallet, que fica dentro do navegador Brave.
-- **Ferramentas para pessoas desenvolvedoras**, como a **Zallet**, uma carteira de nó completo criada para substituir a carteira do zcashd. Segundo a documentação oficial, ela está em desenvolvimento, com testes na fase alfa, e o repositório avisa que o código ainda não foi totalmente revisado.
+- **Ferramentas para pessoas desenvolvedoras**, como a **Zallet**, criada para substituir a carteira do zcashd, o programa antigo da rede. Ela funciona junto com um nó completo, ou seja, um computador que guarda e confere toda a blockchain. Segundo a documentação oficial, ainda está em fase de testes (beta), e o código não foi totalmente revisado.
 
 Para ver uma lista mais ampla, com o estado de cada carteira, consulte a [seção de carteiras do OpenZcash](https://openzcash.org/wallets). Ela só considera capacidades documentadas e deixa como desconhecido o que não está comprovado. Este guia não verificou cada item dessa lista.
 
@@ -104,18 +104,19 @@ Com a carteira pronta, vamos tratar das dúvidas mais comuns sobre a Zcash e de 
 ## Fontes
 
 - [Zodl is live on Google Play (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/zodl-is-live-on-google-play/54859): mudança de nome da carteira Zashi para Zodl, em 2026.
-- [Zcash Wallets (OpenZcash)](https://openzcash.org/wallets): lista de carteiras e suporte a endereços blindados, mantida pela comunidade.
 - [Zcash Wallets (OpenZcash, em inglês)](https://openzcash.org/wallets): lista de carteiras de software e de hardware, com plataformas e situação do suporte à ZEC blindada. O site informa que só considera capacidades documentadas.
-- [Vizor: Best Zcash desktop wallets (site do Vizor, em inglês)](https://vizor.cash/blog/zcash-desktop-wallet/): plataformas, licença, suporte a Ledger e Keystone e situação da auditoria. É a descrição do próprio projeto.
+- [Best Zcash Wallet for Phone and Desktop (site da Vizor, em inglês)](https://vizor.cash/blog/zcash-desktop-wallet/): plataformas e suporte a Ledger e Keystone. É a descrição do próprio projeto.
+- [Is Vizor Safe? (site da Vizor, em inglês)](https://vizor.cash/blog/is-vizor-safe): licença e situação da auditoria, segundo o próprio projeto.
 - [Vizor wallet (GitHub, chainapsis)](https://github.com/chainapsis/vizor-wallet): código e licença da Vizor.
 - [Retroactive Grant Application: Vizor Wallet (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/retroactive-grant-application-vizor-wallet/57060): equipe responsável (KPLR), plataformas, recursos e licença, segundo a própria equipe.
 - [Zkool Documentation (hhanh00.github.io)](https://hhanh00.github.io/zkool2): descrição oficial da Zkool, recursos e limitações.
 - [Guide for Zkool wallet (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/guide-for-zkool-wallet-a-practical-guide-with-3-wallets-screenshots-real-funds/53155): guia de um usuário, com correções do desenvolvedor.
 - [Zcash Update post: 1 month live on Public Mainnet (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/zcash-update-post-1-month-live-on-public-mainnet/56280): apresentação da Noir pela própria equipe, junho de 2026.
-- [Rhea Finance: Zcash Gateway (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073): pedido de subvenção da Noir, com valor e etapas de pagamento, aprovado pela Zcash Community Grants.
+- [Rhea Finance: Zcash Gateway (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073): pedido de subvenção da Noir, com valor e etapas de pagamento, aprovado pela Zcash Community Grants, e aviso da equipe, de 29 de outubro de 2026, sobre a abertura completa do código.
 - [Zingo! Release Announcements (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zingo-release-announcements/46895/10): suporte ao português na versão 1.3.5.
-- [Zallet (documentação oficial, em inglês)](https://zcash.github.io/wallet) e [repositório zcash/wallet (GitHub, em inglês)](https://github.com/zcash/wallet): carteira de nó completo em desenvolvimento, período de testes alfa e aviso de que o código não foi totalmente revisado.
+- [Zallet (documentação oficial, em inglês)](https://zcash.github.io/zallet/) e [repositório da Zallet (GitHub, em inglês)](https://github.com/zcash/zallet): carteira de nó completo em desenvolvimento, fase de testes beta e aviso de que o código não foi totalmente revisado.
 - [Blog da Zingo (Zingo Labs, em inglês)](https://zingolabs.org/zingo/blog/): descrição da Zingo como carteira blindada para iOS e Android, criada pela Zingo Labs.
 - [Zingo: release announcements (Fórum da Comunidade Zcash)](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698): a Zingo Labs e seus projetos.
 - [Zodl: Zcash Wallet (F-Droid, IzzyOnDroid)](https://apt.izzysoft.de/ftp/repo/fdroid/index/apk/co.electriccoin.zcash.foss?repo=main): autoria (ZODL) e licença MIT.
+- [Zodl: Zcash Wallet (App Store, em inglês)](https://apps.apple.com/us/app/zodl-zcash-wallet/id1672392439): idiomas informados para a versão de iPhone.
 - [Zcash activates Ironwood (Forklog, em inglês)](https://forklog.com/en/news/zcash-activates-ironwood-update-following-critical-vulnerability): as carteiras compatíveis com a Ironwood oferecem a migração do saldo da Orchard.

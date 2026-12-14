@@ -21,6 +21,9 @@ Carteira
 Frase-semente
 :   Sequência de palavras que funciona como a "chave-mestra" da sua carteira. Quem tem essa frase tem acesso aos seus fundos. Nunca deve ser compartilhada.
 
+Nó (*node*)
+:   Computador que participa da rede e confere as transações. Um **nó completo** guarda e confere toda a blockchain, sem depender de outra pessoa.
+
 ## Endereços e transações
 
 Endereço transparente
@@ -38,6 +41,9 @@ Blindar
 Desblindar
 :   Passar valores do lado blindado para o lado transparente. Nessa passagem, o valor e o endereço transparente de quem recebe ficam visíveis.
 
+Taxa
+:   Pequeno valor em ZEC pago para que uma transação seja processada. A taxa é pública mesmo nas transações blindadas. Por isso, o melhor é deixar que a carteira escolha o valor.
+
 Memorando
 :   Mensagem de texto curta, de até 512 bytes, que pode acompanhar uma transação para um endereço blindado. Fica protegida por criptografia e só pode ser lida por quem envia, por quem recebe e por quem tiver uma chave de visualização.
 
@@ -51,6 +57,12 @@ Prova de conhecimento zero
 
 zk-SNARK
 :   O tipo específico de prova de conhecimento zero usado pela Zcash. O nome é uma sigla em inglês e não precisa ser decorado para entender o resto do guia.
+
+Endereço IP
+:   Número que identifica a sua conexão na internet, parecido com o endereço do remetente em um envelope. A Zcash protege os dados da transação, mas não esconde o IP.
+
+Tor
+:   Rede que faz a sua conexão passar por vários computadores no caminho, para esconder o endereço IP. Algumas carteiras de Zcash permitem ativá-la.
 
 Selo (*note commitment*, compromisso da nota)
 :   O que a rede enxerga de cada valor guardado no lado blindado: uma marca que permite acompanhar o registro sem ler o seu conteúdo.
@@ -111,14 +123,26 @@ Corretora (*exchange*)
 Troca (*swap*)
 :   Conversão de uma criptomoeda em outra, feita por um serviço ou dentro de uma carteira.
 
+Finanças descentralizadas (*DeFi*)
+:   Serviços financeiros, como troca e empréstimo, que funcionam por programas em uma blockchain, sem um banco no meio.
+
 Código aberto
 :   Software cujo código pode ser lido, examinado e verificado por qualquer pessoa. Não significa, por si só, que ele seja seguro, mas permite a conferência.
 
 Carteira de hardware
 :   Aparelho dedicado que guarda as suas chaves fora do computador e do celular. Para movimentar o dinheiro, é preciso confirmar no próprio aparelho.
 
+*Firmware*
+:   Programa interno de um aparelho, como uma carteira de hardware. Precisa ser atualizado para acompanhar as novidades da rede.
+
+Auditoria independente
+:   Exame do código feito por especialistas de fora do projeto, em busca de falhas. Reduz os riscos, mas não garante que o programa seja perfeito.
+
+Beta (versão de testes)
+:   Versão que já pode ser usada, mas ainda está em teste e pode ter falhas ou mudar bastante.
+
 Assinatura múltipla (*multisig*)
-:   Forma de proteger uma conta em que a movimentação exige a aprovação de mais de uma chave. Algumas carteiras de Zcash oferecem isso.
+:   Forma de proteger uma conta em que a movimentação exige a aprovação de mais de uma chave. Algumas carteiras de Zcash oferecem isso com uma técnica chamada **FROST**.
 
 Catraca (*turnstile*)
 :   Regra da rede segundo a qual uma pool blindada só pode pagar o que já entrou nela. Limita o estrago caso uma pool tenha uma falha.
