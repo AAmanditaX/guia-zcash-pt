@@ -108,11 +108,17 @@ ZCAP
 Votação consultiva
 :   Consulta que mede o apoio da comunidade a uma ideia, sem alterar as regras da rede por si só. Para valer, a mudança precisa de uma ZIP e de uma atualização de rede.
 
+Consenso aproximado (*rough consensus*)
+:   Apoio amplo a uma ideia, mesmo sem todos concordarem. É o termo usado pelos organizadores das votações para dizer que uma proposta pode seguir adiante.
+
 *Snapshot* (foto do saldo)
 :   Registro dos saldos em um momento anunciado, usado para saber quem pode votar numa consulta de coinholders e com que peso.
 
 Cofre (*lockbox*)
 :   Fundo em que parte da recompensa de bloco fica guardada, sem poder ser gasta até que regras definidas permitam.
+
+Mecanismo de Sustentabilidade da Rede (NSM)
+:   Regra que permite retirar ZEC de circulação para que esse valor volte, no futuro, como recompensa de bloco. A sigla vem de *Network Sustainability Mechanism*.
 
 Divisão da recompensa (*halving*)
 :   Momento programado em que a recompensa de bloco cai pela metade. O próximo da Zcash está previsto para cerca de novembro de 2028.

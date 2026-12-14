@@ -41,7 +41,7 @@ Em todos os casos, a **taxa** da transação aparece, e o fato de que ela aconte
 
 ## A privacidade é uma escolha
 
-Nada obriga ninguém a usar um tipo ou outro. Mas, nas carteiras atuais, o lado blindado costuma ser o caminho padrão, e o transparente existe principalmente por compatibilidade com serviços que ainda não aceitam endereços blindados. O suporte a cada tipo varia entre carteiras e serviços, e isso muda com o tempo.
+Nada obriga ninguém a usar um tipo ou outro. Algumas carteiras, como a Zodl, pedem que você passe o saldo transparente para o lado blindado antes de gastá-lo. O endereço transparente continua útil com serviços que ainda não aceitam o blindado. O suporte a cada tipo varia entre carteiras e serviços, e isso muda com o tempo.
 
 Há ainda uma razão coletiva: quanto mais gente usa o lado blindado, mais cada transação se mistura às demais, e isso protege também quem usa.
 
@@ -59,6 +59,8 @@ Privacidade não significa que ninguém jamais possa ver nada. Quem tem uma cart
 
 À medida que a Zcash evoluiu, passaram a existir mais de um tipo de endereço blindado. Para evitar que o usuário precise escolher entre eles, foi criado o **endereço unificado** (que começa com *u1*): um único endereço que reúne os tipos disponíveis, e a carteira cuida do resto. Para a maioria das pessoas, isso significa que basta compartilhar um endereço só.
 
+Uma proposta ainda em rascunho prevê dois novos começos, para que se perceba a diferença só de olhar: *zu*, para endereços que só recebem do lado blindado, e *tu*, para os que também aceitam o transparente. Enquanto ela não é aprovada, vale o *u1*.
+
 ## E agora?
 
 Já vimos o que a carta lacrada esconde. Na próxima página, vamos entender **como** isso é possível: como a rede consegue conferir que a transação está correta sem abrir o envelope.
@@ -71,4 +73,5 @@ Já vimos o que a carta lacrada esconde. Na próxima página, vamos entender **c
 
 - [Addresses and Value Pools in Zcash (documentação)](https://zcash.readthedocs.io/en/latest/rtd_pages/addresses.html): o que fica visível em cada tipo de transação, taxas e memorando.
 - [Zcash Basics (documentação)](https://zcash.readthedocs.io/en/latest/rtd_pages/basics.html): endereços transparentes e blindados, privacidade opcional e chave de visualização.
-- [ZIP 316: Unified Addresses and Unified Viewing Keys](https://zips.z.cash/zip-0316): endereço unificado e chaves de visualização (de entrada e completa).
+- [ZIP 316: Unified Addresses and Unified Viewing Keys](https://zips.z.cash/zip-0316): endereço unificado, chaves de visualização (de entrada e completa) e situação das revisões.
+- [Shielding transparent ZEC (suporte da Zodl, em inglês)](https://support.zodl.com/article/36-shielding-transparent-zec): a carteira pede que o saldo seja blindado antes de ser gasto.

@@ -66,7 +66,6 @@ Estes são os lugares onde as discussões e as decisões acontecem.
 !!! note "Reuniões abertas"
     - **Chamada Arborist:** reunião de desenvolvimento do protocolo, que acontece **quinzenalmente**. A ZecHub publica um resumo de cada uma.
     - **Zcon:** conferência **anual** da comunidade.
-    - **Zeal e Gardening Club:** a documentação do zcashd cita essas chamadas mensais (atualizações gerais e apresentações de projetos de código aberto), mas não informa se continuam ativas. Confirme no fórum antes de planejar participar.
 
 ## Como ler uma ZIP
 

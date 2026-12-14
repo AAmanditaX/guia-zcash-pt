@@ -77,7 +77,7 @@ Foi a primeira consulta de coinholders feita pela Zodl. O saldo foi registrado e
 
 ### O futuro dos 8% da ZCG (novembro e dezembro)
 
-Entre 16 e 30 de novembro, coinholders e painéis da comunidade votaram quatro propostas sobre os 8% que hoje vão para a ZCG. Cada pergunta era sim ou não, então uma pessoa podia apoiar mais de uma. Segundo o relato da imprensa especializada, que cita os grupos organizadores, o resultado foi anunciado em 1.º de dezembro:
+Entre 16 e 30 de novembro, coinholders e painéis da comunidade votaram quatro propostas sobre os 8% que hoje vão para a ZCG. Cada pergunta era sim ou não, então uma pessoa podia apoiar mais de uma. Os resultados foram publicados no [Fórum da Comunidade Zcash](https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819) em 1.º de dezembro:
 
 | Proposta | Apoio entre os coinholders |
 |---|---|
@@ -102,12 +102,15 @@ A própria Zcash Foundation descreve a consulta do ZCAP como **consultiva**: ela
 
 A **Zcash Brasil** foi representada por **18 membros votantes**.
 
-**O que disseram os organizadores.** Segundo a imprensa especializada, nos outros painéis da comunidade o cofre teve apoio majoritário, exceto na ZecHub, onde houve empate. Os cinco grupos organizadores afirmaram que havia **"consenso aproximado"** (*rough consensus*) para seguir com o cofre, mantendo a ZCG funcionando com os recursos que já tem. Esse termo vem do comunicado dos organizadores, e não da página do ZCAP. O OpenZcash registra o anúncio de 1.º de dezembro e define o termo como "apoio amplo, não unanimidade".
+**O que disseram os organizadores.** No comunicado publicado no Fórum em 1.º de dezembro, os cinco grupos organizadores afirmaram que havia **"consenso aproximado"** (*rough consensus*) para seguir com duas propostas. O OpenZcash define esse termo como "apoio amplo, não unanimidade".
 
-O OpenZcash também mostra que, entre os coinholders, cerca de 98,5% do ZEC participante apoiou a redução do intervalo entre blocos para 20 segundos.
+- **Criar o cofre para os 8%.** Segundo o comunicado, foi a única proposta sobre o fundo apoiada tanto pelos coinholders (99,2%) quanto pelos painéis: teve maioria em quatro dos cinco, e houve empate na ZecHub. A ZCG continua existindo, com os recursos que já tem. O comunicado também reconhece que a maior parte dos painéis deu apoio igual ou maior a manter o financiamento atual da ZCG, opção que teve 1,2% entre os coinholders.
+- **Reduzir o intervalo entre blocos para 20 segundos.** Teve 98,5% de apoio entre os coinholders e maioria nos cinco painéis, de 66,7% a 88,9%. Mineradores responsáveis por 22,2% dos blocos sinalizaram oposição, e quase todos os demais não se manifestaram.
+
+Por isso, os organizadores consideraram desnecessária uma segunda rodada de votação.
 
 !!! warning "Ainda não é uma decisão final"
-    O resultado das consultas é o ponto de partida. Para valer, a mudança precisa ser incluída em uma **atualização de rede (NU 7.1)**, cuja data de ativação ainda será definida. Depois da ativação, os 8% passam a ir para o cofre, e a ZCG deve transferir 50 mil ZEC para o Mecanismo de Sustentabilidade da Rede (NSM) em até 30 dias. As regras de retirada do cofre e a forma de gastar o dinheiro dependem de uma proposta futura. O escopo da NU 7.1 continua em discussão, e a consulta do ZCAP incluiu também uma pergunta sobre reduzir o intervalo entre blocos de 25 para 20 segundos. O texto do rascunho da proposta está em [zips.z.cash](https://zips.z.cash/draft-mcgee-future-dev-legal-defense-fund). Confira o andamento no fórum e na página de ZIPs.
+    O resultado das consultas é o ponto de partida. Para valer, a mudança precisa ser incluída em uma **atualização de rede (NU 7.1)**. As equipes vão preparar o software e combinar a data de ativação, que ainda não foi definida. Depois da ativação, os 8% passam a ir para o cofre, e a ZCG deve transferir 50 mil ZEC para o Mecanismo de Sustentabilidade da Rede (NSM) em até 30 dias. As regras de retirada do cofre e a forma de gastar o dinheiro dependem de uma proposta futura. A proposta do cofre recebeu o número **ZIP 1018** e, em dezembro de 2026, ainda é um rascunho. O texto está em [zips.z.cash](https://zips.z.cash/zip-1018). Confira o andamento no fórum e na página de ZIPs.
 
 Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem o apoio, as equipes preparam o software e só a atualização de rede torna a mudança realidade.
 
@@ -140,7 +143,7 @@ Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem
 - [ZCG Grants: Guidance for Non-Technical Applications (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zcg-grants-guidance-for-non-technical-applications/52214): comunicado do comitê da ZCG, com a recomendação de conversar no fórum antes de se candidatar.
 - [Zcash Community Grants Meeting Minutes 1/5/2026 (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-1-5-2026/54163): exemplo de ata, com o link para o painel de acompanhamento.
 - [ZCG and Governance (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zcg-and-governance/53562): continuidade da ZIP 1016 e fim das fatias em novembro de 2028.
-- 
+
 **Painéis**
 
 - [Expanding the Zcash Community Advisory Panel (formulário da Zcash Foundation, em inglês)](https://form.jotform.com/251615618383056): o que é o ZCAP, seu papel na eleição da ZCG e critérios de adesão.
@@ -152,11 +155,11 @@ Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem
 
 - [NU7 Sentiment Polling: Questions for Community Review & Coinholder Voting via Zodl (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/nu7-sentiment-polling-questions-for-community-review-coinholder-voting-via-zodl/55713): primeira consulta pela Zodl e grupos que podem rodar as perguntas.
 - [Zcash holders back 25-second blocks in NU7 vote (crypto.news, em inglês)](https://crypto.news/zcash-holders-back-25-second-blocks-in-nu7-vote/): saldo registrado em 24 de agosto, cadeia da Valar Group, participação e resultados.
+- [NU7.1 Polling Results (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819): resultados de cada grupo e, na [mensagem 14](https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819/14), o comunicado dos cinco grupos organizadores, de 1.º de dezembro de 2026.
+- [ZIP 1018: Future Dev and Legal Defense Fund Lockbox (zips.z.cash, em inglês)](https://zips.z.cash/zip-1018): rascunho da proposta do cofre e da transferência de 50 mil ZEC ao NSM.
 - [Governance (OpenZcash, em inglês)](https://openzcash.org/governance): resultados da consulta de 16 de novembro a 1.º de dezembro de 2026 (coinholders e ZCAP), situação da NU 7.1 (ativação pendente), o anúncio do consenso aproximado e os 50 mil ZEC para o NSM, previstos no rascunho.
 - [Zcash Community Grants (OpenZcash, em inglês)](https://openzcash.org/zcg): cadeiras do comitê, eleição de dezembro de 2026 e as fatias de 8% e 12%.
 - [ZCG Committee (OpenZcash, em inglês)](https://openzcash.org/zcg/committee): eleições semestrais pelo ZCAP, mandatos e atas.
 - [ZCAP Polling Results: NU7.1 (Zcash Foundation, em inglês)](https://zfnd.org/zcap-polling-results-nu7-1/): resultados do ZCAP publicados em 1.º de dezembro de 2026, participação de 146 dos 202 membros e caráter consultivo.
 - [Zcash Coinholders Back Lockbox for 8% of New ZEC Allocation (TokenPost, em inglês)](https://www.tokenpost.com/news/technology/66295): resultados de 1.º de dezembro de 2026, ZCAP e próximos passos.
-- [Zcash coinholders vote to cut off ZCG: now what? (Bankless, em inglês)](https://www.bankless.com/read/zcash-coinholders-vote-to-cut-off-zcg-now-what): opções da votação e consenso aproximado.
-- [Zcash Groups Back Lockbox to Redirect Grants Funding (CryptoNews, em inglês)](https://cryptonews.net/news/altcoins/33835490/): painéis e inexistência de segundo turno.
 - [Zcash Could End Flow of Block Rewards to Community Grants as Polls Open Nov. 16 (Unchained, em inglês)](https://unchainedcrypto.com/zcash-could-end-flow-of-block-rewards-to-community-grants-as-polls-open-nov-16/): proposta em discussão e calendário das votações.
