@@ -40,4 +40,13 @@ Veja o texto completo na [página 15: Como a Zcash decide](trilha-6/15-governanc
 
 ---
 
+## O caminho de um envio blindado
+
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "caminho-transacao.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: as etapas de um envio blindado, da sua carteira até a carteira de quem recebe.</figcaption>
+</figure>
+
+Veja o texto completo na [página 18: Tecnologia explicada](trilha-6/18-tecnologia-explicada.md).
+
 Os diagramas são simplificações para facilitar a leitura. Em caso de dúvida, vale o texto da página e as fontes citadas nela.

@@ -105,7 +105,7 @@ Para dúvidas sobre impostos ou regras, procure as fontes oficiais ou um profiss
 
 ---
 
-**Anterior:** [16. Participar da comunidade](16-participar-da-comunidade.md) · **Voltar ao** [início](../index.md)
+**Anterior:** [16. Participar da comunidade](16-participar-da-comunidade.md) · **Próxima:** [18. Tecnologia explicada](18-tecnologia-explicada.md)
 
 ## Fontes
 

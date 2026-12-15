@@ -26,6 +26,39 @@ Nó (*node*)
 
 ## Endereços e transações
 
+Mempool (fila de espera)
+:   Lista de envios que já foram conferidos por um nó e aguardam a vez de entrar em um bloco.
+
+Confirmação
+:   Cada bloco novo registrado depois do bloco de um envio. Quanto mais confirmações, mais difícil é desfazer o registro.
+
+Expiração
+:   Prazo para um envio entrar em um bloco. Se o prazo passa, o envio sai da fila, e o dinheiro continua na carteira de quem enviou.
+
+Mineração
+:   Trabalho de resolver um quebra-cabeça matemático para registrar um bloco novo. Quem resolve primeiro recebe a recompensa de bloco. Veja a [página 18](trilha-6/18-tecnologia-explicada.md).
+
+Prova de trabalho (*proof of work*)
+:   Método usado pela Zcash para decidir quem registra o próximo bloco: ganha quem resolve primeiro o quebra-cabeça. Na Zcash, ele se chama Equihash.
+
+ASIC
+:   Máquina feita para uma única tarefa. Na Zcash, são os computadores usados para minerar.
+
+Dificuldade
+:   Medida de quão difícil está o quebra-cabeça da mineração. Ela se ajusta sozinha para manter o ritmo médio dos blocos.
+
+Servidor de dados (lightwalletd, Zaino)
+:   Programa que entrega às carteiras de celular os dados da blockchain e repassa os envios para um nó. Não lê o conteúdo de um envio blindado, mas vê o endereço IP de quem se conecta.
+
+Indexador
+:   Programa que organiza os dados da blockchain para que carteiras e exploradores encontrem rápido o que precisam. O Zaino é um exemplo.
+
+Zebra
+:   O principal programa de nó da Zcash, mantido pela Zcash Foundation.
+
+Zallet
+:   Carteira que funciona junto com um nó completo, criada para substituir a carteira do programa antigo, o zcashd. Está em fase de testes (beta).
+
 Endereço transparente
 :   Tipo de endereço da Zcash cujas transações ficam visíveis publicamente, como no Bitcoin. Em geral começa com a letra *t*.
 
@@ -152,6 +185,9 @@ NEAR Intents
 
 P2P (pessoa a pessoa)
 :   Negociação feita diretamente entre duas pessoas, sem uma empresa que guarde o dinheiro no meio. A sigla vem de *peer-to-peer*.
+
+Computador quântico
+:   Tipo de computador em desenvolvimento que, no futuro, poderá quebrar parte da criptografia usada hoje. Por isso, a Zcash já discute proteções contra ele.
 
 Código aberto
 :   Software cujo código pode ser lido, examinado e verificado por qualquer pessoa. Não significa, por si só, que ele seja seguro, mas permite a conferência.

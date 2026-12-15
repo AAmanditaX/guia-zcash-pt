@@ -31,7 +31,8 @@ Hoje o trabalho está dividido entre várias organizações. Esta é uma visão 
 | **Shielded Labs** | Organização sem fins lucrativos sediada na Suíça, mantida por doações. Faz pesquisa de longo prazo, como a proposta Crosslink e estudos sobre segurança futura. |
 | **Project Tachyon** | Equipe de pesquisa e desenvolvimento do protocolo. |
 | **Valar Group** | Equipe de desenvolvimento que publica o Zakura, uma variante do Zebra, e criou a cadeia usada nas votações de coinholders. |
-| **ZingoLabs** | Desenvolve o Zaino, um serviço que entrega dados da blockchain para aplicativos. É a equipe por trás da Zingo. |
+| **ZingoLabs** | Equipe por trás da Zingo. Criou o Zaino, um serviço que entrega dados da blockchain para aplicativos, e, em novembro de 2026, lançou outro serviço com a mesma função, o zingod. |
+| **Umbriel Systems** | Empresa do desenvolvedor principal do Zaino, que passou a publicá-lo em novembro de 2026. Veja a [página 18](../trilha-6/18-tecnologia-explicada.md). |
 
 ### E a ECC?
 

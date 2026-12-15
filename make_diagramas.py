@@ -1,5 +1,6 @@
 import sys, os
-OUT = "/home/claude/guia-zcash-pt/docs/assets/diagramas"
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "assets", "diagramas")
+PREVIEW = os.environ.get("PREVIEW_DIR")  # opcional: pasta para prévias com cores fixas
 FG="var(--md-default-fg-color)"; FG2="var(--md-default-fg-color--light)"; LINE="var(--md-default-fg-color--lighter)"
 BG="var(--md-default-bg-color)"; PRI="var(--md-primary-fg-color)"; PRIT="var(--md-primary-bg-color)"
 SOFT="var(--md-code-bg-color)"
@@ -127,7 +128,39 @@ def decisao():
     b.append(text(380,258,"As votações informam a decisão. Para valer, a mudança precisa de uma ZIP e de uma atualização de rede.",12.5,400,FG2))
     return svg(760,286,"O caminho de uma mudança na Zcash","Cinco etapas em sequência: proposta (ZIP), debate no fórum e no GitHub, sinais por votações consultivas, implementação do software e ativação em uma atualização de rede. Uma faixa lembra que as votações informam a decisão, mas a mudança só vale com uma ZIP e uma atualização de rede.",b,"decisao")
 
-files={"pools.svg":pools(),"escada-chaves.svg":chaves(),"quem-ve-o-que.svg":visivel(),"caminho-decisao.svg":decisao()}
+# ---- E: caminho de uma transacao
+def caminho():
+    b=[]
+    b.append(text(380,22,"O caminho de um envio blindado",15,700))
+    etapas=[("1","Carteira","Monta o envio e a prova no seu aparelho"),
+            ("2","Servidor","lightwalletd ou Zaino repassa ao nó"),
+            ("3","Nó","O Zebra confere e põe na fila (mempool)"),
+            ("4","Rede","Outros nós recebem e conferem também"),
+            ("5","Bloco","Quem minera inclui o envio, a cada 25 s em média"),
+            ("6","Quem recebe","A carteira reconhece o pagamento com a chave")]
+    w=112; gap=13; x0=10
+    for i,(n,t,sub) in enumerate(etapas):
+        x=x0+i*(w+gap); cx=x+w/2
+        b.append(rect(x,44,w,158,BG,PRI,12,None,2))
+        b.append(f'<circle cx="{cx}" cy="72" r="14" style="fill:{PRI}"/>')
+        b.append(text(cx,77,n,14,700,PRIT))
+        b.append(text(cx,110,t,14.5,700))
+        words=sub.split(); lines=[]; cur=""
+        for wd in words:
+            if len(cur+" "+wd)>15 and cur: lines.append(cur); cur=wd
+            else: cur=(cur+" "+wd).strip()
+        lines.append(cur)
+        for k,l in enumerate(lines[:4]): b.append(text(cx,134+k*16,l,12,400,FG2))
+        if i<5:
+            ax=x+w+1
+            b.append(f'<path d="M{ax} 123 L{ax+7} 123" style="stroke:{PRI};stroke-width:2"/>')
+            b.append(f'<path d="M{ax+5} 118 L{ax+11} 123 L{ax+5} 128 Z" style="fill:{PRI}"/>')
+    b.append(rect(10,222,740,58,SOFT,LINE,10,None,1.5))
+    b.append(text(380,246,"Em todo o caminho, o valor e os endereços seguem lacrados.",13.5,700))
+    b.append(text(380,266,"O servidor de dados, porém, pode ver de onde a conexão veio: o seu endereço IP.",12.5,400,FG2))
+    return svg(760,294,"O caminho de um envio blindado na Zcash","Seis etapas em sequência: a carteira monta o envio e a prova no aparelho; um servidor de dados (lightwalletd ou Zaino) repassa ao nó; o nó Zebra confere e coloca na fila; outros nós da rede recebem e conferem; quem minera inclui o envio em um bloco, a cada 25 segundos em média; a carteira de quem recebe reconhece o pagamento com a chave. Uma faixa lembra que o valor e os endereços seguem lacrados, mas o servidor de dados pode ver o endereço IP de quem envia.",b,"caminho")
+
+files={"pools.svg":pools(),"escada-chaves.svg":chaves(),"quem-ve-o-que.svg":visivel(),"caminho-decisao.svg":decisao(),"caminho-transacao.svg":caminho()}
 for n,s in files.items():
     assert "\n\n" not in s
     open(os.path.join(OUT,n),"w").write(s)
@@ -136,5 +169,5 @@ for n,s in files.items():
         .replace("var(--md-default-fg-color)","#1d1f27").replace("var(--md-default-bg-color)","#ffffff")
         .replace("var(--md-primary-fg-color)","#3f51b5").replace("var(--md-primary-bg-color)","#ffffff")
         .replace("var(--md-code-bg-color)","#f1f2f6").replace('width="100%"','width="760"'))
-    open("/tmp/prev_"+n,"w").write(p)
+    if PREVIEW: open(os.path.join(PREVIEW,"prev_"+n),"w").write(p)
 print("ok")
