@@ -73,12 +73,23 @@ O intervalo médio entre os blocos já mudou algumas vezes:
 
 **Os cuidados.** A NU7 criou limites para a quantidade de operações blindadas em cada bloco. Isso evita que as carteiras de celular tenham de baixar dados demais. A proposta também lembra que blocos mais frequentes dão a quem observa uma informação mais precisa sobre **quando** um envio aconteceu.
 
+## A NU8: as primeiras proteções contra computadores quânticos
+
+Os **computadores quânticos** são máquinas que, no futuro, poderão quebrar parte da criptografia usada hoje. A Zcash começou a se preparar para isso com a **NU8**, ativada em 17 de dezembro de 2026, no bloco 3.685.000. Segundo a Zcash Foundation, ela trouxe:
+
+- **Endereços transparentes pós-quânticos.** Um tipo novo de endereço transparente, protegido por um sistema de assinatura chamado **Bonsai**, desenhado para resistir a computadores quânticos.
+- **Um formato novo de transação**, o V7, que informa a taxa de forma explícita.
+- **O fechamento da Sapling para valores novos.** A [página 12](../trilha-5/12-pools.md) explica.
+- **Um jeito de tirar ZEC de circulação.** Uma transação pode retirar ZEC, que volta aos poucos nas recompensas de bloco futuras, pelo Mecanismo de Sustentabilidade da Rede (NSM).
+- **A mudança dos 8% da ZCG para um cofre**, como conta a [página 15](15-governanca-e-votacoes.md).
+
+!!! info "E o lado blindado?"
+    A proteção nova vale para o lado **transparente**. As transações blindadas ainda não têm uma proteção desse tipo. Segundo a ZIP 219, a Ironwood e, mais tarde, o projeto **Tachyon** são passos em direção a um lado blindado totalmente protegido contra computadores quânticos.
+
 ## O que vem por aí
 
-Duas propostas estão em discussão em dezembro de 2026. Elas ainda são **rascunhos** e podem mudar:
-
-- **Blocos a cada 20 segundos.** É a ZIP 223, que teve apoio nas consultas descritas na [página 15](15-governanca-e-votacoes.md). Ela precisa entrar em uma atualização de rede para valer.
-- **NU8.** A ZIP 280 descreve uma atualização com as primeiras proteções contra os **computadores quânticos**, máquinas que, no futuro, poderão quebrar parte da criptografia usada hoje. Ela também começa a encerrar a entrada de dinheiro novo na pool Sapling.
+- **Blocos a cada 20 segundos.** É a ZIP 223, que teve apoio nas consultas descritas na [página 15](15-governanca-e-votacoes.md). Ela não entrou na NU8 e ainda é um **rascunho**. Para valer, precisa entrar em uma atualização de rede.
+- **Proteção quântica no lado blindado.** É o próximo passo anunciado, mas, em dezembro de 2026, ainda sem data.
 
 Para acompanhar essas mudanças, veja a [página 14](../trilha-4/14-onde-acompanhar.md).
 
@@ -102,4 +113,8 @@ Para acompanhar essas mudanças, veja a [página 14](../trilha-4/14-onde-acompan
 - [ZIP 218: blocos a cada 25 segundos (em inglês)](https://zips.z.cash/zip-0218): motivos, limites de operações por bloco, emissão diária e efeitos na privacidade.
 - [ZIP 259: implantação da NU7 (em inglês)](https://zips.z.cash/zip-0259): o que a NU7 mudou, incluindo as taxas enviadas ao NSM.
 - [ZIP 223: blocos a cada 20 segundos (rascunho, em inglês)](https://zips.z.cash/zip-0223): proposta em discussão.
-- [ZIP 280: implantação da NU8 (rascunho, em inglês)](https://zips.z.cash/zip-0280): primeiras proteções contra computadores quânticos e fim da entrada de valores na Sapling.
+- [Zebra 8.0.0 e a ativação da NU8 (Zcash Foundation, em inglês)](https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/): bloco de ativação e o que a NU8 trouxe.
+- [ZIP 280: implantação da NU8 (em inglês)](https://zips.z.cash/zip-0280): lista das mudanças da NU8.
+- [ZIP 273](https://zips.z.cash/zip-0273) e [ZIP 274](https://zips.z.cash/zip-0274) (em inglês): endereços transparentes pós-quânticos e assinaturas Bonsai.
+- [ZIP 219: fim das entradas na Sapling (em inglês)](https://zips.z.cash/zip-0219): motivo da mudança e o caminho para um lado blindado protegido contra computadores quânticos.
+- [ZIP 233: retirada de valores de circulação (em inglês)](https://zips.z.cash/zip-0233): como o ZEC retirado volta nas recompensas de bloco futuras.

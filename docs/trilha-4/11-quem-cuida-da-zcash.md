@@ -62,11 +62,12 @@ Programar, pesquisar e revisar segurança custa dinheiro. Na Zcash, uma parte de
 |---|---|---|
 | 2020 a 2024 | 80% | 20%, divididos entre a ECC, a Zcash Foundation e as subvenções comunitárias |
 | Nov. 2024 a nov. 2025 | 80% | 8% para a Zcash Community Grants e 12% guardados em um "cofre" (*lockbox*) |
-| Desde nov. 2025 | 80% | 8% para a Zcash Community Grants e 12% para o **Fundo controlado por coinholders**, até o terceiro halving, em 2028 |
+| Nov. 2025 a dez. 2026 | 80% | 8% para a Zcash Community Grants e 12% para o **Fundo controlado por coinholders** |
+| Desde 17 de dez. 2026 (NU8) | 80% | 8% para um novo cofre, o **Future Dev and Legal Defense Fund**, e 12% para o Fundo controlado por coinholders, até a terceira divisão da recompensa (*halving*), em 2028 |
 
 Dois nomes aparecem muito nessa conversa:
 
-- **Zcash Community Grants (ZCG).** Um comitê que escolhe e financia equipes independentes que trabalham em desenvolvimento e em outros projetos de interesse público da Zcash. Os valores são administrados pela Financial Privacy Foundation (FPF), e o trabalho é pago conforme as etapas são cumpridas.
+- **Zcash Community Grants (ZCG).** Um comitê que escolhe e financia equipes independentes que trabalham em desenvolvimento e em outros projetos de interesse público da Zcash. Os valores são administrados pela Financial Privacy Foundation (FPF), e o trabalho é pago conforme as etapas são cumpridas. Desde a NU8, a ZCG não recebe mais a fatia de 8% e segue com os recursos que já tinha.
 - **Fundo controlado por coinholders.** Os **coinholders**, ou seja, as pessoas que têm ZEC, votam diretamente sobre se e como esse dinheiro será usado, em geral para pagar por trabalhos que já foram concluídos.
 
 ## 3. Quem decide o que muda
@@ -75,13 +76,13 @@ Não há uma central de decisões. Existem alguns mecanismos que se complementam
 
 **As propostas (ZIPs).** *Zcash Improvement Proposals* são documentos públicos em que qualquer pessoa pode sugerir uma mudança. Eles são discutidos abertamente, e os editores do processo os organizam. É o caminho oficial das ideias técnicas.
 
-**As atualizações de rede.** Uma mudança só passa a valer quando as equipes de software a incluem em uma atualização (chamada **NU**, de *Network Upgrade*) e as pessoas que operam a rede instalam essa versão. Foi assim com a Ironwood (NU6.3) e a NU7.
+**As atualizações de rede.** Uma mudança só passa a valer quando as equipes de software a incluem em uma atualização (chamada **NU**, de *Network Upgrade*) e as pessoas que operam a rede instalam essa versão. Foi assim com a Ironwood (NU6.3), a NU7 e a NU8.
 
 **As consultas à comunidade.** Para temas que envolvem dinheiro e rumos do projeto, há consultas organizadas por grupos da comunidade, incluindo painéis de opinião e a **votação de coinholders**. Nas votações mais recentes, o voto é feito por meio de uma cadeia criada para isso, que permite que o peso do voto venha do saldo de ZEC sem expor o saldo de cada participante, e o que conta é o saldo blindado.
 
-### Um exemplo em andamento
+### Um exemplo recente
 
-Em novembro de 2026, coinholders e painéis da comunidade votaram o futuro dos 8% que hoje vão para a ZCG. Entre as opções, a que reuniu maior apoio entre os coinholders foi redirecionar essa parcela para um novo cofre, chamado **Future Dev and Legal Defense Fund**. Os grupos organizadores chamaram o resultado de "consenso aproximado". **Ainda não é uma decisão final**: para valer, ela depende de uma atualização de rede (chamada NU 7.1) e de uma proposta futura que defina como o dinheiro do cofre poderá ser usado.
+Em novembro de 2026, coinholders e painéis da comunidade votaram o futuro dos 8% que iam para a ZCG. Entre as opções, a que reuniu maior apoio entre os coinholders foi redirecionar essa parcela para um novo cofre, chamado **Future Dev and Legal Defense Fund**. Os grupos organizadores chamaram o resultado de "consenso aproximado". A mudança passou a valer com a atualização **NU8**, em 17 de dezembro de 2026. Como o dinheiro do cofre poderá ser usado ainda depende de uma proposta futura.
 
 Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só depois o software é atualizado. A [página 15](../trilha-6/15-governanca-e-votacoes.md) explica esse caminho em detalhe.
 

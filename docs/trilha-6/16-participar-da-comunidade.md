@@ -57,7 +57,7 @@ Quem tem um projeto que beneficia a Zcash pode pedir apoio financeiro à **Zcash
 
 O comitê publicou orientações para esses pedidos. Em resumo:
 
-- **Comece pequeno.** A ZCG espera que a pessoa já tenha trabalhos para mostrar. Quem está chegando pode começar por tarefas menores, como os *bounties*.
+- **Comece pequeno.** A ZCG espera que a pessoa já tenha trabalhos para mostrar. Quem está chegando pode começar por tarefas menores, como as tarefas pagas (*bounties*).
 - **Converse antes.** Conte a ideia no Fórum e ouça a comunidade.
 - **Explique com clareza:** qual é o problema, o que você vai fazer, quem se beneficia, quem é a equipe, quanto custa, em quanto tempo e como saber se deu certo.
 

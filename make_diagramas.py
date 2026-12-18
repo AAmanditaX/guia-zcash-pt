@@ -25,7 +25,7 @@ def pools():
     b=[]
     pools=[("Transparente","2016","Paredes de vidro","Ativa","on",True),
            ("Sprout","2016","Sala fechada","Fechada","off",False),
-           ("Sapling","2018","Sala fechada","Ativa","on",False),
+           ("Sapling","2018","Sala fechada","Só saída","warn",False),
            ("Orchard","2022","Sala fechada","Só saída","warn",False),
            ("Ironwood","2026","Sala fechada","Ativa","on",False)]
     w=138; gap=12; x0=10
@@ -50,7 +50,7 @@ def pools():
     b.append(text((xs+xe)/2,293,"Cada pool blindada só paga o que já entrou nela.",12.5,400,FG2))
     b.append(text(x0+w/2,276,"Aqui o saldo",12.5,400,FG2))
     b.append(text(x0+w/2,293,"é visível a todos.",12.5,400,FG2))
-    return svg(760,320,"Diagrama das pools da Zcash","Cinco compartimentos lado a lado: transparente (ativa), Sprout (fechada), Sapling (ativa), Orchard (só saída) e Ironwood (ativa). Uma seta mostra a migração da Orchard para a Ironwood. Uma faixa lembra a regra da catraca: cada pool blindada só paga o que já entrou nela.",b,"pools")
+    return svg(760,320,"Diagrama das pools da Zcash","Cinco compartimentos lado a lado: transparente (ativa), Sprout (fechada), Sapling (só saída), Orchard (só saída) e Ironwood (ativa). Uma seta mostra a migração da Orchard para a Ironwood. Uma faixa lembra a regra da catraca: cada pool blindada só paga o que já entrou nela.",b,"pools")
 
 # ---- B: escada de chaves
 def chaves():

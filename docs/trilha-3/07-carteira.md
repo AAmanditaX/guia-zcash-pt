@@ -46,8 +46,8 @@ Elas diferem mais em outro ponto: a proteção do **endereço IP**, o número qu
 
 | Carteira | Troca dentro do aplicativo | Proteção do IP |
 |---|---|---|
-| **Noir** | NEAR Intents | **Só na saída da Orchard**, a pool antiga. O recurso se chama envio privado (*Private Broadcast*), já vem ligado e usa o **ZeroIndexer**, explicado abaixo. Os pagamentos do dia a dia, feitos na Ironwood, e a sincronização usam a conexão comum. Para a migração, o aplicativo também sugere usar o NymVPN ou o Tor por fora. |
-| **Vizor** | NEAR Intents | **Tor**, opcional, no celular e no computador. No computador, cobre a sincronização e os envios e, se o Tor falhar, a carteira bloqueia a conexão direta. |
+| **Noir** | NEAR Intents | **Só na saída da Orchard**, a pool antiga. O recurso se chama envio privado (*Private Broadcast*), já vem ligado e usa o **ZeroIndexer**, explicado abaixo. Os pagamentos do dia a dia, feitos na Ironwood, e a sincronização usam a conexão comum. Para a migração, o aplicativo também sugere usar a NymVPN ou a Tor por fora. |
+| **Vizor** | NEAR Intents | **Tor**, opcional, no celular e no computador. No computador, cobre a sincronização e os envios e, se a Tor falhar, a carteira bloqueia a conexão direta. |
 | **Zingo** | NEAR Intents e outros serviços, reunidos pelo SwapKit | **Nym**. No celular, fica sempre ligada; no computador, dá para desligar, e ela volta ligada ao reabrir o programa. Cobre os pagamentos, mas não a sincronização nem as cotações de troca. |
 | **Zkool** | NEAR Intents | **Tor**, **Nym** ou outro intermediário, à escolha da pessoa, para falar com os servidores da Zcash. |
 | **Zodl** | NEAR Intents | **Tor**, opcional, em fase de testes (beta). Cobre os envios, os dados das transações e as cotações. |
@@ -146,14 +146,14 @@ Com a carteira pronta, vamos tratar das dúvidas mais comuns sobre a Zcash e de 
 - [Zodl: Zcash Wallet (F-Droid, IzzyOnDroid)](https://apt.izzysoft.de/ftp/repo/fdroid/index/apk/co.electriccoin.zcash.foss?repo=main): autoria (ZODL) e licença MIT.
 - [Zodl: Zcash Wallet (App Store, em inglês)](https://apps.apple.com/us/app/zodl-zcash-wallet/id1672392439): idiomas informados para a versão de iPhone.
 - [Vizor (site oficial, em inglês)](https://vizor.cash/): troca pelo NEAR Intents.
-- [Zcash Wallets With Tor (site da Vizor, em inglês)](https://vizor.cash/blog/zcash-tor-wallet/): como funciona o Tor na Vizor e comparação com outras carteiras, feita pela própria Vizor.
+- [Zcash Wallets With Tor (site da Vizor, em inglês)](https://vizor.cash/blog/zcash-tor-wallet/): como funciona a Tor na Vizor e comparação com outras carteiras, feita pela própria Vizor.
 - [Zingo para celular](https://github.com/zingolabs/zingo-mobile) e [Zingo para computador](https://github.com/zingolabs/zingo-pc) (GitHub, em inglês): serviços de troca e o que passa, ou não, pela rede Nym.
 - [Zkool (GitHub, em inglês)](https://github.com/hhanh00/zkool2): opções de conexão (direta, Tor, Nym ou intermediário) e troca pelo NEAR Intents.
 - [Noir (site oficial, em inglês)](https://www.zknoir.com/): redes, carteiras de hardware e versões previstas.
 - [Documentação da Noir (em inglês)](https://docs.zknoir.com/): troca pelo NEAR Intents, envio privado e limites de cada carteira de hardware.
-- [Noir (GitHub, em inglês)](https://github.com/NoirWallet/noir-wallet): código, aviso sobre o uso de NymVPN ou Tor e indicação das auditorias.
+- [Noir (GitHub, em inglês)](https://github.com/NoirWallet/noir-wallet): código, aviso sobre o uso da NymVPN ou da Tor e indicação das auditorias.
 - [Relatórios de auditoria da BlockSec (GitHub, em inglês)](https://github.com/blocksecteam/audit-reports): auditorias da Noir de junho e dezembro de 2026.
 - [ZeroIndexer (GitHub da Shielded Labs, em inglês)](https://github.com/ShieldedLabs/zero-indexer): como funciona, por que começou pela migração da Orchard para a Ironwood e o que ainda não protege.
 - [A rede Nym (site oficial, em inglês)](https://nym.com/mixnet): como ela mistura as mensagens de várias pessoas.
-- [Como ativar a proteção do Tor (suporte da Zodl, em inglês)](https://support.zodl.com/article/17-enabling-tor-protection): o que passa pelo Tor na Zodl.
+- [Como ativar a proteção da Tor (suporte da Zodl, em inglês)](https://support.zodl.com/article/17-enabling-tor-protection): o que passa pela Tor na Zodl.
 - [Zcash activates Ironwood (Forklog, em inglês)](https://forklog.com/en/news/zcash-activates-ironwood-update-following-critical-vulnerability): as carteiras compatíveis com a Ironwood oferecem a migração do saldo da Orchard.

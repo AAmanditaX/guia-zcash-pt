@@ -41,10 +41,10 @@ Parte de cada bloco novo é separada para financiar o desenvolvimento da Zcash. 
 
 Alguns detalhes úteis:
 
-- **O comitê da ZCG** é escolhido por um painel da comunidade chamado **ZCAP** (veja abaixo). As cadeiras são preenchidas em duas eleições por ano, em junho e em dezembro, e cada mandato dura um ano. O comitê tem cinco membros. Segundo o OpenZcash, há em dezembro de 2026 uma eleição de três cadeiras, com votação até 17 de dezembro. A composição atual do comitê está na página da ZCG no OpenZcash.
+- **O comitê da ZCG** é escolhido por um painel da comunidade chamado **ZCAP** (veja abaixo). As cadeiras são preenchidas em duas eleições por ano, em junho e em dezembro, e cada mandato dura um ano. O comitê tem cinco membros. A composição atual do comitê está na página da ZCG no OpenZcash.
 - **Para pedir uma subvenção na ZCG**, a pessoa segue as instruções do site da ZCG. O comitê recomenda que quem pensa em se candidatar converse antes no fórum, para receber a opinião da comunidade.
 - **A ZCG publica atas** das reuniões do comitê no fórum, com o link para o painel de acompanhamento das subvenções.
-- **O prazo é definido.** Se nada novo for aprovado, depois do *halving* de 2028 a recompensa volta a ir inteira para quem minera.
+- **O prazo é definido.** Se nada novo for aprovado, depois da divisão da recompensa (*halving*) de 2028 a recompensa volta a ir inteira para quem minera.
 
 ## Os painéis: o ZCAP e os outros
 
@@ -73,7 +73,7 @@ As consultas são organizadas em conjunto por cinco grupos: Project Tachyon, Val
 
 ### A votação da NU7 (agosto e setembro)
 
-Foi a primeira consulta de coinholders feita pela Zodl. O saldo foi registrado em 24 de agosto de 2026 e a votação terminou em 14 de setembro. Participaram quase 2,4 milhões de ZEC, cerca de dois terços da pool Ironwood elegível. Cerca de 99,9% dos votos foram a favor de reduzir o intervalo entre blocos de 75 para 25 segundos, e cerca de 98,9% preferiram manter a regra atual de *halvings*. A consulta foi descrita como **de opinião**: ela não alterou as regras da rede por si só.
+Foi a primeira consulta de coinholders feita pela Zodl. O saldo foi registrado em 24 de agosto de 2026 e a votação terminou em 14 de setembro. Participaram quase 2,4 milhões de ZEC, cerca de dois terços da pool Ironwood elegível. Cerca de 99,9% dos votos foram a favor de reduzir o intervalo entre blocos de 75 para 25 segundos, e cerca de 98,9% preferiram manter a regra atual de divisões da recompensa (*halvings*). A consulta foi descrita como **de opinião**: ela não alterou as regras da rede por si só.
 
 ### O futuro dos 8% da ZCG (novembro e dezembro)
 
@@ -95,7 +95,7 @@ Participaram cerca de 2,3 milhões de ZEC por pergunta, aproximadamente 13,5% da
 | Encerrar a ZCG, sem novas subvenções, e enviar o que sobrar ao cofre | 20,0% | 73,8% | 6,2% |
 | Criar o cofre para os 8% e manter a ZCG, com 50 mil ZEC para o NSM | 54,1% | 34,9% | 11,0% |
 | Renomear como *Zcash Adoption Pool* | 44,8% | 42,1% | 13,1% |
-| Manter o financiamento e a operação atuais da ZCG até o *halving* de 2028 | 59,6% | 30,8% | 9,6% |
+| Manter o financiamento e a operação atuais da ZCG até a divisão da recompensa de 2028 | 59,6% | 30,8% | 9,6% |
 | Reduzir o intervalo entre blocos de 25 para 20 segundos, se for seguro | 72,4% | 11,7% | 15,9% |
 
 A própria Zcash Foundation descreve a consulta do ZCAP como **consultiva**: ela "ajuda a informar discussões mais amplas da comunidade, em vez de determinar resultados por si só", e seus resultados serão considerados junto com os dos demais grupos de consulta. A página da Fundação traz apenas os números do ZCAP.
@@ -109,10 +109,24 @@ A **Zcash Brasil** foi representada por **18 membros votantes**.
 
 Por isso, os organizadores consideraram desnecessária uma segunda rodada de votação.
 
-!!! warning "Ainda não é uma decisão final"
-    O resultado das consultas é o ponto de partida. Para valer, a mudança precisa ser incluída em uma **atualização de rede (NU 7.1)**. As equipes vão preparar o software e combinar a data de ativação, que ainda não foi definida. Depois da ativação, os 8% passam a ir para o cofre, e a ZCG deve transferir 50 mil ZEC para o Mecanismo de Sustentabilidade da Rede (NSM) em até 30 dias. As regras de retirada do cofre e a forma de gastar o dinheiro dependem de uma proposta futura. A proposta do cofre recebeu o número **ZIP 1018** e, em dezembro de 2026, ainda é um rascunho. O texto está em [zips.z.cash](https://zips.z.cash/zip-1018). Confira o andamento no fórum e na página de ZIPs.
+!!! info "O que aconteceu depois"
+    A consulta foi chamada de NU7.1, mas o cofre acabou entrando na atualização **NU8**, ativada em **17 de dezembro de 2026**. Desde então, os 8% vão para o cofre, e a ZCG deve transferir 50 mil ZEC para o Mecanismo de Sustentabilidade da Rede (NSM) em até 30 dias. As regras de retirada do cofre e a forma de gastar o dinheiro dependem de uma proposta futura. A proposta do cofre é a [**ZIP 1018**](https://zips.z.cash/zip-1018).
+
+    Os **blocos a cada 20 segundos** não entraram na NU8. A proposta (ZIP 223) continua como rascunho, como mostra a [página 18](18-tecnologia-explicada.md).
 
 Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem o apoio, as equipes preparam o software e só a atualização de rede torna a mudança realidade.
+
+### A eleição da ZCG (dezembro)
+
+Entre 3 e 17 de dezembro, o ZCAP elegeu três dos cinco membros do comitê da ZCG. Havia 18 candidaturas, e cada pessoa podia aprovar quantos nomes quisesse. Os três mais votados foram reeleitos:
+
+| Candidatura | Aprovações |
+|---|---|
+| Zerodartz | 71 (61,2%) |
+| Hanh | 65 (56,0%) |
+| Artkor | 60 (51,7%) |
+
+Os três cumprem mandato de 1.º de janeiro a 31 de dezembro de 2027. O resultado completo, com todas as candidaturas, foi publicado pela Zcash Foundation no fórum.
 
 ## Como acompanhar
 
@@ -137,7 +151,7 @@ Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem
 
 **Processo e financiamento**
 
-- [ZIP 1016: Community and Coinholder Funding Model (espelho, em inglês)](https://zcash-zips-qedit.netlify.app/zip-1016): 8% e 12% até o terceiro *halving*, fundo controlado por coinholders e votações trimestrais.
+- [ZIP 1016: Community and Coinholder Funding Model (espelho, em inglês)](https://zcash-zips-qedit.netlify.app/zip-1016): 8% e 12% até a terceira divisão da recompensa (*halving*), fundo controlado por coinholders e votações trimestrais.
 - [NU6.1: Coinholder-Directed Retroactive Grants Program (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/nu6-1-coinholder-directed-retroactive-grants-program/51713): contexto da ZIP 1015, da ZIP 1016, da NU6.1 e do programa de subvenções retroativas.
 - [Zcash (Blockworks Token Transparency, em inglês)](https://blockworks.com/token-transparency/filing/zcash): ativação da NU6.1 em 24 de novembro de 2025 e o fundo controlado por coinholders.
 - [ZCG Grants: Guidance for Non-Technical Applications (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zcg-grants-guidance-for-non-technical-applications/52214): comunicado do comitê da ZCG, com a recomendação de conversar no fórum antes de se candidatar.
@@ -157,6 +171,8 @@ Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem
 - [Zcash holders back 25-second blocks in NU7 vote (crypto.news, em inglês)](https://crypto.news/zcash-holders-back-25-second-blocks-in-nu7-vote/): saldo registrado em 24 de agosto, cadeia da Valar Group, participação e resultados.
 - [NU7.1 Polling Results (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819): resultados de cada grupo e, na [mensagem 14](https://forum.zcashcommunity.com/t/nu7-1-polling-results/59819/14), o comunicado dos cinco grupos organizadores, de 1.º de dezembro de 2026.
 - [ZIP 1018: Future Dev and Legal Defense Fund Lockbox (zips.z.cash, em inglês)](https://zips.z.cash/zip-1018): rascunho da proposta do cofre e da transferência de 50 mil ZEC ao NSM.
+- [ZCAP Poll Now Open: ZCG Election – December 2026 (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zcap-poll-now-open-zcg-election-december-2026/59894): regras da eleição de dezembro e, na [mensagem 16](https://forum.zcashcommunity.com/t/zcap-poll-now-open-zcg-election-december-2026/59894/16), o resultado publicado pela Zcash Foundation em 17 de dezembro de 2026.
+- [Zebra 8.0.0 e a ativação da NU8 (Zcash Foundation, em inglês)](https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/): inclusão do cofre dos 8% (ZIP 1018) na NU8.
 - [Governance (OpenZcash, em inglês)](https://openzcash.org/governance): resultados da consulta de 16 de novembro a 1.º de dezembro de 2026 (coinholders e ZCAP), situação da NU 7.1 (ativação pendente), o anúncio do consenso aproximado e os 50 mil ZEC para o NSM, previstos no rascunho.
 - [Zcash Community Grants (OpenZcash, em inglês)](https://openzcash.org/zcg): cadeiras do comitê, eleição de dezembro de 2026 e as fatias de 8% e 12%.
 - [ZCG Committee (OpenZcash, em inglês)](https://openzcash.org/zcg/committee): eleições semestrais pelo ZCAP, mandatos e atas.

@@ -118,7 +118,7 @@ OpenZcash
 :   Site e projeto de código aberto, criado por um membro da comunidade, que reúne dados públicos sobre o financiamento, a governança e o ecossistema da Zcash. Veja a [página 14](trilha-4/14-onde-acompanhar.md).
 
 Pool (pool blindada)
-:   Conjunto de valores guardados com a mesma tecnologia de privacidade. A Zcash teve várias ao longo do tempo (Sprout, Sapling, Orchard) e, desde julho de 2026, tem também a Ironwood.
+:   Conjunto de valores guardados com a mesma tecnologia de privacidade. A Zcash teve várias ao longo do tempo (Sprout, Sapling, Orchard) e, desde julho de 2026, tem também a Ironwood. Desde dezembro de 2026, a Sapling e a Orchard só aceitam saídas.
 
 Ironwood
 :   Pool blindada criada pela atualização NU6.3, em 28 de julho de 2026, que usa o circuito de provas corrigido. A pool anterior, a Orchard, passou a aceitar apenas saídas.
@@ -187,7 +187,13 @@ P2P (pessoa a pessoa)
 :   Negociação feita diretamente entre duas pessoas, sem uma empresa que guarde o dinheiro no meio. A sigla vem de *peer-to-peer*.
 
 Computador quântico
-:   Tipo de computador em desenvolvimento que, no futuro, poderá quebrar parte da criptografia usada hoje. Por isso, a Zcash já discute proteções contra ele.
+:   Tipo de computador em desenvolvimento que, no futuro, poderá quebrar parte da criptografia usada hoje. A atualização NU8, de dezembro de 2026, trouxe as primeiras proteções da Zcash contra ele.
+
+Tachyon
+:   Projeto em desenvolvimento para uma nova versão do lado blindado da Zcash. Segundo a ZIP 219, é um dos passos para protegê-lo contra computadores quânticos.
+
+Pós-quântico, pós-quântica
+:   Que foi desenhado para resistir a computadores quânticos. Fala-se em criptografia pós-quântica e em sistema pós-quântico. Na Zcash, os endereços transparentes pós-quânticos usam assinaturas do tipo **Bonsai**. Veja a [página 18](trilha-6/18-tecnologia-explicada.md).
 
 Código aberto
 :   Software cujo código pode ser lido, examinado e verificado por qualquer pessoa. Não significa, por si só, que ele seja seguro, mas permite a conferência.

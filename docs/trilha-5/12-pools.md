@@ -25,18 +25,18 @@ Cada sala fechada foi construída em uma época, com a técnica disponível naqu
 
 Segundo uma análise publicada em novembro de 2026, estas são as pools que existiram e a situação de cada uma:
 
-| Pool | Surgiu em | Sistema de provas | Situação em novembro de 2026 |
+| Pool | Surgiu em | Sistema de provas | Situação em dezembro de 2026 |
 |---|---|---|---|
 | **Transparente** | Outubro de 2016 (lançamento) | Nenhum | Ativa |
 | **Sprout** | Outubro de 2016 (lançamento) | BCTV14 | Valores que ainda estiverem nela deixaram de poder ser gastos com a NU7, segundo a análise |
-| **Sapling** | 29 de outubro de 2018 | Groth16 | Ativa |
+| **Sapling** | 29 de outubro de 2018 | Groth16 | **Ativa para saídas, fechada para novos depósitos** desde a NU8, de 17 de dezembro de 2026 |
 | **Orchard** | 31 de maio de 2022 (NU5) | Halo 2 | Restrita desde a Ironwood: o valor só pode **sair** |
 | **Ironwood** | 28 de julho de 2026 (NU6.3) | Halo 2, o mesmo da Orchard | Ativa |
 
 Em linguagem simples:
 
 - A **Sprout** foi a primeira pool blindada e inaugurou a ideia. Hoje está fechada.
-- A **Sapling** tornou as transações blindadas muito mais práticas e continua em uso.
+- A **Sapling** tornou as transações blindadas muito mais práticas. Desde dezembro de 2026, está ativa para saídas e fechada para novos depósitos, como explicamos abaixo.
 - A **Orchard** usou o Halo 2, que dispensa a cerimônia inicial que vimos na [página 6](../trilha-2/06-como-funciona.md).
 - A **Ironwood** é a mais recente. Ela reaproveita o desenho da Orchard, com as mesmas chaves e o mesmo sistema de provas, mas é uma pool **separada**, com os seus próprios registros.
 
@@ -67,6 +67,12 @@ Em 2026, uma falha foi encontrada no circuito de provas da Orchard, como contamo
 
 Segundo reportagens, não é preciso criar uma carteira nova nem trocar de endereço por causa disso.
 
+## Dezembro de 2026: a vez da Sapling
+
+Em 17 de dezembro de 2026, a atualização **NU8** mudou as regras da Sapling: ela continua **ativa para saídas**, mas está **fechada para novos depósitos**. A regra é a mesma da Orchard: o que já está lá pode sair ou ser dividido, mas nada novo entra.
+
+O motivo é a preparação para os **computadores quânticos**. Segundo a proposta que fez a mudança (ZIP 219), a Sapling não tem como proteger os fundos caso surja um computador quântico capaz de quebrar a sua criptografia. Já a Ironwood foi desenhada para permitir **recuperar** os fundos nesse caso. Por isso, a ideia é que o saldo da Sapling também migre, aos poucos, para a Ironwood.
+
 ## E eu, preciso decidir alguma coisa?
 
 Na prática, **quase nada**. A carteira escolhe a pool e usa o endereço unificado (que vimos na página 5) para que você não precise pensar nisso. O que vale fazer:
@@ -87,4 +93,6 @@ Na prática, **quase nada**. A carteira escolhe a pool e usa o endereço unifica
 - [Zcash activates Ironwood upgrade (The Block, em inglês)](https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934): ativação da Ironwood.
 - [What Are Zcash Shielded Pools and How Have They Evolved? (Gemini Cryptopedia, em inglês)](https://www.gemini.com/es/cryptopedia/what-are-zcash-shielded-pools-and-how-have-they-evolved): a Sprout como pool original e a Sapling, de 2018, como avanço de praticidade.
 - [Zcash activates Ironwood update (Forklog, em inglês)](https://forklog.com/en/news/zcash-activates-ironwood-update-following-critical-vulnerability): migração feita pelas carteiras.
+- [ZIP 219: fim das entradas na Sapling (em inglês)](https://zips.z.cash/zip-0219): regra ativada pela NU8 e motivo da mudança.
+- [Zebra 8.0.0 e a ativação da NU8 (Zcash Foundation, em inglês)](https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/): o que a NU8 trouxe, incluindo o fechamento da Sapling.
 - [Zcash Ironwood upgrade (Galaxy, em inglês)](https://www.galaxy.com/insights/research/zcash-ironwood-upgrade): saída de fundos da Orchard pela catraca (*turnstile*).

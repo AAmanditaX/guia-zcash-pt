@@ -65,7 +65,7 @@ As regras sobre criptoativos variam de lugar para lugar e mudam com o tempo. Est
 
 - [Noções básicas da Zcash (documentação da Zcash, em inglês)](https://zcash.readthedocs.io/en/latest/rtd_pages/basics.html): privacidade opcional, o que continua visível em uma transação blindada e chave de visualização.
 - [Recomendações de privacidade (documentação da Zcash, em inglês)](https://zcash.readthedocs.io/en/latest/rtd_pages/privacy_recommendations_best_practices.html): a taxa é pública e a rede não esconde o endereço IP.
-- [Como ativar a proteção do Tor (suporte da Zodl, em inglês)](https://support.zodl.com/article/17-enabling-tor-protection): uso da rede Tor para proteger o endereço IP.
+- [Como ativar a proteção da Tor (suporte da Zodl, em inglês)](https://support.zodl.com/article/17-enabling-tor-protection): uso da rede Tor para proteger o endereço IP.
 - [Por que a privacidade é tão importante? (z.cash, em inglês)](https://z.cash/learn/why-is-privacy-so-important/): privacidade como poder de escolher o que compartilhar e com quem.
 - [Como blindar ZEC transparente (suporte da Zodl, em inglês)](https://support.zodl.com/article/36-shielding-transparent-zec): a carteira pede que o saldo seja blindado antes de ser gasto.
 - [ZIP 315: boas práticas para carteiras (zips.z.cash, em inglês)](https://zips.z.cash/zip-0315): proposta que recomenda guardar o saldo do lado blindado.
