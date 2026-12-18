@@ -91,6 +91,12 @@ Prova de conhecimento zero
 zk-SNARK
 :   O tipo específico de prova de conhecimento zero usado pela Zcash. O nome é uma sigla em inglês e não precisa ser decorado para entender o resto do guia.
 
+Estatísticas de uso (*analytics*)
+:   Informações que um aplicativo envia à própria equipe sobre como ele é usado, como as telas abertas e os botões tocados. Algumas carteiras permitem desligar esse envio.
+
+Relatório de falhas
+:   Registro técnico que um aplicativo envia à equipe quando trava ou apresenta um erro, para ajudar a corrigir o problema.
+
 Endereço IP
 :   Número que identifica a sua conexão na internet, parecido com o endereço do remetente em um envelope. A Zcash protege os dados da transação, mas não esconde o IP.
 

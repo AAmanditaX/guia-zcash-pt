@@ -59,6 +59,24 @@ Elas diferem mais em outro ponto: a proteção do **endereço IP**, o número qu
 !!! tip "Vale conferir nas configurações"
     Quando a proteção é opcional, é você quem precisa ligá-la. Se puder, ative antes da primeira sincronização. A carteira pode ficar um pouco mais lenta, o que é normal.
 
+### Coleta de dados
+
+Outro ponto que vale comparar é o que a **equipe da carteira** recebe sobre o seu uso. Muitos aplicativos enviam **estatísticas de uso**, como as telas que você abre, e **relatórios de falhas**, quando algo dá errado. Isso ajuda a melhorar o aplicativo, mas também é informação sobre você.
+
+| Carteira | O que a equipe recebe, segundo o projeto |
+|---|---|
+| **Noir** | A versão de 13 de dezembro de 2026 passou a enviar estatísticas de uso **por padrão**. Segundo a política de privacidade, elas podem incluir valores de transações, taxas e saldos, inclusive os protegidos, mas não endereços, chaves ou a frase-semente. **Dá para desligar** em *Settings > Security & Privacy* (Configurações > Segurança e Privacidade). |
+| **Vizor** | Diz não usar ferramentas de estatísticas, de publicidade nem de relatórios de falhas. Na App Store, declara que não coleta dados. |
+| **Zingo** | Na App Store, declara que não coleta dados. |
+| **Zkool** | Na App Store, declara que não coleta dados. |
+| **Zodl** | Recebe dados de uso **anônimos**: relatórios de falhas, erros, telas visitadas e o total de carteiras criadas. Diz não ter acesso às transações blindadas nem aos memorandos. Na App Store, declara coletar dados de diagnóstico, não vinculados à sua identidade. |
+
+!!! note "Como ler esta tabela"
+    As informações vêm do que cada projeto **declara** na política de privacidade ou na App Store. A Apple não confere essas declarações. A Noir é uma extensão do navegador e não está na App Store. Coleta de dados também é diferente da visibilidade do **endereço IP**, que vimos na seção anterior: mesmo uma carteira que não coleta nada se conecta a servidores que podem ver o seu IP.
+
+!!! tip "Vale conferir nas configurações"
+    Se a carteira tiver uma opção para desligar as estatísticas de uso, você pode desligá-la. A carteira continua funcionando normalmente.
+
 ### Outras carteiras
 
 Existem ainda muitas outras, e várias chegaram em 2026. Alguns exemplos, sem pretender esgotar a lista:
@@ -155,5 +173,9 @@ Com a carteira pronta, vamos tratar das dúvidas mais comuns sobre a Zcash e de 
 - [Relatórios de auditoria da BlockSec (GitHub, em inglês)](https://github.com/blocksecteam/audit-reports): auditorias da Noir de junho e dezembro de 2026.
 - [ZeroIndexer (GitHub da Shielded Labs, em inglês)](https://github.com/ShieldedLabs/zero-indexer): como funciona, por que começou pela migração da Orchard para a Ironwood e o que ainda não protege.
 - [A rede Nym (site oficial, em inglês)](https://nym.com/mixnet): como ela mistura as mensagens de várias pessoas.
+- [Política de privacidade da Noir (documentação, em inglês)](https://docs.zknoir.com/privacy-policy) e [histórico de versões da Noir (GitHub, em inglês)](https://github.com/NoirWallet/noir-wallet/blob/main/CHANGELOG.md): estatísticas de uso ligadas por padrão desde a versão 2.2.0, de 13 de dezembro de 2026, o que pode ser enviado e como desligar.
+- [Política de privacidade da Vizor (em inglês)](https://vizor.cash/privacy-policy.html): sem ferramentas de estatísticas, publicidade ou relatórios de falhas.
+- [Política de privacidade da Zodl (em inglês)](https://zodl.com/privacy-policy): dados de uso anônimos recebidos pela equipe.
+- Páginas na App Store brasileira da [Vizor](https://apps.apple.com/br/app/vizor-private-zcash-wallet/id6776591245), da [Zingo](https://apps.apple.com/br/app/zingo/id1668209531), da [Zkool](https://apps.apple.com/br/app/zkool/id6736854027) e da [Zodl](https://apps.apple.com/br/app/zodl-zcash-wallet/id1672392439): seção "Privacidade do app", consultada em dezembro de 2026.
 - [Como ativar a proteção da Tor (suporte da Zodl, em inglês)](https://support.zodl.com/article/17-enabling-tor-protection): o que passa pela Tor na Zodl.
 - [Zcash activates Ironwood (Forklog, em inglês)](https://forklog.com/en/news/zcash-activates-ironwood-update-following-critical-vulnerability): as carteiras compatíveis com a Ironwood oferecem a migração do saldo da Orchard.
