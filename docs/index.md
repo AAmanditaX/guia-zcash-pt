@@ -4,6 +4,8 @@ Um guia em português para quem quer entender **privacidade financeira** e **a Z
 
 Aqui você não vai encontrar jargão solto. Cada conceito começa com uma imagem do dia a dia e só depois ganha o nome técnico.
 
+O guia é escrito por **Amanda Camargo**, do time de contribuidores da [Zcash Brasil](https://zcashbr.com/), para leitores brasileiros e de todos os países de língua portuguesa. Quase todo o material sobre Zcash está em inglês: aqui ele é traduzido e explicado com base nas fontes oficiais, listadas no fim de cada página. Saiba mais em [Sobre este guia](sobre.md).
+
 ## Por onde começar
 
 O guia tem seis trilhas, pensadas para serem lidas em ordem:

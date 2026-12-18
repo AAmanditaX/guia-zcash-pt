@@ -78,11 +78,12 @@ Já temos a base para entender o que é a Zcash e como ela funciona. Na próxima
 
 ## Fontes
 
-- [Zero-knowledge proof (Wikipedia)](https://en.wikipedia.org/wiki/Zero-knowledge_proof): definição, propriedades, caverna de Ali Babá e história.
+- Shafi Goldwasser, Silvio Micali e Charles Rackoff, [*The Knowledge Complexity of Interactive Proof Systems*](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Proof%20Systems/The_Knowledge_Complexity_Of_Interactive_Proof_Systems.pdf) (1985, em inglês): o artigo que criou a ideia de prova de conhecimento zero e definiu suas propriedades.
+- Jean-Jacques Quisquater e outros, [*How to Explain Zero-Knowledge Protocols to Your Children*](https://link.springer.com/chapter/10.1007/0-387-34805-0_60) (1989, em inglês): a história da caverna de Ali Babá.
 - [Zcash Basics (documentação)](https://zcash.readthedocs.io/en/latest/rtd_pages/basics.html): zk-SNARKs e privacidade na Zcash.
 - [Orchard Book: Nullifiers](https://zcash.github.io/orchard/design/nullifiers.html): selos (note commitments) e carimbos de gasto (nullifiers).
 - Sean Bowe, Jack Grigg e Daira Hopwood, [*Recursive Proof Composition without a Trusted Setup*](https://eprint.iacr.org/2019/1021) (2019): o Halo.
 - Eli Ben-Sasson e outros, [*Zerocash: Decentralized Anonymous Payments from Bitcoin*](https://eprint.iacr.org/2014/349) (2014): o desenho de pagamentos privados em que a Zcash se baseia.
-- [Zcash (Wikipedia)](https://en.wikipedia.org/wiki/Zcash): fonte complementar para a cerimônia de lançamento.
+- [The Design of the Ceremony (blog da Electric Coin Company, hoje no site da Zodl, em inglês)](https://zodl.com/the-design-of-the-ceremony/): como foi a cerimônia de configuração do lançamento, em 2016.
 - [Zcash activates Ironwood upgrade (The Block, em inglês)](https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934): ativação da Ironwood e restrição da Orchard.
 - [Zcash Ironwood and the Orchard bug (Cointelegraph, em inglês)](https://cointelegraph.com/news/zcash-ironwood-shielded-pool-orchard-bug): descoberta da falha e ausência de evidência de impacto nos fundos.

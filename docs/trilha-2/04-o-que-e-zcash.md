@@ -53,5 +53,8 @@ Já sabemos o que é a Zcash e de onde ela veio. Na próxima página, vamos ente
 ## Fontes
 
 - Eli Ben-Sasson e outros, [*Zerocash: Decentralized Anonymous Payments from Bitcoin*](https://eprint.iacr.org/2014/349) (2014): o desenho de pagamentos privados em que a Zcash se baseia.
-- [Zcash (Wikipedia)](https://en.wikipedia.org/wiki/Zcash): fonte complementar para a origem do projeto, a data de lançamento, a mudança de nome da empresa, a relação com o código do Bitcoin e o limite de moedas.
+- [Zcash begins (blog da Electric Coin Company, hoje no site da Zodl, em inglês)](https://zodl.com/zcash-begins/): anúncio do lançamento da Zcash, em 28 de outubro de 2016.
+- [February 22, 2019 - Weekly Update (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/february-22-2019-weekly-update-community-comms/32779): anúncio da mudança de nome da Zcash Company para Electric Coin Company, em fevereiro de 2019.
+- [Repositório do zcashd (GitHub, em inglês)](https://github.com/zcash/zcash): a Zcash partiu do código do Bitcoin Core.
+- [What are the economics of Zcash? (z.cash, em inglês)](https://z.cash/learn/what-are-the-economics-of-zcash/): limite de 21 milhões de ZEC, como no Bitcoin.
 - [Zcash Basics (documentação)](https://zcash.readthedocs.io/en/latest/rtd_pages/basics.html): tipos de endereço e privacidade opcional.

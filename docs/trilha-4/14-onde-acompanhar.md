@@ -64,7 +64,7 @@ Estes são os lugares onde as discussões e as decisões acontecem.
 | [**ZecHub**](https://zechub.wiki/zcash-community/community-projects) | Wiki mantida pela comunidade, em inglês, com explicações, lista de carteiras e um catálogo de projetos da comunidade (explorador de blocos, painéis de estatísticas, materiais de estudo e mídia em outras línguas). Por ser mantida pela comunidade, algumas páginas podem estar desatualizadas: confira a data e a fonte. |
 
 !!! note "Reuniões abertas"
-    - **Chamada Arborist:** reunião de desenvolvimento do protocolo, que acontece **quinzenalmente**. A ZecHub publica um resumo de cada uma.
+    - **Chamada Arborist:** reunião de desenvolvimento do protocolo, que acontece **quinzenalmente**, às 15h UTC (meio-dia em Brasília). A Zcash Foundation organiza as chamadas e publica os avisos no [Fórum](https://forum.zcashcommunity.com/t/zcash-arborist-calls-updates/43713).
     - **Zcon:** conferência **anual** da comunidade.
 
 ## Como ler uma ZIP
@@ -121,7 +121,7 @@ Quando a rede passa por uma atualização (NU), como a NU7 de novembro de 2026, 
 
 - [Zcash Documentation: Community Spaces (zcash.readthedocs.io, em inglês)](https://zcash.readthedocs.io/en/master/rtd_pages/ecosystem.html): fórum, Discord, chamadas periódicas, Zcon e organizações no GitHub.
 - [Anúncio da chegada de Michael Guima à equipe da Shielded Labs (X, em inglês)](https://x.com/aquietinvestor/status/2120551576641351915): sua função de *community lead* na Shielded Labs, a liderança da Zcash Brasil e a autoria do OpenZcash, descrito como um recurso da comunidade com links para as fontes originais.
-- [Arborist Call | Zcash Protocol Updates, 19/03/2026 (ZecHub, em inglês)](https://zechub.substack.com/p/arborist-call-zcash-protocol-updates-a2e): descrição das chamadas Arborist como reuniões quinzenais de desenvolvimento do protocolo.
+- [Arborist Call Announcement (Zcash Foundation no Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/arborist-call-announcement/56272): chamadas Arborist quinzenais, às 15h UTC, desde junho de 2026.
 - [Zcash Brazil | 2026 (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zcash-brazil-2026/53702): relatórios da Zcash Brasil, que incluem o trabalho de Michae2xl.
 - [ZIP 0: ZIP Process (repositório zcash/zips, em inglês)](https://github.com/zcash/zips/blob/master/zip-0000.rst): como funciona o processo de propostas e os status.
 - [Zcash Improvement Proposals (repositório zcash/zips, em inglês)](https://github.com/zcash/zips): lista das ZIPs e propostas para atualizações.
