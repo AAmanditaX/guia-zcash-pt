@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 7. Carteira, passo a passo
 
 !!! question "A pergunta desta página"

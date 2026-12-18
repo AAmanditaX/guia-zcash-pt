@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 6. Como a privacidade funciona
 
 !!! question "A pergunta desta página"

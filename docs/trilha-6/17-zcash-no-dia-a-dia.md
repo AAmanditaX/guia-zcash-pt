@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 17. Zcash no dia a dia
 
 !!! question "A pergunta desta página"

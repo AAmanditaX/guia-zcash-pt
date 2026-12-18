@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 11. Quem cuida da Zcash
 
 !!! question "A pergunta desta página"
@@ -118,5 +122,5 @@ Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só de
 - [Zcash holders back 25-second blocks in NU7 vote (crypto.news, em inglês)](https://crypto.news/zcash-holders-back-25-second-blocks-in-nu7-vote/): cadeia de votação criada pela Valar Group.
 - [Zcash activates Ironwood upgrade (The Block, em inglês)](https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934): ativação da Ironwood e organizações envolvidas.
 - [Arborist Call | Zcash Protocol Updates, 19/02/2026 (ZecHub, em inglês)](https://zechub.substack.com/p/arborist-call-zcash-protocol-updates-345): resumo da chamada, que registra o desenvolvimento da Zallet pela equipe da ZODL.
-- [ZIP 0: ZIP Process (repositório zcash/zips, em inglês)](https://github.com/zcash/zips/blob/master/zip-0000.rst): como funciona o processo de propostas.
+- [ZIP 0: ZIP Process (site das ZIPs, em inglês)](https://zips.z.cash/zip-0000): como funciona o processo de propostas.
 - [Zcash votes for 25-second blocks in NU7 (KuCoin, em inglês)](https://www.kucoin.com/blog/zcash-nu7-25-second-blocks-nsm-2031): votação de coinholders com saldo blindado.

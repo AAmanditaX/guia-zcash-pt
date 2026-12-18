@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 16. Participar da comunidade
 
 !!! question "A pergunta desta página"

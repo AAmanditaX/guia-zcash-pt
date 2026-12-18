@@ -14,6 +14,8 @@ O guia é escrito por **Amanda Camargo**, que faz parte do time de contribuidore
 
 ## Como o conteúdo é mantido
 
-- Cada página traz a **data da última revisão**.
+- Cada página traz a **data da última revisão** e quem a revisou.
+- As páginas são de dois tipos: **estáveis**, sobre conceitos que mudam devagar, revisadas a cada 6 meses, e **atualizáveis**, sobre carteiras, organizações, versões e votações, revisadas a cada 3 meses. O [acompanhamento das revisões](acompanhamento.md) mostra a situação de cada uma.
+- Toda semana, um verificador automático confere se os links das fontes continuam funcionando.
 - Sempre que possível, as informações técnicas são conferidas em fontes primárias (documentação oficial e especificações do protocolo).
 - O protocolo evolui. Se você encontrar algo desatualizado ou impreciso, envie uma sugestão pelo [repositório do guia no GitHub](https://github.com/AAmanditaX/guia-zcash-pt) ou use o botão de editar no alto de cada página.

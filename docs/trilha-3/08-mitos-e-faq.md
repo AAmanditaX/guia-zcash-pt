@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 8. Mitos e perguntas frequentes
 
 !!! question "A pergunta desta página"

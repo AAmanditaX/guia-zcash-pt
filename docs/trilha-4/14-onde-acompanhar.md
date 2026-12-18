@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 14. Onde acompanhar a Zcash
 
 !!! question "A pergunta desta página"
@@ -123,7 +127,7 @@ Quando a rede passa por uma atualização (NU), como a NU7 de novembro de 2026, 
 - [Anúncio da chegada de Michael Guima à equipe da Shielded Labs (X, em inglês)](https://x.com/aquietinvestor/status/2120551576641351915): sua função de *community lead* na Shielded Labs, a liderança da Zcash Brasil e a autoria do OpenZcash, descrito como um recurso da comunidade com links para as fontes originais.
 - [Arborist Call Announcement (Zcash Foundation no Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/arborist-call-announcement/56272): chamadas Arborist quinzenais, às 15h UTC, desde junho de 2026.
 - [Zcash Brazil | 2026 (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/zcash-brazil-2026/53702): relatórios da Zcash Brasil, que incluem o trabalho de Michae2xl.
-- [ZIP 0: ZIP Process (repositório zcash/zips, em inglês)](https://github.com/zcash/zips/blob/master/zip-0000.rst): como funciona o processo de propostas e os status.
+- [ZIP 0: ZIP Process (site das ZIPs, em inglês)](https://zips.z.cash/zip-0000): como funciona o processo de propostas e os status.
 - [Zcash Improvement Proposals (repositório zcash/zips, em inglês)](https://github.com/zcash/zips): lista das ZIPs e propostas para atualizações.
 - [Zcash (repositório do zcashd no GitHub, em inglês)](https://github.com/zcash/zcash): aviso de fim de vida do zcashd.
 - [Zcash's November upgrade (crypto.news, em inglês)](https://crypto.news/zcash-nu7-1-20-second-blocks-legal-defense-fund/): mudança do intervalo entre blocos de 75 para 25 segundos na atualização de novembro.

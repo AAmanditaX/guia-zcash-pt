@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 13. Chaves de visualização
 
 !!! question "A pergunta desta página"

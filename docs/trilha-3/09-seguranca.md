@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 9. Segurança e golpes
 
 !!! question "A pergunta desta página"
@@ -62,6 +66,6 @@ Segurança não é paranoia, é hábito. Com poucos cuidados repetidos, como gua
 
 ## Fontes
 
-- [O que saber sobre criptomoedas e golpes (FTC, órgão de defesa do consumidor dos EUA, em inglês)](https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-and-scams): padrões de golpe e sinais de alerta.
+- [O que saber sobre criptomoedas e golpes (FTC, órgão de defesa do consumidor dos EUA, em inglês)](https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-scams): padrões de golpe e sinais de alerta.
 - [Reclamar contra serviço ou produto de empresas privadas (Consumidor.gov.br)](https://www.gov.br/pt-br/servicos/reclamar-contra-servico-ou-produto-de-empresas-privadas): serviço público de mediação entre consumidores e empresas cadastradas.
 - [Caiu em um golpe online? Veja o que fazer (Band)](https://www.band.com.br/nacional/brasil/golpe-online): Boletim de Ocorrência, Delegacia Eletrônica e Procon.

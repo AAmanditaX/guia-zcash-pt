@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 4. O que é a Zcash e de onde veio
 
 !!! question "A pergunta desta página"

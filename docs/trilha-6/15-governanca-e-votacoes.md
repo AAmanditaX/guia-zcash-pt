@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 15. Como a Zcash decide: governança e votações
 
 !!! question "A pergunta desta página"

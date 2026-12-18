@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 5. Endereços transparentes e blindados
 
 !!! question "A pergunta desta página"

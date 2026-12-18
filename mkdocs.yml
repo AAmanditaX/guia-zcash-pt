@@ -33,6 +33,12 @@ plugins:
   - search:
       lang: pt
 
+hooks:
+  - hooks/revisao.py
+
+extra:
+  revisor_padrao: Amanda Camargo
+
 markdown_extensions:
   - admonition
   - def_list
@@ -76,3 +82,4 @@ nav:
   - Glossário: glossario.md
   - Galeria de diagramas: galeria.md
   - Sobre este guia: sobre.md
+  - Acompanhamento das revisões: acompanhamento.md

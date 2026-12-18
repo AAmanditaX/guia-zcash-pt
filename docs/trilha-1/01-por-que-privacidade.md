@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 1. Por que a privacidade financeira importa
 
 !!! question "A pergunta desta página"

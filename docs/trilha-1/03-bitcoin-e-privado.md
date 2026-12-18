@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 3. O Bitcoin é privado?
 
 !!! question "A pergunta desta página"

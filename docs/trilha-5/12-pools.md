@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 12. Pools: onde o dinheiro fica
 
 !!! question "A pergunta desta página"

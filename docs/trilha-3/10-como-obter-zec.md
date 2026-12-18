@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 10. Como obter ZEC
 
 !!! question "A pergunta desta página"

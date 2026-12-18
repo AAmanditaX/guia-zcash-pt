@@ -1,0 +1,54 @@
+name: Verificar links das fontes
+
+# Toda segunda-feira, às 9h UTC (6h em Brasília), abre todos os links do guia.
+# Se algum estiver quebrado, abre (ou atualiza) uma issue no repositório.
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verificar os links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --max-retries 3
+            --timeout 30
+            --accept 200..=299,403,429
+            --exclude "^https?://(www\.)?(x|twitter)\.com/"
+            --exclude "^https?://(www\.)?linkedin\.com/"
+            --exclude "^https?://(localhost|127\.0\.0\.1)"
+            "docs/**/*.md" README.md
+          output: lychee/resultado.md
+          fail: false
+
+      - name: Abrir ou atualizar a issue
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo="Links quebrados nas fontes do guia"
+          numero=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number')
+          {
+            echo "O verificador semanal encontrou links que não abriram. Confira cada um: alguns sites ficam fora do ar por pouco tempo, outros mudam de endereço."
+            echo
+            cat lychee/resultado.md
+          } > corpo.md
+          if [ -n "$numero" ]; then
+            gh issue edit "$numero" --body-file corpo.md
+            gh issue comment "$numero" --body "Verificação de $(date -u +%d/%m/%Y): a lista acima foi atualizada."
+          else
+            gh issue create --title "$titulo" --body-file corpo.md
+          fi

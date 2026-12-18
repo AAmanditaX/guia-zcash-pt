@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # 2. A blockchain sem jargão
 
 !!! question "A pergunta desta página"

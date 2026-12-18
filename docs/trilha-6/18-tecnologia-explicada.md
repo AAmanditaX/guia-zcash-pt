@@ -1,3 +1,7 @@
+---
+tipo: atualizável
+---
+
 # 18. Tecnologia explicada
 
 !!! question "A pergunta desta página"

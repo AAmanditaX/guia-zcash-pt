@@ -1,3 +1,7 @@
+---
+tipo: estável
+---
+
 # Glossário
 
 Termos explicados em linguagem simples. A lista cresce junto com o guia.
