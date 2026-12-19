@@ -55,7 +55,7 @@ O comunicado não cita o nome da empresa que recebeu a tecnologia. Em fevereiro 
 ### O que mudou no software em 2026
 
 - O programa antigo da rede, o **zcashd**, foi encerrado em julho de 2026 e substituído pelo **Zebra** (nó), pelo **Zaino** (dados) e pela **Zallet** (carteira). Segundo o resumo de uma chamada Arborist de fevereiro de 2026, o desenvolvimento da Zallet é feito pela equipe da ZODL.
-- Em julho de 2026, a atualização **Ironwood** criou uma nova pool blindada, como contamos na página [Como a privacidade funciona](../trilha-2/06-como-funciona.md).
+- Em julho de 2026, a atualização **NU6.3** criou uma nova pool blindada, a **Ironwood**, como contamos na página [Como a privacidade funciona](../trilha-2/06-como-funciona.md).
 - Em novembro de 2026, a atualização **NU7** reduziu o tempo entre blocos para 25 segundos.
 
 ## 2. Quem paga
@@ -80,7 +80,7 @@ Não há uma central de decisões. Existem alguns mecanismos que se complementam
 
 **As propostas (ZIPs).** *Zcash Improvement Proposals* são documentos públicos em que qualquer pessoa pode sugerir uma mudança. Eles são discutidos abertamente, e os editores do processo os organizam. É o caminho oficial das ideias técnicas.
 
-**As atualizações de rede.** Uma mudança só passa a valer quando as equipes de software a incluem em uma atualização (chamada **NU**, de *Network Upgrade*) e as pessoas que operam a rede instalam essa versão. Foi assim com a Ironwood (NU6.3), a NU7 e a NU8.
+**As atualizações de rede.** Uma mudança só passa a valer quando as equipes de software a incluem em uma atualização (chamada **NU**, de *Network Upgrade*) e as pessoas que operam a rede instalam essa versão. Foi assim com a NU6.3, que criou a pool Ironwood, com a NU7 e com a NU8. A lista completa está em [Atualizações da rede e a história do protocolo](../aprofundamento/atualizacoes-de-rede.md).
 
 **As consultas à comunidade.** Para temas que envolvem dinheiro e rumos do projeto, há consultas organizadas por grupos da comunidade, incluindo painéis de opinião e a **votação de coinholders**. Nas votações mais recentes, o voto é feito por meio de uma cadeia criada para isso, que permite que o peso do voto venha do saldo de ZEC sem expor o saldo de cada participante, e o que conta é o saldo blindado.
 

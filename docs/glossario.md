@@ -134,7 +134,10 @@ Ironwood
 :   Pool blindada criada pela atualização NU6.3, em 28 de julho de 2026, que usa o circuito de provas corrigido. A pool anterior, a Orchard, passou a aceitar apenas saídas.
 
 Atualização de rede (NU)
-:   Mudança nas regras da Zcash que passa a valer em um momento combinado, depois que as equipes publicam o software novo e as pessoas que operam a rede o instalam. A sigla vem de *Network Upgrade*, como em NU6.3 e NU7.
+:   Mudança nas regras da Zcash que passa a valer em um momento combinado, depois que as equipes publicam o software novo e as pessoas que operam a rede o instalam. A sigla vem de *Network Upgrade*, como em NU6.3 e NU7. Veja a lista completa na página [Atualizações da rede e a história do protocolo](aprofundamento/atualizacoes-de-rede.md).
+
+Bloco de ativação
+:   Bloco escolhido com antecedência para marcar o início de uma atualização de rede. Como cada bloco tem um número, todos os computadores da rede sabem exatamente quando as regras novas passam a valer. A NU8, por exemplo, começou no bloco 3.685.000.
 
 ZIP
 :   *Zcash Improvement Proposal*, proposta de melhoria da Zcash. É um documento público em que qualquer pessoa pode sugerir uma mudança, que é discutida abertamente.

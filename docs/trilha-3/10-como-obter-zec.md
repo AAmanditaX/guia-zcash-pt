@@ -59,7 +59,7 @@ Existem ainda outros serviços de troca na internet. Como a lista muda e há mui
 
 - **Confira o saldo** na carteira antes de achar que deu tudo certo.
 - **Blinde o saldo**, se ele chegou pelo lado transparente.
-- **Guarde a frase-semente** como vimos nas páginas [7](07-carteira.md) e [9](09-seguranca.md). Ela é o que dá acesso ao seu dinheiro.
+- **Guarde a frase-semente** como vimos nas páginas [Carteira, passo a passo](07-carteira.md) e [Segurança e golpes](09-seguranca.md). Ela é o que dá acesso ao seu dinheiro.
 
 ## Cuidados que valem para os dois caminhos
 

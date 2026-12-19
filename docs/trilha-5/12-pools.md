@@ -32,9 +32,9 @@ Segundo uma análise publicada em novembro de 2026, estas são as pools que exis
 | Pool | Surgiu em | Sistema de provas | Situação em dezembro de 2026 |
 |---|---|---|---|
 | **Transparente** | Outubro de 2016 (lançamento) | Nenhum | Ativa |
-| **Sprout** | Outubro de 2016 (lançamento) | BCTV14 | Valores que ainda estiverem nela deixaram de poder ser gastos com a NU7, segundo a análise |
+| **Sprout** | Outubro de 2016 (lançamento) | BCTV14 | Valores que ainda estiverem nela deixaram de poder ser gastos com a NU7, de novembro de 2026 |
 | **Sapling** | 29 de outubro de 2018 | Groth16 | **Ativa para saídas, fechada para novos depósitos** desde a NU8, de 17 de dezembro de 2026 |
-| **Orchard** | 31 de maio de 2022 (NU5) | Halo 2 | Restrita desde a Ironwood: o valor só pode **sair** |
+| **Orchard** | 31 de maio de 2022 (NU5) | Halo 2 | Restrita desde a NU6.3, que criou a Ironwood: o valor só pode **sair** |
 | **Ironwood** | 28 de julho de 2026 (NU6.3) | Halo 2, o mesmo da Orchard | Ativa |
 
 Em linguagem simples:
@@ -45,7 +45,7 @@ Em linguagem simples:
 - A **Ironwood** é a mais recente. Ela reaproveita o desenho da Orchard, com as mesmas chaves e o mesmo sistema de provas, mas é uma pool **separada**, com os seus próprios registros.
 
 !!! warning "Se você tem ZEC antiga"
-    Quem guarda ZEC desde os primeiros anos pode ter valores na Sprout. A fonte desta tabela adverte que a regra sobre a Sprout ainda aparece como proposta em uma das fichas oficiais. Por isso, **confirme na documentação oficial e na sua carteira** antes de achar que o saldo está seguro ou perdido.
+    Quem guarda ZEC desde os primeiros anos pode ter valores na Sprout. A ZIP 259, que descreve a NU7, confirma que esses valores não podem mais ser gastos. A página [Atualizações da rede e a história do protocolo](../aprofundamento/atualizacoes-de-rede.md) traz um quadro com o que fazer em cada pool antiga e os cuidados contra golpes.
 
 ## Por que existem tantas?
 
@@ -97,3 +97,4 @@ Na prática, **quase nada**. A carteira escolhe a pool e usa o endereço unifica
 - [ZIP 219: fim das entradas na Sapling (em inglês)](https://zips.z.cash/zip-0219): regra ativada pela NU8 e motivo da mudança.
 - [Zebra 8.0.0 e a ativação da NU8 (Zcash Foundation, em inglês)](https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000/): o que a NU8 trouxe, incluindo o fechamento da Sapling.
 - [Zcash Ironwood upgrade (Galaxy, em inglês)](https://www.galaxy.com/insights/research/zcash-ironwood-upgrade): saída de fundos da Orchard pela catraca (*turnstile*).
+- [ZIP 259: implantação da NU7 (em inglês)](https://zips.z.cash/zip-0259): fim das transações de versão 4, que tornou impossível gastar o saldo da Sprout.

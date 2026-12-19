@@ -24,7 +24,7 @@ Para quem está começando, estes critérios ajudam:
 - **Suporte a endereços blindados**, para poder usar a privacidade da Zcash. Nem toda carteira que guarda ZEC oferece isso. Segundo o OpenZcash, por exemplo, a Trezor e a Gem Wallet guardam apenas ZEC transparente.
 - **Código aberto**, para que qualquer pessoa possa examinar como a carteira funciona.
 - **Manutenção ativa**: atualizações recentes e uma equipe responsável por ela.
-- **Compatibilidade com as atualizações de 2026.** A carteira precisa estar na versão que acompanha as atualizações **Ironwood** e **NU7**, que vimos nas páginas [6](../trilha-2/06-como-funciona.md) e [11](../trilha-4/11-quem-cuida-da-zcash.md). Quem tinha saldo na antiga pool Orchard pode movê-lo para a Ironwood, e as carteiras compatíveis costumam avisar e oferecer essa migração.
+- **Compatibilidade com as atualizações de 2026.** A carteira precisa estar na versão que acompanha as atualizações de rede de 2026, como a **NU6.3**, que criou a pool Ironwood, a **NU7** e a **NU8**. A página [Atualizações da rede e a história do protocolo](../aprofundamento/atualizacoes-de-rede.md) explica cada uma. Quem tinha saldo na antiga pool Orchard pode movê-lo para a Ironwood, e as carteiras compatíveis costumam avisar e oferecer essa migração.
 - **Origem confiável**: baixada da loja oficial do seu celular ou do site do projeto.
 
 ### Algumas carteiras para conhecer

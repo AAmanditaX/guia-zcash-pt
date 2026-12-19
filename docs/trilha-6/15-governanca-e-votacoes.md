@@ -71,7 +71,7 @@ Um **coinholder** é quem tem ZEC. Nas votações de 2026, quem tem ZEC pôde vo
 As consultas são organizadas em conjunto por cinco grupos: Project Tachyon, Valar Group, Zcash Foundation, Zodl e Shielded Labs.
 
 !!! note "Participar é opcional"
-    Votar não é necessário para usar a Zcash. A página [10](../trilha-3/10-como-obter-zec.md) e a [7](../trilha-3/07-carteira.md) continuam valendo para quem só quer guardar e enviar ZEC.
+    Votar não é necessário para usar a Zcash. As páginas [Como obter ZEC](../trilha-3/10-como-obter-zec.md) e [Carteira, passo a passo](../trilha-3/07-carteira.md) continuam valendo para quem só quer guardar e enviar ZEC.
 
 ## Dois exemplos de 2026
 
