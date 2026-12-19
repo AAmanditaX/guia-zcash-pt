@@ -79,6 +79,8 @@ Três cuidados valem para qualquer caso:
 !!! warning "Saldo na Sprout"
     A Sprout deixou de aceitar valores novos em 2020, com a Canopy, mas o saldo que estava nela podia sair até a NU7, em novembro de 2026. Se você acha que ainda tem ZEC na Sprout, procure as fontes oficiais e a comunidade no Fórum, e **desconfie de qualquer serviço que prometa recuperar esse saldo**.
 
+Para ver as atualizações junto com os outros marcos da história da Zcash, como a criação da Zcash Foundation e as votações da comunidade, consulte a [Linha do tempo da Zcash](../referencia/linha-do-tempo.md).
+
 ## Como ficar sabendo da próxima atualização
 
 As atualizações são anunciadas com semanas ou meses de antecedência, no Fórum, nos blogs das organizações e nos canais das carteiras. A página [Onde acompanhar a Zcash](../trilha-4/14-onde-acompanhar.md) mostra onde olhar e como ler um anúncio.
