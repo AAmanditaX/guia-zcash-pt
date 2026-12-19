@@ -40,7 +40,7 @@ Expiração
 :   Prazo para um envio entrar em um bloco. Se o prazo passa, o envio sai da fila, e o dinheiro continua na carteira de quem enviou.
 
 Mineração
-:   Trabalho de resolver um quebra-cabeça matemático para registrar um bloco novo. Quem resolve primeiro recebe a recompensa de bloco. Veja a [página 18](trilha-6/18-tecnologia-explicada.md).
+:   Trabalho de resolver um quebra-cabeça matemático para registrar um bloco novo. Quem resolve primeiro recebe a recompensa de bloco. Veja a página [Tecnologia explicada](trilha-6/18-tecnologia-explicada.md).
 
 Prova de trabalho (*proof of work*)
 :   Método usado pela Zcash para decidir quem registra o próximo bloco: ganha quem resolve primeiro o quebra-cabeça. Na Zcash, ele se chama Equihash.
@@ -85,7 +85,7 @@ Memorando
 :   Mensagem de texto curta, de até 512 bytes, que pode acompanhar uma transação para um endereço blindado. Fica protegida por criptografia e só pode ser lida por quem envia, por quem recebe e por quem tiver uma chave de visualização.
 
 Chave de visualização (*viewing key*)
-:   Chave que permite a quem a recebe *ver* transações de uma carteira blindada, sem poder gastar o dinheiro. Existem dois tipos: a chave de **entrada**, que mostra apenas o que entra, e a chave **completa**, que mostra o que entra e o que sai. Serve para compartilhar informações de forma seletiva, por exemplo com uma pessoa de confiança. Veja a [página 13](trilha-5/13-chaves-de-visualizacao.md).
+:   Chave que permite a quem a recebe *ver* transações de uma carteira blindada, sem poder gastar o dinheiro. Existem dois tipos: a chave de **entrada**, que mostra apenas o que entra, e a chave **completa**, que mostra o que entra e o que sai. Serve para compartilhar informações de forma seletiva, por exemplo com uma pessoa de confiança. Veja a página [Chaves de visualização](trilha-5/13-chaves-de-visualizacao.md).
 
 ## Privacidade e criptografia
 
@@ -108,7 +108,7 @@ Tor
 :   Rede que faz a sua conexão passar por vários computadores no caminho, para esconder o endereço IP. Algumas carteiras de Zcash permitem ativá-la.
 
 Nym
-:   Rede que também esconde o endereço IP e, além disso, mistura as mensagens de muitas pessoas, para dificultar que se descubra quem enviou o quê. Veja a comparação entre carteiras na [página 7](trilha-3/07-carteira.md).
+:   Rede que também esconde o endereço IP e, além disso, mistura as mensagens de muitas pessoas, para dificultar que se descubra quem enviou o quê. Veja a comparação entre carteiras na página [Carteira, passo a passo](trilha-3/07-carteira.md).
 
 ZeroIndexer
 :   Intermediário criado pela Shielded Labs para reduzir a ligação entre o endereço IP de uma pessoa e os envios que ela faz. Começou pela migração de saldo da pool Orchard para a Ironwood, etapa em que o valor fica visível. É um projeto novo, e a proteção ainda é parcial.
@@ -125,7 +125,7 @@ Halo
 ## Ecossistema e governança
 
 OpenZcash
-:   Site e projeto de código aberto, criado por um membro da comunidade, que reúne dados públicos sobre o financiamento, a governança e o ecossistema da Zcash. Veja a [página 14](trilha-4/14-onde-acompanhar.md).
+:   Site e projeto de código aberto, criado por um membro da comunidade, que reúne dados públicos sobre o financiamento, a governança e o ecossistema da Zcash. Veja a página [Onde acompanhar a Zcash](trilha-4/14-onde-acompanhar.md).
 
 Pool (pool blindada)
 :   Conjunto de valores guardados com a mesma tecnologia de privacidade. A Zcash teve várias ao longo do tempo (Sprout, Sapling, Orchard) e, desde julho de 2026, tem também a Ironwood. Desde dezembro de 2026, a Sapling e a Orchard só aceitam saídas.
@@ -158,7 +158,7 @@ Fundo controlado por coinholders
 :   Parcela de 12% da recompensa de bloco que, desde novembro de 2025, só pode ser usada conforme o voto de quem tem ZEC.
 
 ZCAP
-:   *Zcash Community Advisory Panel*, painel consultivo de pessoas da comunidade, organizado pela Zcash Foundation. Dá opiniões em votações e elege parte do comitê da ZCG. Veja a [página 15](trilha-6/15-governanca-e-votacoes.md).
+:   *Zcash Community Advisory Panel*, painel consultivo de pessoas da comunidade, organizado pela Zcash Foundation. Dá opiniões em votações e elege parte do comitê da ZCG. Veja a página [Como a Zcash decide](trilha-6/15-governanca-e-votacoes.md).
 
 Votação consultiva
 :   Consulta que mede o apoio da comunidade a uma ideia, sem alterar as regras da rede por si só. Para valer, a mudança precisa de uma ZIP e de uma atualização de rede.
@@ -188,7 +188,7 @@ Finanças descentralizadas (*DeFi*)
 :   Serviços financeiros, como troca e empréstimo, que funcionam por programas em uma blockchain, sem um banco no meio.
 
 NEAR Intents
-:   Serviço que troca uma criptomoeda por outra. A pessoa diz o que tem e o que quer receber, e vários participantes disputam quem oferece o melhor preço. É usado por várias carteiras de Zcash. Veja a [página 17](trilha-6/17-zcash-no-dia-a-dia.md).
+:   Serviço que troca uma criptomoeda por outra. A pessoa diz o que tem e o que quer receber, e vários participantes disputam quem oferece o melhor preço. É usado por várias carteiras de Zcash. Veja a página [Zcash no dia a dia](trilha-6/17-zcash-no-dia-a-dia.md).
 
 *Stablecoin* (moeda estável)
 :   Criptomoeda criada para acompanhar o valor de outra moeda, em geral o dólar. A USDC é um exemplo.
@@ -203,7 +203,7 @@ Tachyon
 :   Projeto em desenvolvimento para uma nova versão do lado blindado da Zcash. Segundo a ZIP 219, é um dos passos para protegê-lo contra computadores quânticos.
 
 Pós-quântico, pós-quântica
-:   Que foi desenhado para resistir a computadores quânticos. Fala-se em criptografia pós-quântica e em sistema pós-quântico. Na Zcash, os endereços transparentes pós-quânticos usam assinaturas do tipo **Bonsai**. Veja a [página 18](trilha-6/18-tecnologia-explicada.md).
+:   Que foi desenhado para resistir a computadores quânticos. Fala-se em criptografia pós-quântica e em sistema pós-quântico. Na Zcash, os endereços transparentes pós-quânticos usam assinaturas do tipo **Bonsai**. Veja a página [Tecnologia explicada](trilha-6/18-tecnologia-explicada.md).
 
 Código aberto
 :   Software cujo código pode ser lido, examinado e verificado por qualquer pessoa. Não significa, por si só, que ele seja seguro, mas permite a conferência.

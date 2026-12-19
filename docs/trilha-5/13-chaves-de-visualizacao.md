@@ -2,7 +2,7 @@
 tipo: estável
 ---
 
-# 13. Chaves de visualização
+# Chaves de visualização
 
 !!! question "A pergunta desta página"
     Como mostrar minhas transações a alguém sem entregar o controle do meu dinheiro?
@@ -41,7 +41,7 @@ A chave de entrada não enxerga os gastos. Por isso, o saldo calculado com ela �
 
 ## Uma chave só para a conta inteira
 
-Como vimos na [página 5](../trilha-2/05-enderecos.md), o endereço unificado reúne vários tipos de receptor. A mesma ideia vale para as chaves de visualização: existe a **chave de visualização completa unificada** e a **chave de visualização de entrada unificada**, que juntam, em uma só, as chaves de cada pool da conta, como vimos na [página 12](12-pools.md). Dá para reconhecê-las pelo começo: *uview* é a completa, e *uivk* é a de entrada. Quem define isso é a **ZIP 316**. Em dezembro de 2026, uma nova revisão dela está em rascunho e prevê trocar esses começos por *uvf* (completa) e *uvi* (de entrada). Enquanto a revisão não é aprovada, valem os atuais.
+Como vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md), o endereço unificado reúne vários tipos de receptor. A mesma ideia vale para as chaves de visualização: existe a **chave de visualização completa unificada** e a **chave de visualização de entrada unificada**, que juntam, em uma só, as chaves de cada pool da conta, como vimos na página [Pools: onde o dinheiro fica](12-pools.md). Dá para reconhecê-las pelo começo: *uview* é a completa, e *uivk* é a de entrada. Quem define isso é a **ZIP 316**. Em dezembro de 2026, uma nova revisão dela está em rascunho e prevê trocar esses começos por *uvf* (completa) e *uvi* (de entrada). Enquanto a revisão não é aprovada, valem os atuais.
 
 ## Os cuidados que fazem diferença
 
@@ -75,9 +75,6 @@ O caminho antigo, pelos comandos do zcashd, deixou de funcionar com o fim do sup
 - Ela cobre **a conta inteira**, vale para **passado e futuro** e **não pode ser cancelada**.
 - Compartilhe com cuidado, como qualquer dado financeiro.
 
----
-
-**Anterior:** [12. Pools: onde o dinheiro fica](12-pools.md) · **Próxima:** [14. Onde acompanhar a Zcash](../trilha-4/14-onde-acompanhar.md)
 
 ## Fontes
 

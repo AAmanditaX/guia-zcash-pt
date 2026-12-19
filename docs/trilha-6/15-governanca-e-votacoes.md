@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 15. Como a Zcash decide: governança e votações
+# Como a Zcash decide: governança e votações
 
 !!! question "A pergunta desta página"
     Quem decide o que muda na Zcash, e como funcionam as votações?
@@ -11,7 +11,7 @@ tipo: atualizável
 
 ## A ideia: não há um dono, há um processo
 
-Em uma empresa, quem decide é a diretoria. Em um banco, é o banco. Na Zcash, não existe uma pessoa ou uma organização que possa mudar as regras sozinha. O que existe é um **processo aberto**, em que qualquer pessoa pode propor, ler e comentar, e em que várias organizações independentes cuidam de partes diferentes do trabalho (veja a [página 11](../trilha-4/11-quem-cuida-da-zcash.md)).
+Em uma empresa, quem decide é a diretoria. Em um banco, é o banco. Na Zcash, não existe uma pessoa ou uma organização que possa mudar as regras sozinha. O que existe é um **processo aberto**, em que qualquer pessoa pode propor, ler e comentar, e em que várias organizações independentes cuidam de partes diferentes do trabalho (veja a página [Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md)).
 
 Esse processo tem etapas:
 
@@ -116,7 +116,7 @@ Por isso, os organizadores consideraram desnecessária uma segunda rodada de vot
 !!! info "O que aconteceu depois"
     A consulta foi chamada de NU7.1, mas o cofre acabou entrando na atualização **NU8**, ativada em **17 de dezembro de 2026**. Desde então, os 8% vão para o cofre, e a ZCG deve transferir 50 mil ZEC para o Mecanismo de Sustentabilidade da Rede (NSM) em até 30 dias. As regras de retirada do cofre e a forma de gastar o dinheiro dependem de uma proposta futura. A proposta do cofre é a [**ZIP 1018**](https://zips.z.cash/zip-1018).
 
-    Os **blocos a cada 20 segundos** não entraram na NU8. A proposta (ZIP 223) continua como rascunho, como mostra a [página 18](18-tecnologia-explicada.md).
+    Os **blocos a cada 20 segundos** não entraram na NU8. A proposta (ZIP 223) continua como rascunho, como mostra a página [Tecnologia explicada](18-tecnologia-explicada.md).
 
 Esse exemplo mostra bem o funcionamento: a comunidade debate, as consultas medem o apoio, as equipes preparam o software e só a atualização de rede torna a mudança realidade.
 
@@ -147,9 +147,6 @@ Os três cumprem mandato de 1.º de janeiro a 31 de dezembro de 2027. O resultad
 - **Leia a pergunta.** Em várias consultas, cada pergunta é um sim ou não separado, então os percentuais não somam 100%.
 - **Compare as fontes.** Notícias resumem. Para conferir números e prazos, vá ao fórum e às ZIPs.
 
----
-
-**Anterior:** [14. Onde acompanhar a Zcash](../trilha-4/14-onde-acompanhar.md) · **Próxima:** [16. Participar da comunidade](16-participar-da-comunidade.md)
 
 ## Fontes
 

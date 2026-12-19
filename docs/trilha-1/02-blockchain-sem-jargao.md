@@ -2,7 +2,7 @@
 tipo: estável
 ---
 
-# 2. A blockchain sem jargão
+# A blockchain sem jargão
 
 !!! question "A pergunta desta página"
     O que é uma blockchain, e por que ela costuma ser pública?
@@ -51,10 +51,7 @@ Na maioria das blockchains, como a do Bitcoin, isso significa que **cada transa�
 Transparência e confiança caminham juntas nesse desenho. Mas, como vimos na [primeira página](01-por-que-privacidade.md), um caderno aberto a todos também tem um custo: ele expõe a vida financeira de quem o usa.
 
 !!! note "A pergunta que fica"
-    Será possível ter um caderno em que todos conseguem conferir que as contas fecham, **sem precisar ver os detalhes de cada pessoa**? Essa é a pergunta que a Zcash tenta responder, e chegaremos nela na [página 4](../trilha-2/04-o-que-e-zcash.md).
+    Será possível ter um caderno em que todos conseguem conferir que as contas fecham, **sem precisar ver os detalhes de cada pessoa**? Essa é a pergunta que a Zcash tenta responder, e chegaremos nela na página [O que é a Zcash e de onde veio](../trilha-2/04-o-que-e-zcash.md).
 
 Antes, na próxima página, vamos desfazer um equívoco comum: o de que o Bitcoin seria anônimo.
 
----
-
-**Anterior:** [1. Por que a privacidade financeira importa](01-por-que-privacidade.md) · **Próxima:** [3. O Bitcoin é privado?](03-bitcoin-e-privado.md)

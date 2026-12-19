@@ -9,7 +9,7 @@ Esta página reúne, em um só lugar, os diagramas do guia. Ela é um complement
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: o que fica à vista conforme o tipo de endereço de quem envia e de quem recebe.</figcaption>
 </figure>
 
-Veja o texto completo na [página 5: Endereços transparentes e blindados](trilha-2/05-enderecos.md).
+Veja o texto completo na página [Endereços transparentes e blindados](trilha-2/05-enderecos.md).
 
 ## As pools da Zcash
 
@@ -18,7 +18,7 @@ Veja o texto completo na [página 5: Endereços transparentes e blindados](trilh
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: as pools da Zcash e a situação de cada uma em dezembro de 2026.</figcaption>
 </figure>
 
-Veja o texto completo na [página 12: Pools, onde o dinheiro fica](trilha-5/12-pools.md).
+Veja o texto completo na página [Pools: onde o dinheiro fica](trilha-5/12-pools.md).
 
 ## A escada das chaves
 
@@ -27,7 +27,7 @@ Veja o texto completo na [página 12: Pools, onde o dinheiro fica](trilha-5/12-p
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: a escada das chaves. Cada degrau mostra menos do que o de cima.</figcaption>
 </figure>
 
-Veja o texto completo na [página 13: Chaves de visualização](trilha-5/13-chaves-de-visualizacao.md).
+Veja o texto completo na página [Chaves de visualização](trilha-5/13-chaves-de-visualizacao.md).
 
 ## O caminho de uma decisão
 
@@ -36,7 +36,7 @@ Veja o texto completo na [página 13: Chaves de visualização](trilha-5/13-chav
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: o caminho de uma mudança na Zcash, da proposta à ativação.</figcaption>
 </figure>
 
-Veja o texto completo na [página 15: Como a Zcash decide](trilha-6/15-governanca-e-votacoes.md).
+Veja o texto completo na página [Como a Zcash decide](trilha-6/15-governanca-e-votacoes.md).
 
 ---
 
@@ -47,6 +47,6 @@ Veja o texto completo na [página 15: Como a Zcash decide](trilha-6/15-governanc
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: as etapas de um envio blindado, da sua carteira até a carteira de quem recebe.</figcaption>
 </figure>
 
-Veja o texto completo na [página 18: Tecnologia explicada](trilha-6/18-tecnologia-explicada.md).
+Veja o texto completo na página [Tecnologia explicada](trilha-6/18-tecnologia-explicada.md).
 
 Os diagramas são simplificações para facilitar a leitura. Em caso de dúvida, vale o texto da página e as fontes citadas nela.

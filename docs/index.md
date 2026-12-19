@@ -8,14 +8,16 @@ O guia é escrito por **Amanda Camargo**, do time de contribuidores da [Zcash Br
 
 ## Por onde começar
 
-O guia tem seis trilhas, pensadas para serem lidas em ordem:
+O guia é organizado em cinco partes:
 
-1. **Por que privacidade.** Antes de falar da Zcash, falamos do problema: o que significa ter (ou não ter) privacidade no dinheiro.
-2. **Conhecendo a Zcash.** O que é, de onde veio e como a privacidade funciona, em linguagem simples.
-3. **Na prática.** Carteiras, mitos, perguntas frequentes, segurança e como obter ZEC.
-4. **O ecossistema.** Quem mantém a Zcash, quem a financia, como as decisões são tomadas e onde acompanhar tudo isso.
-5. **Aprofundando.** As pools onde o dinheiro fica e as chaves de visualização.
-6. **Comunidade e futuro.** Como a Zcash decide, como participar da comunidade, como usar ZEC no dia a dia e o que acontece por dentro de um envio.
+1. **Porta de entrada.** Para quem nunca ouviu falar de Zcash. São três trilhas, pensadas para serem lidas em ordem:
+    - **Por que privacidade:** o que significa ter (ou não ter) privacidade no dinheiro.
+    - **Conhecendo a Zcash:** o que é, de onde veio e como a privacidade funciona, em linguagem simples.
+    - **Na prática:** carteiras, mitos, perguntas frequentes, segurança e como obter ZEC.
+2. **Aprofundamento.** Para quem quer entender melhor: as pools onde o dinheiro fica, as chaves de visualização e o que acontece por dentro de um envio.
+3. **O ecossistema.** Quem mantém a Zcash, como as decisões são tomadas, como participar da comunidade e como usar ZEC no dia a dia.
+4. **Referência.** O glossário e a galeria de diagramas, para consultar quando quiser.
+5. **Material vivo.** Onde acompanhar as novidades da Zcash.
 
 Cada página leva poucos minutos para ser lida e responde a uma pergunta só.
 

@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 17. Zcash no dia a dia
+# Zcash no dia a dia
 
 !!! question "A pergunta desta página"
     Para que serve a Zcash na vida real?
@@ -39,7 +39,7 @@ Uma loja ou um profissional pode receber ZEC direto na própria carteira. Para o
 
 A Zcash Brasil publicou um [tutorial em português](https://zcashbrazil.substack.com/p/tutorial-cipherpaycomo-receber-em). Os pontos principais:
 
-- **Crie uma carteira só para a loja.** A CipherPay pede uma **chave de visualização completa**, que mostra os pagamentos, mas não permite gastar. Com uma carteira separada, os seus gastos pessoais ficam fora disso. Veja a [página 13](../trilha-5/13-chaves-de-visualizacao.md).
+- **Crie uma carteira só para a loja.** A CipherPay pede uma **chave de visualização completa**, que mostra os pagamentos, mas não permite gastar. Com uma carteira separada, os seus gastos pessoais ficam fora disso. Veja a página [Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md).
 - **A frase-semente nunca entra nessa história.** Se alguém pedir, é golpe.
 - **Há uma taxa.** Segundo o tutorial, de novembro de 2026, o serviço cobra 1% por pagamento.
 
@@ -53,7 +53,7 @@ O **NEAR Intents** é um serviço que troca uma criptomoeda por outra. Funciona 
 
 Ele aparece dentro das carteiras em duas formas:
 
-- **Troca (*swap*):** transforma outra criptomoeda em ZEC, ou ZEC em outra criptomoeda. Está na **Noir**, na **Vizor**, na **Zingo**, na **Zkool** e na **Zodl**. Veja a comparação na [página 7](../trilha-3/07-carteira.md) e o passo a passo na [página 10](../trilha-3/10-como-obter-zec.md).
+- **Troca (*swap*):** transforma outra criptomoeda em ZEC, ou ZEC em outra criptomoeda. Está na **Noir**, na **Vizor**, na **Zingo**, na **Zkool** e na **Zodl**. Veja a comparação na página [Carteira, passo a passo](../trilha-3/07-carteira.md) e o passo a passo na página [Como obter ZEC](../trilha-3/10-como-obter-zec.md).
 - **CrossPay:** é uma função da **Zodl**. Você paga com ZEC, e a outra pessoa recebe em outra moeda, entre dezenas de opções.
 
 Segundo a Zodl, no CrossPay o valor sai direto do seu saldo blindado, então o seu endereço e o seu saldo na Zcash não ficam públicos. Já o recebimento segue as regras da outra rede, que em geral são públicas.
@@ -76,7 +76,7 @@ Segundo a documentação, a 0xramp não guarda o seu dinheiro nem as suas chaves
 
 **Antes de usar, saiba que:**
 
-- **O caminho não é blindado de ponta a ponta.** A ZEC passa por endereços **transparentes**, e o valor fica público. Ao comprar, você recebe em um endereço que começa com *t* e precisa **blindar** o saldo depois, como vimos na [página 5](../trilha-2/05-enderecos.md).
+- **O caminho não é blindado de ponta a ponta.** A ZEC passa por endereços **transparentes**, e o valor fica público. Ao comprar, você recebe em um endereço que começa com *t* e precisa **blindar** o saldo depois, como vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md).
 - **O outro lado vê os dados do Pix.** Ao comprar, o comerciante vê o que o banco mostra sobre quem pagou. Ao vender, ele vê a sua chave Pix.
 - **O banco pode estranhar.** Como o Pix vai para uma pessoa desconhecida, ou vem dela, o banco pode bloquear a conta para análise. A documentação explica que isso pode atingir a conta inteira e que a 0xramp não tem como desfazer.
 - **Para pagar com QR, o Pix precisa ser estático.** É aquele código fixo, sem valor gerado na hora. Confirme com quem vende **antes** de enviar a ZEC.
@@ -107,9 +107,6 @@ A Zcash Brasil tem um [passo a passo em português](https://zcashbrazil.substack
 
 Para dúvidas sobre impostos ou regras, procure as fontes oficiais ou um profissional. Este guia não trata desses temas.
 
----
-
-**Anterior:** [16. Participar da comunidade](16-participar-da-comunidade.md) · **Próxima:** [18. Tecnologia explicada](18-tecnologia-explicada.md)
 
 ## Fontes
 

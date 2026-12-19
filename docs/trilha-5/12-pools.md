@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 12. Pools: onde o dinheiro fica
+# Pools: onde o dinheiro fica
 
 !!! question "A pergunta desta página"
     Onde fica o dinheiro na Zcash, e o que são as "pools"?
@@ -41,7 +41,7 @@ Em linguagem simples:
 
 - A **Sprout** foi a primeira pool blindada e inaugurou a ideia. Hoje está fechada.
 - A **Sapling** tornou as transações blindadas muito mais práticas. Desde dezembro de 2026, está ativa para saídas e fechada para novos depósitos, como explicamos abaixo.
-- A **Orchard** usou o Halo 2, que dispensa a cerimônia inicial que vimos na [página 6](../trilha-2/06-como-funciona.md).
+- A **Orchard** usou o Halo 2, que dispensa a cerimônia inicial que vimos na página [Como a privacidade funciona](../trilha-2/06-como-funciona.md).
 - A **Ironwood** é a mais recente. Ela reaproveita o desenho da Orchard, com as mesmas chaves e o mesmo sistema de provas, mas é uma pool **separada**, com os seus próprios registros.
 
 !!! warning "Se você tem ZEC antiga"
@@ -53,7 +53,7 @@ Porque a tecnologia de privacidade evolui, e uma rede que quer ser privada preci
 
 Isso não significa que existam várias moedas. A ZEC é uma só. O que muda é **em qual sala** ela está guardada naquele momento, e a carteira mostra o seu saldo somado.
 
-Quando o dinheiro passa de uma pool para outra, a quantia **aparece**. É o mesmo princípio que vimos na [página 5](../trilha-2/05-enderecos.md): ao passar do transparente para o blindado, ou o contrário, o valor fica à vista. Por isso, as migrações entre pools costumam ser feitas com cuidado e com apoio da carteira.
+Quando o dinheiro passa de uma pool para outra, a quantia **aparece**. É o mesmo princípio que vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md): ao passar do transparente para o blindado, ou o contrário, o valor fica à vista. Por isso, as migrações entre pools costumam ser feitas com cuidado e com apoio da carteira.
 
 ## A catraca: o que impede de criar dinheiro falso
 
@@ -63,7 +63,7 @@ Essa regra, chamada em inglês de *turnstile*, é o que limita o estrago caso um
 
 ## O que mudou em 2026: da Orchard para a Ironwood
 
-Em 2026, uma falha foi encontrada no circuito de provas da Orchard, como contamos na [página 6](../trilha-2/06-como-funciona.md). A resposta foi criar a Ironwood. Em resumo:
+Em 2026, uma falha foi encontrada no circuito de provas da Orchard, como contamos na página [Como a privacidade funciona](../trilha-2/06-como-funciona.md). A resposta foi criar a Ironwood. Em resumo:
 
 1. **A Orchard virou "só saída".** Nenhum valor novo pode entrar nela, mas os valores que já estavam lá podem ser gastos, retirados ou divididos.
 2. **O dinheiro novo vai para a Ironwood.** Pagamentos e trocos que antes iam para a Orchard passam a ir para a Ironwood.
@@ -79,15 +79,12 @@ O motivo é a preparação para os **computadores quânticos**. Segundo a propos
 
 ## E eu, preciso decidir alguma coisa?
 
-Na prática, **quase nada**. A carteira escolhe a pool e usa o endereço unificado (que vimos na página 5) para que você não precise pensar nisso. O que vale fazer:
+Na prática, **quase nada**. A carteira escolhe a pool e usa o endereço unificado (que vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md)) para que você não precise pensar nisso. O que vale fazer:
 
 - **Manter a carteira atualizada**, para que ela acompanhe as mudanças de pool.
 - **Seguir os avisos da carteira**, caso ela ofereça migrar um saldo antigo.
 - **Desconfiar de quem pedir** que você envie fundos para "migrar" por fora da carteira: migração legítima acontece dentro da carteira, e nunca exige enviar dinheiro a terceiros.
 
----
-
-**Anterior:** [11. Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md) · **Próxima:** [13. Chaves de visualização](13-chaves-de-visualizacao.md)
 
 ## Fontes
 

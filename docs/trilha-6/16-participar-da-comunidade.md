@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 16. Participar da comunidade
+# Participar da comunidade
 
 !!! question "A pergunta desta página"
     Como eu faço parte da comunidade da Zcash, mesmo sem ser da área técnica?
@@ -11,7 +11,7 @@ tipo: atualizável
 
 ## Uma praça com a porta aberta
 
-Lembra do caderno da praça, da [página 2](../trilha-1/02-blockchain-sem-jargao.md)? A comunidade é a própria praça: o lugar onde as pessoas se encontram, perguntam, ensinam e constroem juntas. Ninguém precisa de convite, de diploma nem de ter ZEC para entrar.
+Lembra do caderno da praça, da página [A blockchain sem jargão](../trilha-1/02-blockchain-sem-jargao.md)? A comunidade é a própria praça: o lugar onde as pessoas se encontram, perguntam, ensinam e constroem juntas. Ninguém precisa de convite, de diploma nem de ter ZEC para entrar.
 
 Quem programa é só uma parte dessa história. A Zcash também precisa de gente que traduz, escreve, desenha, ensina, testa e organiza encontros.
 
@@ -57,7 +57,7 @@ Ela também acompanha, em uma [lista colaborativa](https://github.com/zcashbr/Ev
 
 ## Quando a ideia é maior: pedir uma subvenção
 
-Quem tem um projeto que beneficia a Zcash pode pedir apoio financeiro à **Zcash Community Grants (ZCG)**, o comitê que vimos na [página 15](15-governanca-e-votacoes.md). Projetos que não são técnicos, como os de educação, também podem se candidatar.
+Quem tem um projeto que beneficia a Zcash pode pedir apoio financeiro à **Zcash Community Grants (ZCG)**, o comitê que vimos na página [Como a Zcash decide](15-governanca-e-votacoes.md). Projetos que não são técnicos, como os de educação, também podem se candidatar.
 
 O comitê publicou orientações para esses pedidos. Em resumo:
 
@@ -65,11 +65,11 @@ O comitê publicou orientações para esses pedidos. Em resumo:
 - **Converse antes.** Conte a ideia no Fórum e ouça a comunidade.
 - **Explique com clareza:** qual é o problema, o que você vai fazer, quem se beneficia, quem é a equipe, quanto custa, em quanto tempo e como saber se deu certo.
 
-O pedido é feito pelo [site da ZCG](https://zcashcommunitygrants.org/). O financiamento da ZCG está mudando, como explica a página 15, então confira as regras do momento.
+O pedido é feito pelo [site da ZCG](https://zcashcommunitygrants.org/). O financiamento da ZCG está mudando, como explica a página [Como a Zcash decide](15-governanca-e-votacoes.md), então confira as regras do momento.
 
 ## Quando você já faz parte: o ZCAP
 
-O **ZCAP** é o painel de pessoas da comunidade que opina nas consultas e elege o comitê da ZCG. Para entrar, é preciso cumprir ao menos um critério, como participar do Fórum há bastante tempo. Os detalhes estão na [página 15](15-governanca-e-votacoes.md).
+O **ZCAP** é o painel de pessoas da comunidade que opina nas consultas e elege o comitê da ZCG. Para entrar, é preciso cumprir ao menos um critério, como participar do Fórum há bastante tempo. Os detalhes estão na página [Como a Zcash decide](15-governanca-e-votacoes.md).
 
 ## Cuidados
 
@@ -80,11 +80,8 @@ Grupos abertos também atraem golpistas. Estas regras valem para qualquer canal:
 - **Entre pelos links oficiais.** Existem perfis e grupos falsos com nomes parecidos.
 - **Proteja a sua privacidade.** Não conte quanto ZEC você tem nem publique dados pessoais.
 
-Veja mais na [página 9](../trilha-3/09-seguranca.md).
+Veja mais na página [Segurança e golpes](../trilha-3/09-seguranca.md).
 
----
-
-**Anterior:** [15. Como a Zcash decide: governança e votações](15-governanca-e-votacoes.md) · **Próxima:** [17. Zcash no dia a dia](17-zcash-no-dia-a-dia.md)
 
 ## Fontes
 

@@ -2,7 +2,7 @@
 tipo: estável
 ---
 
-# 1. Por que a privacidade financeira importa
+# Por que a privacidade financeira importa
 
 !!! question "A pergunta desta página"
     Se eu não tenho nada a esconder, por que me importar com a privacidade do meu dinheiro?
@@ -44,6 +44,3 @@ Foi dessa pergunta que nasceu a Zcash. Mas, antes de chegar nela, vamos entender
 !!! note "Para refletir"
     Se alguém pudesse abrir o seu extrato dos últimos cinco anos, o que essa pessoa conseguiria descobrir sobre você?
 
----
-
-**Próxima página:** [2. Blockchain sem jargão](02-blockchain-sem-jargao.md)

@@ -35,6 +35,7 @@ plugins:
 
 hooks:
   - hooks/revisao.py
+  - hooks/passos.py
 
 extra:
   revisor_padrao: Amanda Camargo
@@ -55,31 +56,34 @@ markdown_extensions:
 
 nav:
   - Início: index.md
-  - "Trilha 1 · Por que privacidade":
-      - "1. Por que a privacidade financeira importa": trilha-1/01-por-que-privacidade.md
-      - "2. A blockchain sem jargão": trilha-1/02-blockchain-sem-jargao.md
-      - "3. O Bitcoin é privado?": trilha-1/03-bitcoin-e-privado.md
-  - "Trilha 2 · Conhecendo a Zcash":
-      - "4. O que é a Zcash e de onde veio": trilha-2/04-o-que-e-zcash.md
-      - "5. Endereços transparentes e blindados": trilha-2/05-enderecos.md
-      - "6. Como a privacidade funciona": trilha-2/06-como-funciona.md
-  - "Trilha 3 · Na prática":
-      - "7. Carteira, passo a passo": trilha-3/07-carteira.md
-      - "8. Mitos e perguntas frequentes": trilha-3/08-mitos-e-faq.md
-      - "9. Segurança e golpes": trilha-3/09-seguranca.md
-      - "10. Como obter ZEC": trilha-3/10-como-obter-zec.md
-  - "Trilha 4 · O ecossistema":
-      - "11. Quem cuida da Zcash": trilha-4/11-quem-cuida-da-zcash.md
-      - "14. Onde acompanhar a Zcash": trilha-4/14-onde-acompanhar.md
-  - "Trilha 5 · Aprofundando":
-      - "12. Pools: onde o dinheiro fica": trilha-5/12-pools.md
-      - "13. Chaves de visualização": trilha-5/13-chaves-de-visualizacao.md
-  - "Trilha 6 · Comunidade e futuro":
-      - "15. Como a Zcash decide: governança e votações": trilha-6/15-governanca-e-votacoes.md
-      - "16. Participar da comunidade": trilha-6/16-participar-da-comunidade.md
-      - "17. Zcash no dia a dia": trilha-6/17-zcash-no-dia-a-dia.md
-      - "18. Tecnologia explicada": trilha-6/18-tecnologia-explicada.md
-  - Glossário: glossario.md
-  - Galeria de diagramas: galeria.md
-  - Sobre este guia: sobre.md
-  - Acompanhamento das revisões: acompanhamento.md
+  - "Porta de entrada":
+      - "Por que privacidade":
+          - "Por que a privacidade financeira importa": trilha-1/01-por-que-privacidade.md
+          - "A blockchain sem jargão": trilha-1/02-blockchain-sem-jargao.md
+          - "O Bitcoin é privado?": trilha-1/03-bitcoin-e-privado.md
+      - "Conhecendo a Zcash":
+          - "O que é a Zcash e de onde veio": trilha-2/04-o-que-e-zcash.md
+          - "Endereços transparentes e blindados": trilha-2/05-enderecos.md
+          - "Como a privacidade funciona": trilha-2/06-como-funciona.md
+      - "Na prática":
+          - "Carteira, passo a passo": trilha-3/07-carteira.md
+          - "Mitos e perguntas frequentes": trilha-3/08-mitos-e-faq.md
+          - "Segurança e golpes": trilha-3/09-seguranca.md
+          - "Como obter ZEC": trilha-3/10-como-obter-zec.md
+  - "Aprofundamento":
+      - "Pools: onde o dinheiro fica": trilha-5/12-pools.md
+      - "Chaves de visualização": trilha-5/13-chaves-de-visualizacao.md
+      - "Tecnologia explicada": trilha-6/18-tecnologia-explicada.md
+  - "O ecossistema":
+      - "Quem cuida da Zcash": trilha-4/11-quem-cuida-da-zcash.md
+      - "Como a Zcash decide: governança e votações": trilha-6/15-governanca-e-votacoes.md
+      - "Participar da comunidade": trilha-6/16-participar-da-comunidade.md
+      - "Zcash no dia a dia": trilha-6/17-zcash-no-dia-a-dia.md
+  - "Referência":
+      - Glossário: glossario.md
+      - Galeria de diagramas: galeria.md
+  - "Material vivo":
+      - "Onde acompanhar a Zcash": trilha-4/14-onde-acompanhar.md
+  - "Sobre o guia":
+      - Sobre este guia: sobre.md
+      - Acompanhamento das revisões: acompanhamento.md

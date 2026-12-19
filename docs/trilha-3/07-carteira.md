@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 7. Carteira, passo a passo
+# Carteira, passo a passo
 
 !!! question "A pergunta desta página"
     Como eu crio e uso uma carteira de Zcash com segurança?
@@ -11,7 +11,7 @@ tipo: atualizável
 
 ## O que é uma carteira
 
-Na [página 2](../trilha-1/02-blockchain-sem-jargao.md), vimos que as moedas não ficam guardadas no seu celular: elas são anotações na blockchain. O que você guarda são as **chaves**, que provam que você tem o direito de mexer naquelas anotações.
+Na página [A blockchain sem jargão](../trilha-1/02-blockchain-sem-jargao.md), vimos que as moedas não ficam guardadas no seu celular: elas são anotações na blockchain. O que você guarda são as **chaves**, que provam que você tem o direito de mexer naquelas anotações.
 
 A **carteira** é o aplicativo (ou aparelho) que guarda essas chaves e permite **receber, enviar e acompanhar** seu saldo. Pense num chaveiro: o dinheiro não está nele, mas quem tem as chaves tem o acesso.
 
@@ -41,7 +41,7 @@ A tabela abaixo reúne carteiras com suporte a endereços blindados, em ordem al
 
 ### Troca de moedas e proteção do IP
 
-As cinco carteiras da tabela permitem **trocar** ZEC por outras criptomoedas, e vice-versa, sem sair do aplicativo. Todas usam o **NEAR Intents**, um serviço que explicamos na [página 17](../trilha-6/17-zcash-no-dia-a-dia.md).
+As cinco carteiras da tabela permitem **trocar** ZEC por outras criptomoedas, e vice-versa, sem sair do aplicativo. Todas usam o **NEAR Intents**, um serviço que explicamos na página [Zcash no dia a dia](../trilha-6/17-zcash-no-dia-a-dia.md).
 
 Elas diferem mais em outro ponto: a proteção do **endereço IP**, o número que identifica a sua conexão na internet. Os pagamentos blindados escondem os dados da transação, mas não escondem o IP. Para isso, algumas carteiras usam uma destas redes:
 
@@ -56,7 +56,7 @@ Elas diferem mais em outro ponto: a proteção do **endereço IP**, o número qu
 | **Zkool** | NEAR Intents | **Tor**, **Nym** ou outro intermediário, à escolha da pessoa, para falar com os servidores da Zcash. |
 | **Zodl** | NEAR Intents | **Tor**, opcional, em fase de testes (beta). Cobre os envios, os dados das transações e as cotações. |
 
-**Por que a Noir protege justamente a saída da Orchard?** Desde julho de 2026, nenhum valor novo entra na Orchard: o saldo que ainda está lá só pode sair, em geral migrando para a **Ironwood**, a pool atual. Nessa passagem, o **valor fica visível** na blockchain, como explica a [página 12](../trilha-5/12-pools.md). Se alguém também souber de qual IP veio o envio, pode ligar o valor à pessoa. Quem já tem todo o saldo na Ironwood não passa por essa etapa.
+**Por que a Noir protege justamente a saída da Orchard?** Desde julho de 2026, nenhum valor novo entra na Orchard: o saldo que ainda está lá só pode sair, em geral migrando para a **Ironwood**, a pool atual. Nessa passagem, o **valor fica visível** na blockchain, como explica a página [Pools: onde o dinheiro fica](../trilha-5/12-pools.md). Se alguém também souber de qual IP veio o envio, pode ligar o valor à pessoa. Quem já tem todo o saldo na Ironwood não passa por essa etapa.
 
 É esse risco que o **ZeroIndexer** procura reduzir. Ele é um intermediário entre a carteira e a rede, e é um projeto novo, da Shielded Labs. A própria equipe avisa que a proteção ainda é parcial: quem fornece a sua internet, por exemplo, ainda pode ligar o seu IP ao envio. E, se o serviço falhar, a Noir envia pela conexão comum.
 
@@ -119,7 +119,7 @@ Este é o passo mais importante do guia inteiro. Quem tem a frase-semente tem ac
 
 ### 4. Veja o seu endereço de recebimento
 
-Na tela de receber, a carteira mostra o seu endereço (em geral, um endereço unificado, como vimos na [página 5](../trilha-2/05-enderecos.md)). Você pode copiá-lo ou mostrar um código de leitura (QR code).
+Na tela de receber, a carteira mostra o seu endereço (em geral, um endereço unificado, como vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md)). Você pode copiá-lo ou mostrar um código de leitura (QR code).
 
 ### 5. Faça um teste com um valor pequeno
 
@@ -131,7 +131,7 @@ A carteira precisa se atualizar com a blockchain. Na primeira vez, isso pode lev
 
 ### 7. Prefira o lado blindado
 
-Quando o dinheiro chega por um endereço transparente, o valor fica à vista. Muitas carteiras oferecem a opção de **blindar** o saldo, passando-o para o lado protegido, como vimos na página 5. Veja se a sua carteira faz isso automaticamente ou se é preciso escolher essa opção.
+Quando o dinheiro chega por um endereço transparente, o valor fica à vista. Muitas carteiras oferecem a opção de **blindar** o saldo, passando-o para o lado protegido, como vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md). Veja se a sua carteira faz isso automaticamente ou se é preciso escolher essa opção.
 
 ### 8. Para enviar
 
@@ -145,9 +145,6 @@ Sua frase-semente é sua. Não existe uma central para recuperá-la, e é isso q
 
 Com a carteira pronta, vamos tratar das dúvidas mais comuns sobre a Zcash e de alguns mitos que circulam por aí.
 
----
-
-**Anterior:** [6. Como a privacidade funciona](../trilha-2/06-como-funciona.md) · **Próxima:** [8. Mitos e perguntas frequentes](08-mitos-e-faq.md)
 
 ## Fontes
 

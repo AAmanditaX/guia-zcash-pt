@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 14. Onde acompanhar a Zcash
+# Onde acompanhar a Zcash
 
 !!! question "A pergunta desta página"
     Como saber o que está acontecendo na Zcash, e onde conferir uma informação?
@@ -49,10 +49,10 @@ Ele foi criado por **Michael Guima (Michae2xl)**, que lidera a Zcash Brasil e ho
 
 !!! info "Três cuidados simples"
     1. **Ele reúne dados de outras fontes.** Segundo o autor, as informações vêm da planilha pública da ZCG, do GitHub (propostas), do fórum (atas e eleições) e de um explorador de blocos (cofre), com links para os originais. Quando houver diferença entre o painel e a fonte, **vale a fonte original**. O próprio autor diz que, se as fontes discordam, a planilha prevalece.
-    2. **Ele é um projeto da comunidade.** O site se apresenta como um projeto próprio e, nas páginas que consultamos, não declara vínculo institucional com as organizações da [página 11](11-quem-cuida-da-zcash.md). O criador é uma pessoa conhecida e ativa na comunidade, o que ajuda a dar contexto, mas o ideal continua sendo conferir os dados na origem.
-    3. **O Zarvis pode errar.** O próprio site avisa isso. Use as respostas como ponto de partida e confira nas fontes indicadas. E, como em qualquer lugar, **nunca digite frase-semente, chave privada ou chave de visualização** em um assistente ou site (veja a [página 9](../trilha-3/09-seguranca.md) e a [página 13](../trilha-5/13-chaves-de-visualizacao.md)).
+    2. **Ele é um projeto da comunidade.** O site se apresenta como um projeto próprio e, nas páginas que consultamos, não declara vínculo institucional com as organizações da página [Quem cuida da Zcash](11-quem-cuida-da-zcash.md). O criador é uma pessoa conhecida e ativa na comunidade, o que ajuda a dar contexto, mas o ideal continua sendo conferir os dados na origem.
+    3. **O Zarvis pode errar.** O próprio site avisa isso. Use as respostas como ponto de partida e confira nas fontes indicadas. E, como em qualquer lugar, **nunca digite frase-semente, chave privada ou chave de visualização** em um assistente ou site (veja a página [Segurança e golpes](../trilha-3/09-seguranca.md) e a página [Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md)).
 
-O site também tem uma seção de carteiras, com a situação do suporte a endereços blindados em cada uma. Ela pode ser lida junto com a [página 7](../trilha-3/07-carteira.md), sem ser uma recomendação.
+O site também tem uma seção de carteiras, com a situação do suporte a endereços blindados em cada uma. Ela pode ser lida junto com a página [Carteira, passo a passo](../trilha-3/07-carteira.md), sem ser uma recomendação.
 
 ## As fontes de origem
 
@@ -64,7 +64,7 @@ Estes são os lugares onde as discussões e as decisões acontecem.
 | [**Repositório das ZIPs**](https://zips.z.cash) | As propostas oficiais de mudança (ZIPs), cada uma com seu autor, seu texto e seu status. Veja a seção abaixo sobre como ler esse status. |
 | [**z.cash/network**](https://z.cash/network/) | Informações gerais da rede, avisos de atualização e visão geral do financiamento. |
 | **GitHub** ([zcash](https://github.com/zcash) e [ZcashFoundation](https://github.com/ZcashFoundation)) | O código dos programas e a conversa técnica sobre ele. O repositório do zcashd, programa que deixou de ter suporte em julho de 2026, continua lá com o aviso de fim de vida. |
-| **Sites e blogs das organizações** | Cada organização da [página 11](11-quem-cuida-da-zcash.md) publica os próprios comunicados. A Zcash Foundation, por exemplo, está em [zfnd.org](https://zfnd.org). |
+| **Sites e blogs das organizações** | Cada organização da página [Quem cuida da Zcash](11-quem-cuida-da-zcash.md) publica os próprios comunicados. A Zcash Foundation, por exemplo, está em [zfnd.org](https://zfnd.org). |
 | [**ZecHub**](https://zechub.wiki/zcash-community/community-projects) | Wiki mantida pela comunidade, em inglês, com explicações, lista de carteiras e um catálogo de projetos da comunidade (explorador de blocos, painéis de estatísticas, materiais de estudo e mídia em outras línguas). Por ser mantida pela comunidade, algumas páginas podem estar desatualizadas: confira a data e a fonte. |
 
 !!! note "Reuniões abertas"
@@ -87,7 +87,7 @@ Quando a rede passa por uma atualização (NU), como a NU7 de novembro de 2026, 
 2. **Eu preciso fazer algo?** Quem usa uma carteira costuma só precisar mantê-la **atualizada**. Quem opera um nó precisa instalar a versão nova antes da data. O mecanismo das atualizações (ZIP 200) existe justamente para dar um período definido para essa troca.
 3. **O que muda?** O anúncio deve listar as ZIPs incluídas.
 4. **Onde confirmar?** Compare o fórum, o z.cash/network e o site da sua carteira.
-5. **Quem está falando?** Desconfie de "atualização urgente" recebida por mensagem, e-mail ou link. Baixe sempre pelo site oficial da sua carteira (veja a [página 9](../trilha-3/09-seguranca.md)).
+5. **Quem está falando?** Desconfie de "atualização urgente" recebida por mensagem, e-mail ou link. Baixe sempre pelo site oficial da sua carteira (veja a página [Segurança e golpes](../trilha-3/09-seguranca.md)).
 
 ## Qual fonte para qual pergunta
 
@@ -98,7 +98,7 @@ Quando a rede passa por uma atualização (NU), como a NU7 de novembro de 2026, 
 | Quem recebeu financiamento da ZCG | OpenZcash, conferindo na planilha pública da ZCG |
 | Qual versão da carteira usar | O site da própria carteira |
 | Como um conceito funciona | Este guia e as fontes citadas em cada página |
-| Se uma mensagem é golpe | A [página 9](../trilha-3/09-seguranca.md) |
+| Se uma mensagem é golpe | A página [Segurança e golpes](../trilha-3/09-seguranca.md) |
 
 ## Bons hábitos
 
@@ -106,9 +106,6 @@ Quando a rede passa por uma atualização (NU), como a NU7 de novembro de 2026, 
 - **Vá à origem.** Notícias, painéis e vídeos são úteis, mas costumam resumir. Procure o link para o fórum, a ZIP ou o comunicado.
 - **Misture fontes.** Uma informação confirmada em dois lugares independentes é mais confiável do que repetida em dois sites que citam o mesmo texto.
 
----
-
-**Anterior:** [13. Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md) · **Próxima:** [15. Como a Zcash decide](../trilha-6/15-governanca-e-votacoes.md)
 
 ## Fontes
 

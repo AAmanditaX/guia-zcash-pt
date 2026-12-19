@@ -2,7 +2,7 @@
 tipo: estável
 ---
 
-# 4. O que é a Zcash e de onde veio
+# O que é a Zcash e de onde veio
 
 !!! question "A pergunta desta página"
     O que é a Zcash, quem a criou e qual problema ela quer resolver?
@@ -11,7 +11,7 @@ tipo: estável
 
 ## Voltando ao caderno da praça
 
-Na [página 2](../trilha-1/02-blockchain-sem-jargao.md), vimos que uma blockchain é como um caderno exposto na praça, que todos podem ler para conferir que as contas fecham. E, na [página 3](../trilha-1/03-bitcoin-e-privado.md), vimos o custo disso: no Bitcoin, quem lê o caderno enxerga de onde veio cada valor, para onde foi e quanto era.
+Na página [A blockchain sem jargão](../trilha-1/02-blockchain-sem-jargao.md), vimos que uma blockchain é como um caderno exposto na praça, que todos podem ler para conferir que as contas fecham. E, na página [O Bitcoin é privado?](../trilha-1/03-bitcoin-e-privado.md), vimos o custo disso: no Bitcoin, quem lê o caderno enxerga de onde veio cada valor, para onde foi e quanto era.
 
 A pergunta que ficou foi: será possível um caderno em que todos conferem que as contas fecham **sem precisar ler os detalhes de cada pessoa**?
 
@@ -34,7 +34,7 @@ Por isso se diz que a privacidade na Zcash é **opcional**: a escolha existe em 
 A história da Zcash começa em pesquisa acadêmica, e não em uma empresa:
 
 - **2013.** Pesquisadores da Universidade Johns Hopkins, nos Estados Unidos (entre eles Matthew Green, Ian Miers e Christina Garman), desenvolvem o *Zerocoin*, uma proposta para dar privacidade a moedas digitais.
-- **Em seguida.** Esse trabalho se junta ao de outros cientistas, de instituições como o MIT, o Technion (Israel) e a Universidade de Tel Aviv, que desenvolveram os **zk-SNARKs**, um tipo de prova matemática que permite provar que algo é verdadeiro sem revelar a informação em si. É isso que torna possível o caderno "conferível, mas não legível". Veremos como funciona na [página 6](06-como-funciona.md).
+- **Em seguida.** Esse trabalho se junta ao de outros cientistas, de instituições como o MIT, o Technion (Israel) e a Universidade de Tel Aviv, que desenvolveram os **zk-SNARKs**, um tipo de prova matemática que permite provar que algo é verdadeiro sem revelar a informação em si. É isso que torna possível o caderno "conferível, mas não legível". Veremos como funciona na página [Como a privacidade funciona](06-como-funciona.md).
 - **2014.** Esses pesquisadores publicam o **Zerocash**, o desenho em que a Zcash se baseia: pagamentos em que a transação esconde a origem, o destino e o valor.
 - **2016.** A Zcash é lançada em **28 de outubro de 2016**, com o desenvolvimento liderado por Zooko Wilcox, por meio de uma empresa criada para esse fim, a Zcash Company, que em 2019 passou a se chamar **Electric Coin Company**.
 
@@ -50,9 +50,6 @@ Como o assunto é grande e se atualiza com frequência, ele tem página própria
 
 Já sabemos o que é a Zcash e de onde ela veio. Na próxima página, vamos entender melhor a diferença entre os endereços transparentes e os blindados, que é onde a privacidade acontece na prática.
 
----
-
-**Anterior:** [3. O Bitcoin é privado?](../trilha-1/03-bitcoin-e-privado.md) · **Próxima:** [5. Endereços transparentes e blindados](05-enderecos.md)
 
 ## Fontes
 

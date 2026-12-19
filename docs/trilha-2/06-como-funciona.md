@@ -2,7 +2,7 @@
 tipo: estável
 ---
 
-# 6. Como a privacidade funciona
+# Como a privacidade funciona
 
 !!! question "A pergunta desta página"
     Como é possível provar que uma transação é válida sem mostrar os detalhes dela?
@@ -60,7 +60,7 @@ Os primeiros zk-SNARKs, como os usados no lançamento da Zcash em 2016, precisav
 Em 2019, Sean Bowe, Jack Grigg e Daira Hopwood publicaram o **Halo**, uma forma de gerar provas de conhecimento zero **sem precisar dessa configuração inicial**. A pool Orchard, lançada em 2022, usa o Halo 2, uma evolução dessa técnica. É um avanço importante, porque reduz a confiança necessária no sistema.
 
 !!! info "Atualização de 2026: a pool Ironwood"
-    Em maio de 2026, uma auditoria encontrou uma falha no circuito de provas da Orchard. Os desenvolvedores corrigiram o problema e informaram que não havia evidência de que fundos de usuários tivessem sido afetados. Em **28 de julho de 2026**, a atualização **Ironwood** criou uma nova pool blindada, que usa o circuito corrigido e conta com verificação formal e auditorias independentes. A Orchard passou a aceitar apenas **saídas**: quem tinha saldo nela pode movê-lo para a Ironwood, passando pela catraca (*turnstile*), o mecanismo de controle que a Zcash já usava para esse tipo de migração. A [página 12](../trilha-5/12-pools.md) explica as pools e a catraca.
+    Em maio de 2026, uma auditoria encontrou uma falha no circuito de provas da Orchard. Os desenvolvedores corrigiram o problema e informaram que não havia evidência de que fundos de usuários tivessem sido afetados. Em **28 de julho de 2026**, a atualização **Ironwood** criou uma nova pool blindada, que usa o circuito corrigido e conta com verificação formal e auditorias independentes. A Orchard passou a aceitar apenas **saídas**: quem tinha saldo nela pode movê-lo para a Ironwood, passando pela catraca (*turnstile*), o mecanismo de controle que a Zcash já usava para esse tipo de migração. A página [Pools: onde o dinheiro fica](../trilha-5/12-pools.md) explica as pools e a catraca.
 
 ## O que a criptografia protege, e o que ela não protege
 
@@ -76,9 +76,6 @@ A privacidade de uma pessoa é, portanto, resultado de duas coisas: a proteção
 
 Já temos a base para entender o que é a Zcash e como ela funciona. Na próxima trilha, vamos para a prática: como criar e usar uma carteira.
 
----
-
-**Anterior:** [5. Endereços transparentes e blindados](05-enderecos.md) · **Próxima:** [7. Carteira, passo a passo](../trilha-3/07-carteira.md)
 
 ## Fontes
 

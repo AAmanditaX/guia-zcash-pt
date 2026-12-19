@@ -2,7 +2,7 @@
 tipo: estável
 ---
 
-# 9. Segurança e golpes
+# Segurança e golpes
 
 !!! question "A pergunta desta página"
     Como proteger meu dinheiro e evitar golpes?
@@ -60,9 +60,6 @@ Os golpes com criptomoedas seguem padrões que se repetem. Reconhecê-los já pr
 
 Segurança não é paranoia, é hábito. Com poucos cuidados repetidos, como guardar a frase-semente com atenção e confirmar antes de enviar, a maior parte dos riscos fica sob controle.
 
----
-
-**Anterior:** [8. Mitos e perguntas frequentes](08-mitos-e-faq.md) · **Próxima:** [10. Como obter ZEC](10-como-obter-zec.md)
 
 ## Fontes
 

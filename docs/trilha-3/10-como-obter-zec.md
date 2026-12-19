@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 10. Como obter ZEC
+# Como obter ZEC
 
 !!! question "A pergunta desta página"
     De onde vem a ZEC que eu coloco na minha carteira?
@@ -13,7 +13,7 @@ tipo: atualizável
 
 ZEC é a moeda da Zcash, e ninguém a distribui de graça. Para ter ZEC, você precisa **trocar por ela** algo que já possui: reais, dólares ou outra criptomoeda. Quem começa do zero normalmente parte de reais. Quem já tem outras criptomoedas pode trocá-las diretamente.
 
-Existem dois caminhos principais, e vale entender o que muda em cada um. Em ambos, o destino final é o mesmo: a **sua carteira**, com o controle das suas chaves, como vimos na [página 7](07-carteira.md).
+Existem dois caminhos principais, e vale entender o que muda em cada um. Em ambos, o destino final é o mesmo: a **sua carteira**, com o controle das suas chaves, como vimos na página [Carteira, passo a passo](07-carteira.md).
 
 !!! info "Um aviso importante"
     Este guia é educativo. Não recomenda comprar, vender ou guardar ZEC, e o preço varia o tempo todo. Serviços, taxas e regras mudam com frequência, então confira sempre as informações atuais nas páginas oficiais de cada serviço.
@@ -31,13 +31,13 @@ Em linhas gerais:
 5. **Envie a ZEC para a sua carteira**, informando o endereço que a carteira mostra na opção "Receber".
 
 !!! warning "Atenção ao tipo de endereço"
-    Algumas corretoras só conseguem enviar ZEC para **endereços transparentes**, aqueles que começam com **t**. Se for o seu caso, a ZEC chega à carteira pelo lado transparente. Para ter privacidade, o próximo passo é **blindar** o saldo, isto é, movê-lo para o lado blindado. Vimos a diferença entre os dois na [página 5](../trilha-2/05-enderecos.md).
+    Algumas corretoras só conseguem enviar ZEC para **endereços transparentes**, aqueles que começam com **t**. Se for o seu caso, a ZEC chega à carteira pelo lado transparente. Para ter privacidade, o próximo passo é **blindar** o saldo, isto é, movê-lo para o lado blindado. Vimos a diferença entre os dois na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md).
 
 Enquanto a ZEC estiver na corretora, quem controla as chaves é a corretora, e não você. Por isso, a maioria das pessoas que quer autonomia retira a ZEC para a própria carteira.
 
 ## Caminho 2: troca pela carteira
 
-Se você já tem outras criptomoedas, algumas carteiras de Zcash oferecem a troca (*swap*) dentro do próprio aplicativo. É o caso da **Noir**, da **Vizor**, da **Zingo**, da **Zkool** e da **Zodl**. Todas usam o serviço NEAR Intents, que converte outras moedas e entrega o resultado em ZEC. A [página 7](07-carteira.md) compara essas carteiras.
+Se você já tem outras criptomoedas, algumas carteiras de Zcash oferecem a troca (*swap*) dentro do próprio aplicativo. É o caso da **Noir**, da **Vizor**, da **Zingo**, da **Zkool** e da **Zodl**. Todas usam o serviço NEAR Intents, que converte outras moedas e entrega o resultado em ZEC. A página [Carteira, passo a passo](07-carteira.md) compara essas carteiras.
 
 As telas mudam de uma para outra, mas a ideia é a mesma. Como exemplo, este é o passo a passo da Zodl, segundo a página de ajuda dela:
 
@@ -66,12 +66,9 @@ Existem ainda outros serviços de troca na internet. Como a lista muda e há mui
 - **Faça um teste com valor pequeno** antes de movimentar uma quantia maior.
 - **Chegue aos serviços pelo site oficial.** Não use links de mensagens, anúncios ou desconhecidos.
 - **Confira o endereço** pelo início e pelo fim antes de enviar.
-- **Desconfie de quem oferece ZEC** por mensagem privada, com preço muito bom ou com pressa. É um padrão clássico de golpe, que vimos na [página 9](09-seguranca.md).
+- **Desconfie de quem oferece ZEC** por mensagem privada, com preço muito bom ou com pressa. É um padrão clássico de golpe, que vimos na página [Segurança e golpes](09-seguranca.md).
 - **Considere as taxas.** Corretoras, trocas e a própria rede cobram valores, que variam.
 
----
-
-**Anterior:** [9. Segurança e golpes](09-seguranca.md) · **Próxima:** [11. Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md)
 
 ## Fontes
 

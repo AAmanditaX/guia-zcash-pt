@@ -2,7 +2,7 @@
 tipo: estável
 ---
 
-# 3. O Bitcoin é privado?
+# O Bitcoin é privado?
 
 !!! question "A pergunta desta página"
     Muita gente acha que o Bitcoin é anônimo. Isso é verdade?
@@ -51,9 +51,6 @@ Na primeira página, vimos por que a privacidade financeira importa. Aqui vimos 
 
 É isso que a Zcash se propõe a fazer. Na [próxima página](../trilha-2/04-o-que-e-zcash.md), vamos conhecer a Zcash.
 
----
-
-**Anterior:** [2. A blockchain sem jargão](02-blockchain-sem-jargao.md) · **Próxima:** [4. O que é a Zcash e de onde veio](../trilha-2/04-o-que-e-zcash.md)
 
 ## Fontes
 

@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 18. Tecnologia explicada
+# Tecnologia explicada
 
 !!! question "A pergunta desta página"
     O que acontece por dentro quando eu envio ZEC?
@@ -22,11 +22,11 @@ Um envio blindado de ZEC é parecido. Vários computadores participam do caminho
 <figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: as etapas de um envio blindado, da sua carteira até a carteira de quem recebe.</figcaption>
 </figure>
 
-1. **Na sua carteira.** Quando você toca em "Enviar", a carteira monta a transação, assina com a sua chave e cria a **prova de conhecimento zero**, que vimos na [página 6](../trilha-2/06-como-funciona.md). Tudo isso acontece no seu aparelho.
-2. **No servidor de dados.** O celular não guarda a blockchain inteira, porque ela é grande demais. Por isso, a carteira conversa com um **servidor de dados**, como o **lightwalletd** ou o **Zaino**, que repassa o envio para um nó. O servidor não consegue ler o conteúdo, mas vê o seu endereço IP. A [página 7](../trilha-3/07-carteira.md) mostra como algumas carteiras escondem esse endereço.
+1. **Na sua carteira.** Quando você toca em "Enviar", a carteira monta a transação, assina com a sua chave e cria a **prova de conhecimento zero**, que vimos na página [Como a privacidade funciona](../trilha-2/06-como-funciona.md). Tudo isso acontece no seu aparelho.
+2. **No servidor de dados.** O celular não guarda a blockchain inteira, porque ela é grande demais. Por isso, a carteira conversa com um **servidor de dados**, como o **lightwalletd** ou o **Zaino**, que repassa o envio para um nó. O servidor não consegue ler o conteúdo, mas vê o seu endereço IP. A página [Carteira, passo a passo](../trilha-3/07-carteira.md) mostra como algumas carteiras escondem esse endereço.
 3. **No nó.** O **nó** é um computador que guarda e confere toda a blockchain. Ele verifica se a prova é válida e se o dinheiro não foi gasto antes. Se estiver tudo certo, coloca o envio na **fila de espera**, chamada em inglês de *mempool*.
 4. **Na rede.** O nó passa o envio para outros nós, que fazem a mesma conferência. Em pouco tempo, a rede inteira conhece o envio.
-5. **No bloco.** Quem **minera** escolhe envios da fila e os coloca em um **bloco**, a "página" do caderno da [página 2](../trilha-1/02-blockchain-sem-jargao.md). Hoje, sai um bloco a cada 25 segundos, em média.
+5. **No bloco.** Quem **minera** escolhe envios da fila e os coloca em um **bloco**, a "página" do caderno da página [A blockchain sem jargão](../trilha-1/02-blockchain-sem-jargao.md). Hoje, sai um bloco a cada 25 segundos, em média.
 6. **Na carteira de quem recebe.** A carteira de quem recebe baixa uma versão resumida dos blocos e testa cada envio com a própria chave. Quando a chave "abre" um deles, ela sabe que o pagamento é seu. Assim, o servidor entrega os blocos sem saber qual envio pertence a quem.
 
 ### As confirmações
@@ -58,7 +58,7 @@ Para fechar um bloco, quem minera precisa resolver um quebra-cabeça matemático
 
 - **O quebra-cabeça da Zcash se chama Equihash.** Hoje, para resolvê-lo com chance real, é preciso usar máquinas feitas só para isso, chamadas **ASIC**.
 - **A dificuldade se ajusta sozinha.** Se muitos mineradores entram na rede, o quebra-cabeça fica mais difícil. Se saem, fica mais fácil. Assim, o ritmo médio dos blocos se mantém.
-- **Parte da recompensa financia o desenvolvimento.** A [página 11](../trilha-4/11-quem-cuida-da-zcash.md) explica como ela é dividida.
+- **Parte da recompensa financia o desenvolvimento.** A página [Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md) explica como ela é dividida.
 - **Parte das taxas sai de circulação.** Desde a atualização NU7, 60% das taxas de cada envio vão para o **Mecanismo de Sustentabilidade da Rede (NSM)**, em vez de irem para quem minera.
 
 ## Blocos mais rápidos
@@ -71,7 +71,7 @@ O intervalo médio entre os blocos já mudou algumas vezes:
 | A partir de 2019, com a atualização Blossom | 75 segundos |
 | Desde novembro de 2026, com a NU7 | 25 segundos |
 
-**O que melhora.** A primeira confirmação chega, em média, em 25 segundos. Isso ajuda em pagamentos no caixa, em depósitos em corretoras e em trocas como as do NEAR Intents, que vimos na [página 17](17-zcash-no-dia-a-dia.md).
+**O que melhora.** A primeira confirmação chega, em média, em 25 segundos. Isso ajuda em pagamentos no caixa, em depósitos em corretoras e em trocas como as do NEAR Intents, que vimos na página [Zcash no dia a dia](17-zcash-no-dia-a-dia.md).
 
 **O que não muda.** A quantidade de moedas novas por dia continua a mesma: como há mais blocos, cada um paga uma recompensa menor. O limite total de 21 milhões de ZEC também continua.
 
@@ -83,23 +83,20 @@ Os **computadores quânticos** são máquinas que, no futuro, poderão quebrar p
 
 - **Endereços transparentes pós-quânticos.** Um tipo novo de endereço transparente, protegido por um sistema de assinatura chamado **Bonsai**, desenhado para resistir a computadores quânticos.
 - **Um formato novo de transação**, o V7, que informa a taxa de forma explícita.
-- **O fechamento da Sapling para valores novos.** A [página 12](../trilha-5/12-pools.md) explica.
+- **O fechamento da Sapling para valores novos.** A página [Pools: onde o dinheiro fica](../trilha-5/12-pools.md) explica.
 - **Um jeito de tirar ZEC de circulação.** Uma transação pode retirar ZEC, que volta aos poucos nas recompensas de bloco futuras, pelo Mecanismo de Sustentabilidade da Rede (NSM).
-- **A mudança dos 8% da ZCG para um cofre**, como conta a [página 15](15-governanca-e-votacoes.md).
+- **A mudança dos 8% da ZCG para um cofre**, como conta a página [Como a Zcash decide](15-governanca-e-votacoes.md).
 
 !!! info "E o lado blindado?"
     A proteção nova vale para o lado **transparente**. As transações blindadas ainda não têm uma proteção desse tipo. Segundo a ZIP 219, a Ironwood e, mais tarde, o projeto **Tachyon** são passos em direção a um lado blindado totalmente protegido contra computadores quânticos.
 
 ## O que vem por aí
 
-- **Blocos a cada 20 segundos.** É a ZIP 223, que teve apoio nas consultas descritas na [página 15](15-governanca-e-votacoes.md). Ela não entrou na NU8 e ainda é um **rascunho**. Para valer, precisa entrar em uma atualização de rede.
+- **Blocos a cada 20 segundos.** É a ZIP 223, que teve apoio nas consultas descritas na página [Como a Zcash decide](15-governanca-e-votacoes.md). Ela não entrou na NU8 e ainda é um **rascunho**. Para valer, precisa entrar em uma atualização de rede.
 - **Proteção quântica no lado blindado.** É o próximo passo anunciado, mas, em dezembro de 2026, ainda sem data.
 
-Para acompanhar essas mudanças, veja a [página 14](../trilha-4/14-onde-acompanhar.md).
+Para acompanhar essas mudanças, veja a página [Onde acompanhar a Zcash](../trilha-4/14-onde-acompanhar.md).
 
----
-
-**Anterior:** [17. Zcash no dia a dia](17-zcash-no-dia-a-dia.md) · **Voltar ao** [início](../index.md)
 
 ## Fontes
 

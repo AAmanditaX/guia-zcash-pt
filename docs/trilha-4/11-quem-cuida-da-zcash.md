@@ -2,7 +2,7 @@
 tipo: atualizável
 ---
 
-# 11. Quem cuida da Zcash
+# Quem cuida da Zcash
 
 !!! question "A pergunta desta página"
     Quem mantém a Zcash funcionando, quem paga por isso e quem decide o que muda?
@@ -36,7 +36,7 @@ Hoje o trabalho está dividido entre várias organizações. Esta é uma visão 
 | **Project Tachyon** | Equipe de pesquisa e desenvolvimento do protocolo. |
 | **Valar Group** | Equipe de desenvolvimento que publica o Zakura, uma variante do Zebra, e criou a cadeia usada nas votações de coinholders. |
 | **ZingoLabs** | Equipe por trás da Zingo. Criou o Zaino, um serviço que entrega dados da blockchain para aplicativos, e, em novembro de 2026, lançou outro serviço com a mesma função, o zingod. |
-| **Umbriel Systems** | Empresa do desenvolvedor principal do Zaino, que passou a publicá-lo em novembro de 2026. Veja a [página 18](../trilha-6/18-tecnologia-explicada.md). |
+| **Umbriel Systems** | Empresa do desenvolvedor principal do Zaino, que passou a publicá-lo em novembro de 2026. Veja a página [Tecnologia explicada](../trilha-6/18-tecnologia-explicada.md). |
 
 ### E a ECC?
 
@@ -55,7 +55,7 @@ O comunicado não cita o nome da empresa que recebeu a tecnologia. Em fevereiro 
 ### O que mudou no software em 2026
 
 - O programa antigo da rede, o **zcashd**, foi encerrado em julho de 2026 e substituído pelo **Zebra** (nó), pelo **Zaino** (dados) e pela **Zallet** (carteira). Segundo o resumo de uma chamada Arborist de fevereiro de 2026, o desenvolvimento da Zallet é feito pela equipe da ZODL.
-- Em julho de 2026, a atualização **Ironwood** criou uma nova pool blindada, como contamos na [página 6](../trilha-2/06-como-funciona.md).
+- Em julho de 2026, a atualização **Ironwood** criou uma nova pool blindada, como contamos na página [Como a privacidade funciona](../trilha-2/06-como-funciona.md).
 - Em novembro de 2026, a atualização **NU7** reduziu o tempo entre blocos para 25 segundos.
 
 ## 2. Quem paga
@@ -88,7 +88,7 @@ Não há uma central de decisões. Existem alguns mecanismos que se complementam
 
 Em novembro de 2026, coinholders e painéis da comunidade votaram o futuro dos 8% que iam para a ZCG. Entre as opções, a que reuniu maior apoio entre os coinholders foi redirecionar essa parcela para um novo cofre, chamado **Future Dev and Legal Defense Fund**. Os grupos organizadores chamaram o resultado de "consenso aproximado". A mudança passou a valer com a atualização **NU8**, em 17 de dezembro de 2026. Como o dinheiro do cofre poderá ser usado ainda depende de uma proposta futura.
 
-Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só depois o software é atualizado. A [página 15](../trilha-6/15-governanca-e-votacoes.md) explica esse caminho em detalhe.
+Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só depois o software é atualizado. A página [Como a Zcash decide](../trilha-6/15-governanca-e-votacoes.md) explica esse caminho em detalhe.
 
 ## Onde acompanhar
 
@@ -97,9 +97,6 @@ Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só de
 - [Repositório das ZIPs](https://zips.z.cash): as propostas oficiais e o seu andamento.
 - [Informações da rede (z.cash)](https://z.cash/network/): visão geral do financiamento e das organizações.
 
----
-
-**Anterior:** [10. Como obter ZEC](../trilha-3/10-como-obter-zec.md) · **Próxima:** [12. Pools: onde o dinheiro fica](../trilha-5/12-pools.md)
 
 ## Fontes
 
