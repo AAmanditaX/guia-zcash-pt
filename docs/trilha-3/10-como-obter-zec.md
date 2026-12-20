@@ -5,13 +5,13 @@ tipo: atualizável
 # Como obter ZEC
 
 !!! question "A pergunta desta página"
-    De onde vem a ZEC que eu coloco na minha carteira?
+    De onde vem o ZEC que eu coloco na minha carteira?
 
 *Tempo de leitura: 7 minutos · Última revisão: dezembro de 2026*
 
 ## A ideia geral
 
-ZEC é a moeda da Zcash, e ninguém a distribui de graça. Para ter ZEC, você precisa **trocar por ela** algo que já possui: reais, dólares ou outra criptomoeda. Quem começa do zero normalmente parte de reais. Quem já tem outras criptomoedas pode trocá-las diretamente.
+ZEC é a moeda da Zcash, e ninguém o distribui de graça. Para ter ZEC, você precisa **trocar por ele** algo que já possui: reais, dólares ou outra criptomoeda. Quem começa do zero normalmente parte de reais. Quem já tem outras criptomoedas pode trocá-las diretamente.
 
 Existem dois caminhos principais, e vale entender o que muda em cada um. Em ambos, o destino final é o mesmo: a **sua carteira**, com o controle das suas chaves, como vimos na página [Carteira, passo a passo](07-carteira.md).
 
@@ -28,12 +28,12 @@ Em linhas gerais:
 2. **Crie a conta.** Corretoras costumam pedir cadastro com documentos, o que é um procedimento normal desse tipo de serviço.
 3. **Deposite o valor** pelos meios que a corretora oferece (no Brasil, por exemplo, o Pix).
 4. **Compre ZEC** pela tela de compra ou de negociação.
-5. **Envie a ZEC para a sua carteira**, informando o endereço que a carteira mostra na opção "Receber".
+5. **Envie o ZEC para a sua carteira**, informando o endereço que a carteira mostra na opção "Receber".
 
 !!! warning "Atenção ao tipo de endereço"
-    Algumas corretoras só conseguem enviar ZEC para **endereços transparentes**, aqueles que começam com **t**. Se for o seu caso, a ZEC chega à carteira pelo lado transparente. Para ter privacidade, o próximo passo é **blindar** o saldo, isto é, movê-lo para o lado blindado. Vimos a diferença entre os dois na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md).
+    Algumas corretoras só conseguem enviar ZEC para **endereços transparentes**, aqueles que começam com **t**. Se for o seu caso, o ZEC chega à carteira pelo lado transparente. Para ter privacidade, o próximo passo é **blindar** o saldo, isto é, movê-lo para o lado blindado. Vimos a diferença entre os dois na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md).
 
-Enquanto a ZEC estiver na corretora, quem controla as chaves é a corretora, e não você. Por isso, a maioria das pessoas que quer autonomia retira a ZEC para a própria carteira.
+Enquanto o ZEC estiver na corretora, quem controla as chaves é a corretora, e não você. Por isso, a maioria das pessoas que quer autonomia retira o ZEC para a própria carteira.
 
 ## Caminho 2: troca pela carteira
 
@@ -48,14 +48,14 @@ As telas mudam de uma para outra, mas a ideia é a mesma. Como exemplo, este é 
 5. Pela carteira de onde sairá o valor, envie **exatamente a quantia mostrada**, na rede correta.
 6. Toque em "Enviei os fundos" e acompanhe o andamento na lista de atividades. Em geral, a troca leva alguns minutos.
 
-A vantagem para a privacidade é que a ZEC chega a um **novo endereço blindado** da própria carteira, então o seu saldo e o seu histórico na Zcash não aparecem na blockchain.
+A vantagem para a privacidade é que o ZEC chega a um **novo endereço blindado** da própria carteira, então o seu saldo e o seu histórico na Zcash não aparecem na blockchain.
 
 !!! warning "Onde mais se erra"
     Enviar o ativo errado ou usar a rede errada pode causar perda de fundos, e o reembolso nem sempre é possível. Segundo a página de ajuda da Zodl, a NEAR em geral só consegue devolver valores equivalentes a 300 dólares ou mais. Enviar menos do que a quantia exata também atrapalha a troca. Vá devagar e confira cada tela.
 
 Existem ainda outros serviços de troca na internet. Como a lista muda e há muitos sites falsos, uma boa regra é preferir os caminhos que a **própria carteira oficial** oferece.
 
-## Depois que a ZEC chegar
+## Depois que o ZEC chegar
 
 - **Confira o saldo** na carteira antes de achar que deu tudo certo.
 - **Blinde o saldo**, se ele chegou pelo lado transparente.

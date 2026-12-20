@@ -72,14 +72,14 @@ A [**0xramp**](https://0xramp.app/) é uma plataforma que liga criptomoedas a mo
 | **Vender** | Você envia ZEC e recebe um Pix. |
 | **Pagar com QR** | Você envia ZEC, e um parceiro paga o Pix de quem está vendendo. Está em fase de testes. |
 
-Segundo a documentação, a 0xramp não guarda o seu dinheiro nem as suas chaves. Nas operações em reais, quem paga ou recebe o Pix é um **comerciante independente** da rede P2P.me. Por isso, o caminho tem várias etapas: a ZEC vira uma moeda digital atrelada ao dólar (USDC), e ela vira reais.
+Segundo a documentação, a 0xramp não guarda o seu dinheiro nem as suas chaves. Nas operações em reais, quem paga ou recebe o Pix é um **comerciante independente** da rede P2P.me. Por isso, o caminho tem várias etapas: o ZEC vira uma moeda digital atrelada ao dólar (USDC), e ela vira reais.
 
 **Antes de usar, saiba que:**
 
-- **O caminho não é blindado de ponta a ponta.** A ZEC passa por endereços **transparentes**, e o valor fica público. Ao comprar, você recebe em um endereço que começa com *t* e precisa **blindar** o saldo depois, como vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md).
+- **O caminho não é blindado de ponta a ponta.** O ZEC passa por endereços **transparentes**, e o valor fica público. Ao comprar, você recebe em um endereço que começa com *t* e precisa **blindar** o saldo depois, como vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md).
 - **O outro lado vê os dados do Pix.** Ao comprar, o comerciante vê o que o banco mostra sobre quem pagou. Ao vender, ele vê a sua chave Pix.
 - **O banco pode estranhar.** Como o Pix vai para uma pessoa desconhecida, ou vem dela, o banco pode bloquear a conta para análise. A documentação explica que isso pode atingir a conta inteira e que a 0xramp não tem como desfazer.
-- **Para pagar com QR, o Pix precisa ser estático.** É aquele código fixo, sem valor gerado na hora. Confirme com quem vende **antes** de enviar a ZEC.
+- **Para pagar com QR, o Pix precisa ser estático.** É aquele código fixo, sem valor gerado na hora. Confirme com quem vende **antes** de enviar o ZEC.
 - **Existem limites e custos.** Contas novas não podem comprar até passar por uma verificação ou ter histórico de uso, e o limite inicial de venda é baixo. A plataforma diz não cobrar taxa própria, mas as etapas do caminho têm custos, que aparecem antes da confirmação.
 - **Confira o endereço do site:** é **0xramp.app**, com o número zero e a letra x. Existem nomes parecidos.
 

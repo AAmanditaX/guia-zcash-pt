@@ -59,7 +59,7 @@ Para fechar um bloco, quem minera precisa resolver um quebra-cabeça matemático
 - **O quebra-cabeça da Zcash se chama Equihash.** Hoje, para resolvê-lo com chance real, é preciso usar máquinas feitas só para isso, chamadas **ASIC**.
 - **A dificuldade se ajusta sozinha.** Se muitos mineradores entram na rede, o quebra-cabeça fica mais difícil. Se saem, fica mais fácil. Assim, o ritmo médio dos blocos se mantém.
 - **Parte da recompensa financia o desenvolvimento.** A página [Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md) explica como ela é dividida.
-- **Parte das taxas sai de circulação.** Desde a atualização NU7, 60% das taxas de cada envio vão para o **Mecanismo de Sustentabilidade da Rede (NSM)**, em vez de irem para quem minera.
+- **Parte das taxas sai de circulação.** Desde a atualização NU7, 60% das taxas de cada envio vão para o **Mecanismo de Sustentabilidade da Rede (NSM)**, em vez de irem para quem minera. A página [Mineração, taxas e emissão](../aprofundamento/mineracao-taxas-emissao.md) explica a recompensa, as taxas e o NSM em detalhe.
 
 ## Blocos mais rápidos
 

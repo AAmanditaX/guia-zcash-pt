@@ -17,7 +17,7 @@ Criptomoeda
 :   Dinheiro digital que funciona sobre uma blockchain, sem depender de uma instituição central para registrar quem tem o quê.
 
 Zcash (ZEC)
-:   Criptomoeda lançada em 2016 que permite fazer transações com privacidade. ZEC é o símbolo da moeda.
+:   Criptomoeda lançada em 2016 que permite fazer transações com privacidade. ZEC é o símbolo da moeda, usado no masculino: o ZEC.
 
 Carteira
 :   Aplicativo ou dispositivo que guarda as suas chaves e permite enviar e receber criptomoedas. Na prática, quem controla as chaves controla o dinheiro.
@@ -79,7 +79,7 @@ Desblindar
 :   Passar valores do lado blindado para o lado transparente. Nessa passagem, o valor e o endereço transparente de quem recebe ficam visíveis.
 
 Taxa
-:   Pequeno valor em ZEC pago para que uma transação seja processada. A taxa é pública mesmo nas transações blindadas. Por isso, o melhor é deixar que a carteira escolha o valor.
+:   Pequeno valor em ZEC pago para que uma transação seja processada. A taxa é pública mesmo nas transações blindadas. Por isso, o melhor é deixar que a carteira escolha o valor. Veja a página [Mineração, taxas e emissão](aprofundamento/mineracao-taxas-emissao.md).
 
 Memorando
 :   Mensagem de texto curta, de até 512 bytes, que pode acompanhar uma transação para um endereço blindado. Fica protegida por criptografia e só pode ser lida por quem envia, por quem recebe e por quem tiver uma chave de visualização.
@@ -145,6 +145,12 @@ ZIP
 Recompensa de bloco
 :   Moedas novas que a rede cria a cada bloco. Uma parte vai para quem minera, e outra parte financia o desenvolvimento da Zcash.
 
+Emissão
+:   Criação de ZEC novo pela própria rede, a cada bloco, por meio da recompensa de bloco. Segue regras públicas e nunca passa de 21 milhões de ZEC. Veja a página [Mineração, taxas e emissão](aprofundamento/mineracao-taxas-emissao.md).
+
+Zatoshi
+:   A menor parte de um ZEC, como o centavo do real: 1 ZEC = 100.000.000 de zatoshis. As taxas e a emissão são calculadas em zatoshis.
+
 Zcash Community Grants (ZCG)
 :   Comitê que escolhe e financia equipes independentes que trabalham em desenvolvimento e outros projetos de interesse público da Zcash.
 
@@ -176,10 +182,10 @@ Cofre (*lockbox*)
 :   Fundo em que parte da recompensa de bloco fica guardada, sem poder ser gasta até que regras definidas permitam.
 
 Mecanismo de Sustentabilidade da Rede (NSM)
-:   Regra que permite retirar ZEC de circulação para que esse valor volte, no futuro, como recompensa de bloco. A sigla vem de *Network Sustainability Mechanism*.
+:   Regra que permite retirar ZEC de circulação para que esse valor volte, no futuro, como recompensa de bloco. Recebe 60% das taxas, e a devolução começa por volta de 2031. A sigla vem de *Network Sustainability Mechanism*.
 
 Divisão da recompensa (*halving*)
-:   Momento programado em que a recompensa de bloco cai pela metade. O próximo da Zcash está previsto para cerca de novembro de 2028.
+:   Momento programado em que a recompensa de bloco cai pela metade. O próximo da Zcash está previsto para cerca de novembro de 2028, no bloco 6.132.390.
 
 Corretora (*exchange*)
 :   Serviço onde se deposita dinheiro para comprar e vender criptomoedas. Enquanto a moeda está na corretora, quem controla as chaves é a corretora.

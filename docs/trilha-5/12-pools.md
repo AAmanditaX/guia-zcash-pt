@@ -51,7 +51,7 @@ Em linguagem simples:
 
 Porque a tecnologia de privacidade evolui, e uma rede que quer ser privada precisa se atualizar. Cada pool nova traz melhorias de desempenho, de segurança ou de confiança no sistema.
 
-Isso não significa que existam várias moedas. A ZEC é uma só. O que muda é **em qual sala** ela está guardada naquele momento, e a carteira mostra o seu saldo somado.
+Isso não significa que existam várias moedas. O ZEC é um só. O que muda é **em qual sala** ele está guardado naquele momento, e a carteira mostra o seu saldo somado.
 
 Quando o dinheiro passa de uma pool para outra, a quantia **aparece**. É o mesmo princípio que vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md): ao passar do transparente para o blindado, ou o contrário, o valor fica à vista. Por isso, as migrações entre pools costumam ser feitas com cuidado e com apoio da carteira.
 

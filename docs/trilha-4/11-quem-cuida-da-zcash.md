@@ -69,6 +69,8 @@ Programar, pesquisar e revisar segurança custa dinheiro. Na Zcash, uma parte de
 | Nov. 2025 a dez. 2026 | 80% | 8% para a Zcash Community Grants e 12% para o **Fundo controlado por coinholders** |
 | Desde 17 de dez. 2026 (NU8) | 80% | 8% para um novo cofre, o **Future Dev and Legal Defense Fund**, e 12% para o Fundo controlado por coinholders, até a terceira divisão da recompensa (*halving*), em 2028 |
 
+A página [Mineração, taxas e emissão](../aprofundamento/mineracao-taxas-emissao.md) explica de onde vem a recompensa de bloco e como ela diminui com o tempo.
+
 Dois nomes aparecem muito nessa conversa:
 
 - **Zcash Community Grants (ZCG).** Um comitê que escolhe e financia equipes independentes que trabalham em desenvolvimento e em outros projetos de interesse público da Zcash. Os valores são administrados pela Financial Privacy Foundation (FPF), e o trabalho é pago conforme as etapas são cumpridas. Desde a NU8, a ZCG não recebe mais a fatia de 8% e segue com os recursos que já tinha.
