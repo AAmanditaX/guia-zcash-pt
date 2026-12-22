@@ -1,0 +1,2120 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Um guia em português para entender a Zcash e a privacidade financeira, sem jargão.">
+      
+      
+      
+        <link rel="canonical" href="https://aamanditax.github.io/guia-zcash-pt/aprofundamento/atualizacoes-de-rede/">
+      
+      
+        <link rel="prev" href="../../trilha-6/18-tecnologia-explicada/">
+      
+      
+        <link rel="next" href="../mineracao-taxas-emissao/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Atualizações da rede e a história do protocolo - Guia Zcash PT</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#atualizacoes-da-rede-e-a-historia-do-protocolo" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../.." title="Guia Zcash PT" class="md-header__button md-logo" aria-label="Guia Zcash PT" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Guia Zcash PT
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Atualizações da rede e a história do protocolo
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Modo escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AAmanditaX/guia-zcash-pt" title="Ir para repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AAmanditaX/guia-zcash-pt
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Guia Zcash PT" class="md-nav__button md-logo" aria-label="Guia Zcash PT" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Guia Zcash PT
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AAmanditaX/guia-zcash-pt" title="Ir para repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AAmanditaX/guia-zcash-pt
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Porta de entrada
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Porta de entrada
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Por que privacidade
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Por que privacidade
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-1/01-por-que-privacidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Por que a privacidade financeira importa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-1/02-blockchain-sem-jargao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A blockchain sem jargão
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-1/03-bitcoin-e-privado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    O Bitcoin é privado?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conhecendo a Zcash
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Conhecendo a Zcash
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-2/04-o-que-e-zcash/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    O que é a Zcash e de onde veio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-2/05-enderecos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Endereços transparentes e blindados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-2/06-como-funciona/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Como a privacidade funciona
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Na prática
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Na prática
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-3/07-carteira/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carteira, passo a passo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-3/08-mitos-e-faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mitos e perguntas frequentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-3/09-seguranca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Segurança e golpes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-3/10-como-obter-zec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Como obter ZEC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aprofundamento
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Aprofundamento
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-5/12-pools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pools: onde o dinheiro fica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-5/13-chaves-de-visualizacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chaves de visualização
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-6/18-tecnologia-explicada/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tecnologia explicada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atualizações da rede e a história do protocolo
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atualizações da rede e a história do protocolo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#regras-novas-com-data-marcada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Regras novas, com data marcada
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#todas-as-atualizacoes-uma-a-uma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Todas as atualizações, uma a uma
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meu-saldo-esta-em-uma-pool-antiga-o-que-fazer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Meu saldo está em uma pool antiga: o que fazer?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-ficar-sabendo-da-proxima-atualizacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como ficar sabendo da próxima atualização
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fontes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mineracao-taxas-emissao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mineração, taxas e emissão
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../perguntas-tecnicas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Perguntas técnicas explicadas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    O ecossistema
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    O ecossistema
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-4/11-quem-cuida-da-zcash/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quem cuida da Zcash
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-6/15-governanca-e-votacoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Como a Zcash decide: governança e votações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-6/16-participar-da-comunidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participar da comunidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-6/17-zcash-no-dia-a-dia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zcash no dia a dia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecossistema/carteiras-ferramentas-projetos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carteiras, ferramentas e projetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referência
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Referência
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossário
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../referencia/linha-do-tempo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linha do tempo da Zcash
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../referencia/zips-explicadas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ZIPs explicadas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../galeria/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Galeria de diagramas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Material vivo
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Material vivo
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../trilha-4/14-onde-acompanhar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onde acompanhar a Zcash
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre o guia
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sobre o guia
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../sobre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre este guia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../acompanhamento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acompanhamento das revisões
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#regras-novas-com-data-marcada" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Regras novas, com data marcada
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#todas-as-atualizacoes-uma-a-uma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Todas as atualizações, uma a uma
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meu-saldo-esta-em-uma-pool-antiga-o-que-fazer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Meu saldo está em uma pool antiga: o que fazer?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-ficar-sabendo-da-proxima-atualizacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como ficar sabendo da próxima atualização
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fontes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/AAmanditaX/guia-zcash-pt/edit/main/docs/aprofundamento/atualizacoes-de-rede.md" title="Editar esta página" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="atualizacoes-da-rede-e-a-historia-do-protocolo">Atualizações da rede e a história do protocolo<a class="headerlink" href="#atualizacoes-da-rede-e-a-historia-do-protocolo" title="Permanent link">&para;</a></h1>
+<div class="admonition question">
+<p class="admonition-title">A pergunta desta página</p>
+<p>Por que a Zcash muda de tempos em tempos, e o que cada atualização trouxe?</p>
+</div>
+<p><em>Tempo de leitura: 8 minutos · Última revisão: dezembro de 2026, por Amanda Camargo · Página atualizável: próxima revisão em março de 2027</em></p>
+<h2 id="regras-novas-com-data-marcada">Regras novas, com data marcada<a class="headerlink" href="#regras-novas-com-data-marcada" title="Permanent link">&para;</a></h2>
+<p>Imagine que um país decide mudar uma regra de trânsito. A mudança é discutida, aprovada e anunciada com antecedência, e passa a valer para todo mundo no mesmo dia. Quem não se atualizar fica dirigindo com as regras antigas e passa a ter problemas.</p>
+<p>Na Zcash, isso se chama <strong>atualização de rede</strong> (em inglês, <em>network upgrade</em>, ou <strong>NU</strong>). As novas regras não começam em uma data do calendário, mas em um <strong>bloco</strong> escolhido com antecedência, o <strong>bloco de ativação</strong>. Como cada bloco tem um número, todos os computadores da rede sabem exatamente quando a mudança começa.</p>
+<p>O caminho até lá é sempre parecido:</p>
+<ol>
+<li><strong>A proposta.</strong> A mudança é descrita em uma ou mais <strong>ZIPs</strong>, as propostas públicas de melhoria.</li>
+<li><strong>A discussão.</strong> A comunidade debate no Fórum e, em alguns casos, participa de consultas, como mostra a página <a href="../../trilha-6/15-governanca-e-votacoes/">Como a Zcash decide</a>.</li>
+<li><strong>O software.</strong> As equipes publicam versões novas dos programas que mantêm a rede.</li>
+<li><strong>A ativação.</strong> Quem opera a rede instala o software novo. Quando o bloco de ativação chega, as regras novas passam a valer.</li>
+</ol>
+<p>Para quem usa uma carteira, quase sempre basta <strong>manter o aplicativo atualizado</strong>. A carteira cuida do resto.</p>
+<div class="admonition info">
+<p class="admonition-title">Nomes de plantas e números: pools e atualizações</p>
+<ul>
+<li><strong>As pools blindadas têm nomes de plantas:</strong> <em>Sprout</em> (broto), <em>Sapling</em> (muda), <em>Orchard</em> (pomar) e <em>Ironwood</em> (pau-ferro, uma madeira muito resistente).</li>
+<li><strong>As atualizações de rede são chamadas de NU</strong>, de <em>Network Upgrade</em>, seguida de um número: NU5, NU6.3, NU8.</li>
+<li><strong>As cinco primeiras atualizações também tinham nome próprio:</strong> Overwinter, Sapling, Blossom, Heartwood e Canopy. A atualização Sapling ganhou o mesmo nome da pool que criou. Desde a NU5, de 2022, as atualizações usam apenas a sigla e o número, e a pool criada por cada uma tem o seu próprio nome: a NU5 criou a Orchard, e a NU6.3 criou a Ironwood.</li>
+</ul>
+</div>
+<h2 id="todas-as-atualizacoes-uma-a-uma">Todas as atualizações, uma a uma<a class="headerlink" href="#todas-as-atualizacoes-uma-a-uma" title="Permanent link">&para;</a></h2>
+<p>As datas abaixo são as do bloco de ativação, no horário universal (UTC). No horário de Brasília, algumas caíram na noite do dia anterior.</p>
+<table>
+<thead>
+<tr>
+<th>Atualização</th>
+<th>Data</th>
+<th>Bloco</th>
+<th>O que mudou, em linguagem simples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lançamento</strong></td>
+<td>28 de outubro de 2016</td>
+<td>0</td>
+<td>A rede começa, com o lado transparente e a primeira pool blindada, a <strong>Sprout</strong>.</td>
+</tr>
+<tr>
+<td><strong>Overwinter</strong></td>
+<td>26 de junho de 2018</td>
+<td>347.500</td>
+<td>Preparou a rede para atualizações seguras e criou o <strong>prazo de expiração</strong> dos envios.</td>
+</tr>
+<tr>
+<td><strong>Sapling</strong> (atualização)</td>
+<td>29 de outubro de 2018</td>
+<td>419.200</td>
+<td>Nova pool, também chamada <strong>Sapling</strong>, que tornou os envios blindados rápidos o bastante para o celular.</td>
+</tr>
+<tr>
+<td><strong>Blossom</strong></td>
+<td>11 de dezembro de 2019</td>
+<td>653.600</td>
+<td>O intervalo entre blocos caiu de 150 para <strong>75 segundos</strong>.</td>
+</tr>
+<tr>
+<td><strong>Heartwood</strong></td>
+<td>16 de julho de 2020</td>
+<td>903.000</td>
+<td>A recompensa de quem minera passou a poder ir direto para o lado blindado.</td>
+</tr>
+<tr>
+<td><strong>Canopy</strong></td>
+<td>18 de novembro de 2020</td>
+<td>1.046.400</td>
+<td>Criou o <strong>fundo de desenvolvimento</strong> de 20% e fechou a Sprout para valores novos. Coincidiu com a primeira divisão da recompensa (<em>halving</em>).</td>
+</tr>
+<tr>
+<td><strong>NU5</strong></td>
+<td>31 de maio de 2022</td>
+<td>1.687.104</td>
+<td>Nova pool, a <strong>Orchard</strong>, com o Halo 2, que dispensa a cerimônia inicial, e o <strong>endereço unificado</strong>.</td>
+</tr>
+<tr>
+<td><strong>NU6</strong></td>
+<td>23 de novembro de 2024</td>
+<td>2.726.400</td>
+<td>Novo arranjo do fundo: 8% para a Zcash Community Grants e 12% guardados em um <strong>cofre</strong>. Coincidiu com a segunda divisão da recompensa.</td>
+</tr>
+<tr>
+<td><strong>NU6.1</strong></td>
+<td>24 de novembro de 2025</td>
+<td>3.146.400</td>
+<td>Os 12% passaram a ir para o fundo controlado por <em>coinholders</em>.</td>
+</tr>
+<tr>
+<td><strong>Correção de emergência</strong></td>
+<td>Início de junho de 2026</td>
+<td>3.363.426</td>
+<td>A Orchard foi <strong>pausada</strong> depois que uma auditoria encontrou uma falha no circuito de provas.</td>
+</tr>
+<tr>
+<td><strong>NU6.2</strong></td>
+<td>3 de junho de 2026</td>
+<td>3.364.600</td>
+<td>O circuito da Orchard foi corrigido, e ela voltou a funcionar.</td>
+</tr>
+<tr>
+<td><strong>NU6.3</strong></td>
+<td>28 de julho de 2026</td>
+<td>3.428.143</td>
+<td>Nova pool, a <strong>Ironwood</strong>. A Orchard passou a aceitar apenas saídas.</td>
+</tr>
+<tr>
+<td><strong>NU7</strong></td>
+<td>6 de novembro de 2026</td>
+<td>3.543.405</td>
+<td>Blocos a cada <strong>25 segundos</strong>, limites de operações blindadas por bloco e o <strong>Mecanismo de Sustentabilidade da Rede (NSM)</strong>, que recebe 60% das taxas. O formato antigo de transação (versão 4) deixou de valer.</td>
+</tr>
+<tr>
+<td><strong>NU8</strong></td>
+<td>17 de dezembro de 2026</td>
+<td>3.685.000</td>
+<td>Endereços transparentes <strong>pós-quânticos</strong>, um formato novo de transação (versão 7) e os 8% da ZCG enviados para um novo cofre. A <strong>Sapling</strong> passou a permitir <strong>apenas saídas</strong>: nada mais pode entrar nela.</td>
+</tr>
+</tbody>
+</table>
+<p>Algumas dessas mudanças são explicadas em detalhe em outras páginas:</p>
+<ul>
+<li>as pools e a catraca, em <a href="../../trilha-5/12-pools/">Pools: onde o dinheiro fica</a>;</li>
+<li>a falha da Orchard e a criação da Ironwood, em <a href="../../trilha-2/06-como-funciona/">Como a privacidade funciona</a>;</li>
+<li>o fundo de desenvolvimento, em <a href="../../trilha-4/11-quem-cuida-da-zcash/">Quem cuida da Zcash</a>;</li>
+<li>os blocos mais rápidos e a NU8, em <a href="../../trilha-6/18-tecnologia-explicada/">Tecnologia explicada</a>.</li>
+</ul>
+<h2 id="meu-saldo-esta-em-uma-pool-antiga-o-que-fazer">Meu saldo está em uma pool antiga: o que fazer?<a class="headerlink" href="#meu-saldo-esta-em-uma-pool-antiga-o-que-fazer" title="Permanent link">&para;</a></h2>
+<p>As atualizações mudaram as regras de algumas pools. Para quem guarda ZEC há anos, a pergunta prática é: <strong>onde está o meu saldo, e preciso fazer alguma coisa?</strong></p>
+<table>
+<thead>
+<tr>
+<th>Onde está o saldo</th>
+<th>Situação em dezembro de 2026</th>
+<th>O que fazer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ironwood</strong></td>
+<td>Ativa. É a pool atual.</td>
+<td>Nada.</td>
+</tr>
+<tr>
+<td><strong>Orchard</strong></td>
+<td>O saldo <strong>só pode sair</strong>, desde a NU6.3.</td>
+<td>Mover para a Ironwood. Muitas carteiras atualizadas oferecem essa migração com poucos toques.</td>
+</tr>
+<tr>
+<td><strong>Sapling</strong></td>
+<td>Desde a NU8, <strong>só permite saídas</strong>: nada mais pode entrar nela.</td>
+<td>O saldo continua podendo ser gasto ou movido. Vale movê-lo para a Ironwood quando for conveniente.</td>
+</tr>
+<tr>
+<td><strong>Transparente</strong> (endereço que começa com <em>t</em>)</td>
+<td>Ativo, mas o saldo fica à vista na blockchain.</td>
+<td>Para ter privacidade, <strong>blindar</strong> o saldo, passando-o para a Ironwood.</td>
+</tr>
+<tr>
+<td><strong>Sprout</strong></td>
+<td>Desde a NU7, os valores que ainda estavam nela <strong>não podem mais ser gastos</strong>, porque ela dependia do formato antigo de transação.</td>
+<td>Veja o aviso abaixo.</td>
+</tr>
+</tbody>
+</table>
+<p>Três cuidados valem para qualquer caso:</p>
+<ul>
+<li><strong>Atualize a carteira antes de tudo.</strong> Uma carteira desatualizada pode não reconhecer as regras novas.</li>
+<li><strong>A passagem entre pools mostra a quantia.</strong> Ao sair de uma pool e entrar em outra, o valor fica visível na blockchain, como explica a página <a href="../../trilha-5/12-pools/">Pools: onde o dinheiro fica</a>.<ul>
+<li><strong>Algumas carteiras têm uma proteção extra para essa etapa.</strong> A quantia continua visível, mas elas escondem o seu <strong>endereço de internet (IP)</strong>, para que ninguém consiga ligar aquele valor a você. A <strong>Zodl</strong> usa a rede <strong>Tor</strong> nessa camada de proteção da migração, e a <strong>Zingo</strong> usa a <strong>Nym Mixnet</strong>. A <strong>Noir</strong> também protege a saída da Orchard, com o <strong>ZeroIndexer</strong>. A comparação completa está em <a href="../../trilha-3/07-carteira/#troca-de-moedas-e-protecao-do-ip">Carteira, passo a passo</a>.</li>
+</ul>
+</li>
+<li><strong>Ninguém precisa da sua frase-semente para migrar.</strong> A migração é feita dentro da sua própria carteira. Quem pedir a frase, oferecer ajuda por mensagem privada ou prometer "recuperar" saldo é golpista. Veja a página <a href="../../trilha-3/09-seguranca/">Segurança e golpes</a>.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Saldo na Sprout</p>
+<p>A Sprout deixou de aceitar valores novos em 2020, com a Canopy, mas o saldo que estava nela podia sair até a NU7, em novembro de 2026. Se você acha que ainda tem ZEC na Sprout, procure as fontes oficiais e a comunidade no Fórum, e <strong>desconfie de qualquer serviço que prometa recuperar esse saldo</strong>.</p>
+</div>
+<p>Para ver as atualizações junto com os outros marcos da história da Zcash, como a criação da Zcash Foundation e as votações da comunidade, consulte a <a href="../../referencia/linha-do-tempo/">Linha do tempo da Zcash</a>.</p>
+<h2 id="como-ficar-sabendo-da-proxima-atualizacao">Como ficar sabendo da próxima atualização<a class="headerlink" href="#como-ficar-sabendo-da-proxima-atualizacao" title="Permanent link">&para;</a></h2>
+<p>As atualizações são anunciadas com semanas ou meses de antecedência, no Fórum, nos blogs das organizações e nos canais das carteiras. A página <a href="../../trilha-4/14-onde-acompanhar/">Onde acompanhar a Zcash</a> mostra onde olhar e como ler um anúncio.</p>
+<p>O que pode vir depois da NU8, como blocos ainda mais rápidos e a proteção pós-quântica do lado blindado, está na página <a href="../../trilha-6/18-tecnologia-explicada/">Tecnologia explicada</a>.</p>
+<hr />
+<h2 id="fontes">Fontes<a class="headerlink" href="#fontes" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Por que as fontes estão em inglês?</p>
+<p>Boa parte da informação sobre a Zcash só existe em inglês, e este guia nasceu para mudar isso. O que você precisa saber está explicado em português nesta página. Os links abaixo servem para quem quiser conferir a origem.</p>
+</div>
+<ul>
+<li><a href="https://zips.z.cash/zip-0200">ZIP 200: mecanismo das atualizações de rede (site das ZIPs, em inglês)</a>: como uma atualização é ativada em um bloco combinado.</li>
+<li><a href="https://zips.z.cash/zip-0201">ZIP 201: Overwinter (site das ZIPs, em inglês)</a>: bloco de ativação da Overwinter.</li>
+<li><a href="https://zips.z.cash/zip-0205">ZIP 205: implantação da Sapling (site das ZIPs, em inglês)</a>: bloco de ativação da Sapling.</li>
+<li><a href="https://zips.z.cash/zip-0206">ZIP 206: implantação da Blossom (site das ZIPs, em inglês)</a>: bloco de ativação e blocos de 75 segundos.</li>
+<li><a href="https://zips.z.cash/zip-0250">ZIP 250: implantação da Heartwood (site das ZIPs, em inglês)</a>: bloco de ativação e recompensa de mineração blindada.</li>
+<li><a href="https://zips.z.cash/zip-0251">ZIP 251: implantação da Canopy (site das ZIPs, em inglês)</a>: bloco de ativação, fundo de desenvolvimento e fechamento da Sprout.</li>
+<li><a href="https://zips.z.cash/zip-0252">ZIP 252: implantação da NU5 (site das ZIPs, em inglês)</a>: bloco de ativação, Orchard e endereços unificados.</li>
+<li><a href="https://zips.z.cash/zip-0253">ZIP 253: implantação da NU6 (site das ZIPs, em inglês)</a>: bloco de ativação e novo arranjo do fundo.</li>
+<li><a href="https://zips.z.cash/zip-0255">ZIP 255: implantação da NU6.1 (site das ZIPs, em inglês)</a>: bloco de ativação e fundo controlado por coinholders.</li>
+<li><a href="https://zips.z.cash/zip-0257">ZIP 257: correção de emergência da Orchard e NU6.2 (site das ZIPs, em inglês)</a>: a falha encontrada em 29 de maio de 2026, a pausa da Orchard e a correção.</li>
+<li><a href="https://zips.z.cash/zip-0258">ZIP 258: implantação da NU6.3 (site das ZIPs, em inglês)</a>: bloco de ativação, Ironwood e regras da Orchard.</li>
+<li><a href="https://zips.z.cash/zip-0259">ZIP 259: implantação da NU7 (site das ZIPs, em inglês)</a>: bloco de ativação, blocos de 25 segundos, NSM e fim das transações de versão 4, que tornou a Sprout impossível de gastar.</li>
+<li><a href="https://zips.z.cash/zip-0280">ZIP 280: implantação da NU8 (site das ZIPs, em inglês)</a>: bloco de ativação e mudanças da NU8.</li>
+<li><a href="https://blockchair.com/zcash">Explorador de blocos da Zcash (Blockchair, em inglês)</a>: data e hora de cada bloco de ativação.</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Rodapé" >
+        
+          
+          <a href="../../trilha-6/18-tecnologia-explicada/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Tecnologia explicada">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                Tecnologia explicada
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../mineracao-taxas-emissao/" class="md-footer__link md-footer__link--next" aria-label="Próximo: Mineração, taxas e emissão">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Próximo
+              </span>
+              <div class="md-ellipsis">
+                Mineração, taxas e emissão
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Amanda Camargo · Textos e diagramas sob <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a> · Código sob licença MIT
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.tooltips", "content.action.edit"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
