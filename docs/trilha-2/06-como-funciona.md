@@ -30,6 +30,11 @@ Esse conceito foi criado por pesquisadores em 1985 e tem três características:
 !!! note "Uma história clássica: a caverna de Ali Babá"
     Uma caverna tem formato de anel, com uma entrada de um lado e uma porta mágica do lado oposto, que só abre com uma palavra secreta. Peggy afirma conhecer a palavra. Ela entra por um dos dois caminhos, sem que Victor veja qual. Então Victor grita por qual lado ela deve sair. Quem conhece a palavra sai pelo lado pedido todas as vezes. Quem não conhece só acerta na sorte, com 50% de chance por rodada. Depois de 20 rodadas, a chance de acertar sempre sem saber a palavra é de cerca de uma em um milhão. Victor fica convencido sem nunca ter ouvido a palavra.
 
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "caverna.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: a caverna de Ali Babá, em três passos.</figcaption>
+</figure>
+
 ## O que são os zk-SNARKs
 
 A Zcash usa um tipo específico de prova de conhecimento zero chamado **zk-SNARK**. O nome é uma sigla em inglês, e o que importa é entender duas qualidades dele:

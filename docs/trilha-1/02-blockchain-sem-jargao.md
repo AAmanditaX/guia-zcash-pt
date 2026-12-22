@@ -19,6 +19,11 @@ Esse caderno tem três características curiosas:
 - **Só se escreve no fim.** Não dá para voltar e apagar o que já foi anotado.
 - **Todo mundo pode ler.** Quem passa pela praça confere se as contas fecham.
 
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "caderno-praca.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: o caderno na praça, com cópias nas mãos de muita gente.</figcaption>
+</figure>
+
 Uma **blockchain** funciona como esse caderno, só que digital, mantido por milhares de computadores espalhados pelo mundo, sem que um deles mande em todos.
 
 ## Por que "cadeia de blocos"?

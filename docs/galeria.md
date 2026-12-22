@@ -1,6 +1,33 @@
 # Galeria de diagramas
 
-Esta página reúne, em um só lugar, os diagramas do guia. Ela é um complemento: você não precisa passar por aqui para acompanhar as trilhas, porque cada desenho também aparece dentro da página a que pertence.
+Esta página reúne, em um só lugar, os diagramas e as ilustrações do guia. Ela é um complemento: você não precisa passar por aqui para acompanhar as trilhas, porque cada desenho também aparece dentro da página a que pertence.
+
+## O caderno na praça
+
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "caderno-praca.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: o caderno na praça, com cópias nas mãos de muita gente.</figcaption>
+</figure>
+
+Veja o texto completo na página [A blockchain sem jargão](trilha-1/02-blockchain-sem-jargao.md).
+
+## Cartão-postal e carta lacrada
+
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "cartao-e-carta.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: o cartão-postal mostra tudo; a carta lacrada protege o conteúdo.</figcaption>
+</figure>
+
+Veja o texto completo na página [Endereços transparentes e blindados](trilha-2/05-enderecos.md).
+
+## A caverna de Ali Babá
+
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "caverna.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: a caverna de Ali Babá, em três passos.</figcaption>
+</figure>
+
+Veja o texto completo na página [Como a privacidade funciona](trilha-2/06-como-funciona.md).
 
 ## O que fica à vista em cada transação
 
@@ -49,4 +76,4 @@ Veja o texto completo na página [Como a Zcash decide](trilha-6/15-governanca-e-
 
 Veja o texto completo na página [Tecnologia explicada](trilha-6/18-tecnologia-explicada.md).
 
-Os diagramas são simplificações para facilitar a leitura. Em caso de dúvida, vale o texto da página e as fontes citadas nela.
+Os desenhos são simplificações para facilitar a leitura. Em caso de dúvida, vale o texto da página e as fontes citadas nela.

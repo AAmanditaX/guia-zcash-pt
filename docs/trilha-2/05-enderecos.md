@@ -22,6 +22,11 @@ Na Zcash, os dois jeitos existem:
 - O **endereço transparente** é o cartão-postal. Funciona como no Bitcoin: os detalhes da transação ficam visíveis a todos.
 - O **endereço blindado** é a carta lacrada. Os detalhes ficam protegidos por criptografia.
 
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "cartao-e-carta.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: o cartão-postal mostra tudo; a carta lacrada protege o conteúdo.</figcaption>
+</figure>
+
 ## O que cada tipo mostra
 
 O que a blockchain deixa à vista depende do tipo de endereço de quem envia e de quem recebe:
