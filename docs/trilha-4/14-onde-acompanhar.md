@@ -77,7 +77,7 @@ Uma ZIP (*Zcash Improvement Proposal*) é a forma pública de propor uma mudanç
 
 - Toda ZIP tem um **status**. Uma ZIP em **rascunho** (*Draft*) ainda está em discussão e **não é uma decisão**. Segundo o texto da ZIP 0, que descreve o processo, o avanço para o estágio seguinte depende de a pessoa autora considerá-la completa e de haver consenso nos debates públicos.
 - Estar aprovada no papel não significa que a mudança já vale na rede. Para valer, ela precisa ser **incluída em uma atualização de rede**, ter o software publicado e chegar ao **momento combinado de ativação**.
-- Cada ZIP tem um número e um título, o que ajuda a acompanhar. Você já viu alguns neste guia, como a ZIP 316 (chaves unificadas) e as ZIPs 1015 e 1016 (financiamento).
+- Cada ZIP tem um número e um título, o que ajuda a acompanhar. Você já viu alguns neste guia, como a ZIP 316 (chaves unificadas) e as ZIPs 1015 e 1016 (financiamento). A página [ZIPs explicadas](../referencia/zips-explicadas.md) detalha os status, as categorias e as ZIPs 316, 317 e 321.
 
 ## Como ler o anúncio de uma atualização de rede
 

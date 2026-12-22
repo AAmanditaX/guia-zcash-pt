@@ -84,6 +84,7 @@ nav:
   - "Referência":
       - Glossário: glossario.md
       - "Linha do tempo da Zcash": referencia/linha-do-tempo.md
+      - "ZIPs explicadas": referencia/zips-explicadas.md
       - Galeria de diagramas: galeria.md
   - "Material vivo":
       - "Onde acompanhar a Zcash": trilha-4/14-onde-acompanhar.md

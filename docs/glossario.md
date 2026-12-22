@@ -81,6 +81,12 @@ Desblindar
 Taxa
 :   Pequeno valor em ZEC pago para que uma transação seja processada. A taxa é pública mesmo nas transações blindadas. Por isso, o melhor é deixar que a carteira escolha o valor. Veja a página [Mineração, taxas e emissão](aprofundamento/mineracao-taxas-emissao.md).
 
+Receptor (*receiver*)
+:   Cada "destino" guardado dentro de um endereço unificado: um da Orchard, um da Sapling e, se quem recebe quiser, um transparente. A carteira de quem paga usa o mais moderno que entende. Definido na ZIP 316.
+
+Pedido de pagamento
+:   Link ou QR code que começa com *zcash:* e já traz o endereço, o valor e, se houver, o memorando. A carteira monta o envio, e a pessoa só confere e aprova. Definido na ZIP 321.
+
 Memorando
 :   Mensagem de texto curta, de até 512 bytes, que pode acompanhar uma transação para um endereço blindado. Fica protegida por criptografia e só pode ser lida por quem envia, por quem recebe e por quem tiver uma chave de visualização.
 
@@ -140,7 +146,7 @@ Bloco de ativação
 :   Bloco escolhido com antecedência para marcar o início de uma atualização de rede. Como cada bloco tem um número, todos os computadores da rede sabem exatamente quando as regras novas passam a valer. A NU8, por exemplo, começou no bloco 3.685.000.
 
 ZIP
-:   *Zcash Improvement Proposal*, proposta de melhoria da Zcash. É um documento público em que qualquer pessoa pode sugerir uma mudança, que é discutida abertamente.
+:   *Zcash Improvement Proposal*, proposta de melhoria da Zcash. É um documento público em que qualquer pessoa pode sugerir uma mudança, que é discutida abertamente. Veja a página [ZIPs explicadas](referencia/zips-explicadas.md).
 
 Recompensa de bloco
 :   Moedas novas que a rede cria a cada bloco. Uma parte vai para quem minera, e outra parte financia o desenvolvimento da Zcash.
