@@ -36,6 +36,15 @@ Mempool (fila de espera)
 Confirmação
 :   Cada bloco novo registrado depois do bloco de um envio. Quanto mais confirmações, mais difícil é desfazer o registro.
 
+Troco
+:   Parte do valor que volta para a sua própria carteira depois de um envio, como o troco de uma cédula. Só pode ser usado de novo depois de algumas confirmações.
+
+Data de nascimento da carteira (*birthday height*)
+:   Número do último bloco que existia quando a carteira foi criada. Ao restaurar a carteira, ele evita a busca nos blocos anteriores e deixa a sincronização mais rápida.
+
+Sincronização
+:   Etapa em que a carteira baixa um resumo dos blocos e procura, com a sua chave, os pagamentos que são seus.
+
 Expiração
 :   Prazo para um envio entrar em um bloco. Se o prazo passa, o envio sai da fila, e o dinheiro continua na carteira de quem enviou.
 
@@ -86,6 +95,9 @@ Desblindar
 
 Taxa
 :   Pequeno valor em ZEC pago para que uma transação seja processada. A taxa é pública mesmo nas transações blindadas. Por isso, o melhor é deixar que a carteira escolha o valor. Veja a página [Mineração, taxas e emissão](aprofundamento/mineracao-taxas-emissao.md).
+
+Endereço TEX
+:   Endereço que começa com *tex* e aceita apenas ZEC transparente. Foi criado para corretoras que precisam ver de qual endereço o dinheiro veio. Definido na ZIP 320.
 
 Receptor (*receiver*)
 :   Cada "destino" guardado dentro de um endereço unificado: um da Orchard, um da Sapling e, se quem recebe quiser, um transparente. A carteira de quem paga usa o mais moderno que entende. Definido na ZIP 316.

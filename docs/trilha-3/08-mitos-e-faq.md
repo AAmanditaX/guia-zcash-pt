@@ -58,6 +58,9 @@ Existem diferentes caminhos, e eles variam conforme o lugar e o momento: pela co
 
 As regras sobre criptoativos variam de lugar para lugar e mudam com o tempo. Este guia é educativo e não oferece aconselhamento jurídico. Em caso de dúvida, consulte as fontes oficiais ou um profissional. Veja o aviso completo em [Sobre este guia](../sobre.md).
 
+!!! tip "Quer ir além?"
+    A página [Perguntas técnicas explicadas](../aprofundamento/perguntas-tecnicas.md) responde a dúvidas como "por que parte do meu saldo fica pendente?" e "por que o meu endereço muda?".
+
 
 ## Fontes
 
