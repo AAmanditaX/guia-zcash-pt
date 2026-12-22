@@ -54,11 +54,17 @@ Dificuldade
 Servidor de dados (lightwalletd, Zaino)
 :   Programa que entrega às carteiras de celular os dados da blockchain e repassa os envios para um nó. Não lê o conteúdo de um envio blindado, mas vê o endereço IP de quem se conecta.
 
+Explorador de blocos
+:   Site que mostra o que está registrado na blockchain, como blocos e transações. Nas transações blindadas, não mostra quem enviou, quem recebeu nem o valor. Veja a página [Carteiras, ferramentas e projetos](ecossistema/carteiras-ferramentas-projetos.md).
+
 Indexador
 :   Programa que organiza os dados da blockchain para que carteiras e exploradores encontrem rápido o que precisam. O Zaino é um exemplo.
 
 Zebra
 :   O principal programa de nó da Zcash, mantido pela Zcash Foundation.
+
+Zakura
+:   Programa de nó da Zcash feito a partir do Zebra, com foco em velocidade e em ocupar menos espaço. É mantido pelo Valar Group e pelo Project Tachyon.
 
 Zallet
 :   Carteira que funciona junto com um nó completo, criada para substituir a carteira do programa antigo, o zcashd. Está em fase de testes (beta).

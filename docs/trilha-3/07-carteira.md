@@ -90,7 +90,7 @@ Existem ainda muitas outras, e várias chegaram em 2026. Alguns exemplos, sem pr
 - **Carteiras no navegador**, como a Brave Wallet, que fica dentro do navegador Brave.
 - **Ferramentas para pessoas desenvolvedoras**, como a **Zallet**, criada para substituir a carteira do zcashd, o programa antigo da rede. Ela funciona junto com um nó completo, ou seja, um computador que guarda e confere toda a blockchain. Segundo a documentação oficial, ainda está em fase de testes (beta), e o código não foi totalmente revisado.
 
-Para ver uma lista mais ampla, com o estado de cada carteira, consulte a [seção de carteiras do OpenZcash](https://openzcash.org/wallets). Ela só considera capacidades documentadas e deixa como desconhecido o que não está comprovado. Este guia não verificou cada item dessa lista.
+Para ver uma lista mais ampla, com o estado de cada carteira, consulte a [seção de carteiras do OpenZcash](https://openzcash.org/wallets). Ela só considera capacidades documentadas e deixa como desconhecido o que não está comprovado. Este guia não verificou cada item dessa lista. A página [Carteiras, ferramentas e projetos](../ecossistema/carteiras-ferramentas-projetos.md) reúne outras carteiras, as que mudaram de nome ou pararam e o suporte de cada uma à NU8.
 
 !!! info "Sobre segurança das carteiras"
     Este guia não avalia a segurança de nenhuma carteira. Carteiras novas, ou que ainda estão em fase de testes (beta), podem ter menos tempo de uso e menos revisões. Procure saber se o projeto passou por uma **auditoria independente** e comece com valores pequenos.
