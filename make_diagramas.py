@@ -253,7 +253,22 @@ def caverna():
     b.append(text(380,358,"Depois de 20 rodadas certas, Victor se convence, sem nunca ter ouvido a palavra.",12.5,400,FG2))
     return svg(760,384,"A caverna de Ali Babá em três passos","Uma caverna em forma de anel, com a entrada embaixo e uma porta em cima, que separa o lado A do lado B. No passo 1, Peggy entra por um dos lados sem que Victor veja qual. No passo 2, Victor grita por qual lado ela deve sair. No passo 3, Peggy atravessa a porta com a palavra secreta e sai pelo lado pedido. Quem não sabe a palavra acerta só metade das vezes; depois de 20 rodadas certas, Victor se convence sem ter ouvido a palavra.",b,"caverna")
 
-files={"caderno-praca.svg":caderno(),"cartao-e-carta.svg":correio(),"caverna.svg":caverna(),"pools.svg":pools(),"escada-chaves.svg":chaves(),"quem-ve-o-que.svg":visivel(),"caminho-decisao.svg":decisao(),"caminho-transacao.svg":caminho()}
+# ---- I: a frase-semente no papel
+def frase():
+    b=[text(380,22,"A frase-semente vai para o papel",15,700)]
+    b.append(rect(40,42,400,236,BG,PRI,10,None,2))
+    b.append(text(240,68,"24 palavras, na ordem certa",13.5,700))
+    for i in range(24):
+        x=62+(i//8)*124; y=94+(i%8)*22
+        b.append(text(x+14,y+4,f"{i+1}.",11.5,600,FG2,"end")); b.append(linha(x+20,y+5,x+106,y+5,FG2,1.5))
+    for i,(t,sub,ok) in enumerate((("Anote em papel","Confira a ordem das palavras.",1),("Guarde em lugar seguro","Se puder, em mais de um local.",1),("Sem foto e sem print","A imagem pode ir para a nuvem.",0),("Nunca mostre a ninguém","Nem ao suporte da carteira.",0))):
+        y=42+i*60; b.append(rect(464,y,256,56,SOFT,LINE,10)); cx,cy=488,y+28
+        b.append(f'<circle cx="{cx}" cy="{cy}" r="12" style="fill:{PRI if ok else BG};stroke:{PRI};stroke-width:2"/>')
+        b.append(f'<path d="M{cx-5} {cy} L{cx-1} {cy+4} L{cx+6} {cy-4}" style="fill:none;stroke:{PRIT};stroke-width:2.2"/>' if ok else f'<path d="M{cx-4} {cy-4} L{cx+4} {cy+4} M{cx+4} {cy-4} L{cx-4} {cy+4}" style="fill:none;stroke:{PRI};stroke-width:2.2"/>')
+        b.append(text(510,y+24,t,13.5,700,FG,"start")); b.append(text(510,y+43,sub,12,400,FG2,"start"))
+    return svg(760,296,"A frase-semente vai para o papel","Uma folha de papel com 24 linhas numeradas e em branco, onde a pessoa anota as palavras na ordem certa. Ao lado, quatro cuidados: anotar em papel, guardar em lugar seguro, não tirar foto nem print e nunca mostrar a ninguém.",b,"frase")
+
+files={"frase-semente.svg":frase(),"caderno-praca.svg":caderno(),"cartao-e-carta.svg":correio(),"caverna.svg":caverna(),"pools.svg":pools(),"escada-chaves.svg":chaves(),"quem-ve-o-que.svg":visivel(),"caminho-decisao.svg":decisao(),"caminho-transacao.svg":caminho()}
 for n,s in files.items():
     assert "\n\n" not in s
     open(os.path.join(OUT,n),"w").write(s)

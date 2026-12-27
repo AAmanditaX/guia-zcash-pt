@@ -39,6 +39,9 @@ Confirmação
 Troco
 :   Parte do valor que volta para a sua própria carteira depois de um envio, como o troco de uma cédula. Só pode ser usado de novo depois de algumas confirmações.
 
+Saldo disponível (*spendable*)
+:   Parte do saldo que já pode ser gasta. O restante ainda espera confirmações ou precisa ser blindado antes. Veja a página [A carteira em imagens](referencia/carteira-em-imagens.md).
+
 Data de nascimento da carteira (*birthday height*)
 :   Número do último bloco que existia quando a carteira foi criada. Ao restaurar a carteira, ele evita a busca nos blocos anteriores e deixa a sincronização mais rápida.
 

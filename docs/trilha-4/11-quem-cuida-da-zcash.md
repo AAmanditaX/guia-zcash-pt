@@ -31,7 +31,7 @@ Hoje o trabalho está dividido entre várias organizações. Esta é uma visão 
 | Organização | O que faz |
 |---|---|
 | **Zcash Foundation** | Organização sem fins lucrativos (nos Estados Unidos). Mantém o **Zebra**, o principal programa que roda a rede (o "nó"). Segundo o comunicado da Bootstrap, também recebeu o domínio z.cash. |
-| **ZODL** (Zcash Open Development Lab) | Empresa formada em 2026 pela equipe que antes estava na ECC, liderada por Josh Swihart, ex-CEO da ECC. Desenvolve a carteira **Zodl** (antes chamada Zashi) e participa do desenvolvimento da **Zallet**. |
+| **ZODL** (Zcash Open Development Lab) | Empresa formada em 2026 e liderada por Josh Swihart. Desenvolve a carteira **Zodl** (antes chamada Zashi) e participa do desenvolvimento da **Zallet**. |
 | **Shielded Labs** | Organização sem fins lucrativos sediada na Suíça, mantida por doações. Faz pesquisa de longo prazo, como a proposta Crosslink e estudos sobre segurança futura. |
 | **Project Tachyon** | Equipe de pesquisa e desenvolvimento do protocolo. |
 | **Valar Group** | Equipe de desenvolvimento que publica o Zakura, uma variante do Zebra, e criou a cadeia usada nas votações de coinholders. |
@@ -40,17 +40,19 @@ Hoje o trabalho está dividido entre várias organizações. Esta é uma visão 
 
 ### E a ECC?
 
-A **Electric Coin Company (ECC)** é a empresa ligada à criação da Zcash. A rede foi lançada em 28 de outubro de 2016 por cientistas, conselheiros e engenheiros ligados à ECC, que apoiou a pesquisa e o desenvolvimento do protocolo até o início de 2026.
+A **Electric Coin Company (ECC)** foi a empresa ligada à criação da Zcash. A rede foi lançada em 28 de outubro de 2016 por cientistas, conselheiros e engenheiros ligados à ECC, que apoiou a pesquisa e o desenvolvimento do protocolo até o início de 2026.
 
-Em **janeiro de 2026**, todos os funcionários da ECC se desligaram, depois de uma divergência de governança com o conselho da **Bootstrap**, a organização sem fins lucrativos que supervisionava a ECC. A equipe, liderada por **Josh Swihart**, que era o CEO da ECC, formou uma nova empresa, a **Zcash Open Development Lab (ZODL)**.
+No início de 2026, veio a mudança da Zashi para a Zodl: a carteira desenvolvida pela ECC ganhou um novo nome, **Zodl**, e passou a ser desenvolvida por uma nova empresa, a **Zcash Open Development Lab (ZODL)**, liderada por **Josh Swihart**.
 
-Em **27 de fevereiro de 2026**, o conselho da Bootstrap publicou um comunicado no fórum da comunidade. Entre outros pontos, ele informa que:
+Em **27 de fevereiro de 2026**, o conselho da **Bootstrap**, a organização sem fins lucrativos que supervisionava a ECC, publicou um comunicado no fórum da comunidade. Entre outros pontos, ele informa que:
 
 - a Bootstrap autorizou a transferência da tecnologia da carteira Zashi e da propriedade intelectual relacionada;
 - a ECC iniciaria um encerramento ordenado das operações;
 - o domínio z.cash, o learnzcash.com e a conta @zcash no X seriam transferidos para a Zcash Foundation.
 
-O comunicado não cita o nome da empresa que recebeu a tecnologia. Em fevereiro de 2026, a ZODL anunciou que a carteira Zashi passaria a se chamar **Zodl**.
+O comunicado não cita o nome da empresa que recebeu a tecnologia. A mudança de nome da carteira foi anunciada pela ZODL no mesmo mês.
+
+Com essa mudança, a ECC deixou de existir. O nome dela ainda aparece em alguns lugares: em dezembro de 2026, a App Store mostrava **The Zerocoin Electric Coin Company** como desenvolvedor da Zodl. Isso acontece porque a Zodl é o novo nome da Zashi, carteira desenvolvida pela ECC.
 
 ### O que mudou no software em 2026
 
@@ -105,9 +107,9 @@ Esse caso mostra bem como a Zcash funciona: a comunidade discute, vota, e só de
 **Fontes primárias sobre a ECC, a Bootstrap e a ZODL**
 
 - [A message from the Bootstrap board (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/a-message-from-the-bootstrap-board/54329?page=2): comunicado do conselho da Bootstrap de 27 de fevereiro de 2026, com a transferência da tecnologia da Zashi, o encerramento da ECC e os domínios.
-- [Relatório anual de 2025 da Cypherpunk Technologies, documento 10-K (SEC, em inglês)](https://www.sec.gov/Archives/edgar/data/1509745/000110465926051498/tm261086d3_ars.pdf): documento entregue a um órgão regulador, que descreve a demissão coletiva em janeiro de 2026, a formação da ZODL e a mudança de nome da carteira em fevereiro de 2026.
-- [Cypherpunk Technologies announces $5M investment in ZODL (comunicado, Nasdaq, em inglês)](https://www.nasdaq.com/press-release/cypherpunk-makes-5m-investment-zcash-open-development-lab-zodl-2026-03-09): informa que a ZODL foi fundada e é liderada por Josh Swihart, ex-CEO da ECC (9 de março de 2026).
-- [Post "Moving Forward" da ZODL no X](https://x.com/zodl_co/status/2028574093013029356): anúncio da própria ZODL sobre a saída da equipe, a transferência da tecnologia e a mudança de nome da carteira.
+- [Relatório anual de 2025 da Cypherpunk Technologies, documento 10-K (SEC, em inglês)](https://www.sec.gov/Archives/edgar/data/1509745/000110465926051498/tm261086d3_ars.pdf): documento entregue a um órgão regulador, que descreve a formação da ZODL e a mudança de nome da carteira em fevereiro de 2026.
+- [Cypherpunk Technologies announces $5M investment in ZODL (comunicado, Nasdaq, em inglês)](https://www.nasdaq.com/press-release/cypherpunk-makes-5m-investment-zcash-open-development-lab-zodl-2026-03-09): informa que a ZODL foi fundada e é liderada por Josh Swihart (9 de março de 2026).
+- [Post "Moving Forward" da ZODL no X](https://x.com/zodl_co/status/2028574093013029356): anúncio da própria ZODL sobre a transferência da tecnologia e a mudança de nome da carteira.
 
 **Demais fontes desta página**
 

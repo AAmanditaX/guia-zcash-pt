@@ -85,6 +85,7 @@ nav:
       - "Carteiras, ferramentas e projetos": ecossistema/carteiras-ferramentas-projetos.md
   - "Referência":
       - Glossário: glossario.md
+      - "A carteira em imagens": referencia/carteira-em-imagens.md
       - "Linha do tempo da Zcash": referencia/linha-do-tempo.md
       - "ZIPs explicadas": referencia/zips-explicadas.md
       - Galeria de diagramas: galeria.md

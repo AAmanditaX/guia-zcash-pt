@@ -100,6 +100,8 @@ Para ver uma lista mais ampla, com o estado de cada carteira, consulte a [seçã
 
 ## Passo a passo
 
+Nunca instalou uma carteira? A página [A carteira em imagens](../referencia/carteira-em-imagens.md) mostra as telas de verdade, com a tradução dos botões.
+
 ### 1. Instale a carteira
 
 Baixe pela loja oficial do seu celular (ou pelo site do projeto, no caso do computador e do navegador), seguindo o caminho a partir do site oficial. Confira se a versão é recente.

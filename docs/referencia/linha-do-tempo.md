@@ -38,8 +38,7 @@ Esta página reúne, em ordem, os marcos que aparecem ao longo do guia. Cada ite
 
 ## 2026: um ano de grandes mudanças
 
-- **Janeiro.** Todos os funcionários da ECC se desligam, depois de uma divergência de governança com o conselho da Bootstrap, organização que supervisionava a ECC.
-- **Fevereiro.** A equipe forma a **ZODL**, e a carteira Zashi passa a se chamar **Zodl**. Em 27 de fevereiro, o conselho da Bootstrap anuncia o encerramento da ECC. Veja [Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md).
+- **Fevereiro.** A carteira Zashi, criada pela ECC, passa a se chamar **Zodl** e a ser desenvolvida pela **ZODL** (Zcash Open Development Lab). Em 27 de fevereiro, é anunciado o encerramento das operações da ECC. Veja [Quem cuida da Zcash](../trilha-4/11-quem-cuida-da-zcash.md).
 - **29 de maio.** Uma auditoria encontra uma falha no circuito de provas da Orchard. No início de junho, a Orchard é **pausada** por uma correção de emergência.
 - **3 de junho.** **NU6.2**: a Orchard volta a funcionar, com o circuito corrigido.
 - **Julho.** O programa antigo da rede, o **zcashd**, é encerrado e substituído pelo Zebra, pelo Zaino e pela Zallet. Veja [Tecnologia explicada](../trilha-6/18-tecnologia-explicada.md).

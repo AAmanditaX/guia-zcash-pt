@@ -16,7 +16,7 @@ O guia é organizado em cinco partes:
     - **Na prática:** carteiras, mitos, perguntas frequentes, segurança e como obter ZEC.
 2. **Aprofundamento.** Para quem quer entender melhor: as pools onde o dinheiro fica, as chaves de visualização, o que acontece por dentro de um envio, a história das atualizações da rede, como funcionam a mineração, as taxas e a emissão, e respostas para perguntas técnicas.
 3. **O ecossistema.** Quem mantém a Zcash, como as decisões são tomadas, como participar da comunidade, como usar ZEC no dia a dia e um catálogo de carteiras, ferramentas e projetos.
-4. **Referência.** O glossário, a linha do tempo da Zcash, as ZIPs explicadas e a galeria de diagramas, para consultar quando quiser.
+4. **Referência.** O glossário, a carteira em imagens, a linha do tempo da Zcash, as ZIPs explicadas e a galeria de diagramas, para consultar quando quiser.
 5. **Material vivo.** Onde acompanhar as novidades da Zcash.
 
 Cada página leva poucos minutos para ser lida e responde a uma pergunta só.

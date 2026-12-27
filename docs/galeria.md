@@ -29,6 +29,15 @@ Veja o texto completo na página [Endereços transparentes e blindados](trilha-2
 
 Veja o texto completo na página [Como a privacidade funciona](trilha-2/06-como-funciona.md).
 
+## A frase-semente vai para o papel
+
+<figure style="margin:1.5em 0;width:100%">
+--8<-- "frase-semente.svg"
+<figcaption style="text-align:center;font-size:.8rem;margin-top:.5em">Figura: como guardar a frase-semente com segurança.</figcaption>
+</figure>
+
+Veja o texto completo na página [A carteira em imagens](referencia/carteira-em-imagens.md).
+
 ## O que fica à vista em cada transação
 
 <figure style="margin:1.5em 0;width:100%">
