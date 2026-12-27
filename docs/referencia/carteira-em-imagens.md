@@ -132,7 +132,24 @@ Na tela inicial, toque em ***Send***.
 
 ### Confira a taxa e confirme
 
-Depois de ***Review***, a carteira mostra um resumo com o valor e a **taxa** (*Fee*). Confira o endereço com calma: **um envio confirmado não pode ser desfeito**. Para saber quanto custa e para onde vai a taxa, veja [Mineração, taxas e emissão](../aprofundamento/mineracao-taxas-emissao.md).
+Depois de ***Review***, a carteira mostra a tela ***Confirmation*** (confirmação), com o resumo do envio:
+
+![Tela Confirmation da Zodl, com total de 0,00012 ZEC, valor de 0,0001 e taxa de 0,00002](../assets/telas/zodl-confirmacao.webp){ width="300" loading=lazy }
+
+| Na tela | O que é | No exemplo |
+|---|---|---|
+| ***Total Amount*** | Total que sai da sua carteira | 0,00012 ZEC |
+| ***Send to*** | Endereço de quem vai receber, agora por inteiro | Coberto na imagem |
+| ***Amount*** | Valor que a pessoa recebe | 0,0001 ZEC |
+| ***Fee*** | **Taxa** da rede | 0,00002 ZEC |
+| ***Message*** | O seu memorando | "Traga pão" |
+
+!!! tip "Os números pequenos também contam"
+    A Zodl mostra as últimas casas em tamanho menor. O **0,000** seguido de um **02** pequeno é **0,00002**.
+
+A taxa não depende do valor enviado, e sim do tamanho do envio. Para saber para onde ela vai, veja [Mineração, taxas e emissão](../aprofundamento/mineracao-taxas-emissao.md).
+
+Confira tudo com calma, principalmente o endereço. Se algo estiver errado, toque na seta no alto da tela para voltar. Ao tocar em ***Send***, o envio acontece, e **um envio confirmado não pode ser desfeito**.
 
 Na primeira vez, faça um teste com um valor bem pequeno.
 
