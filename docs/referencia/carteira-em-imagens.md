@@ -177,7 +177,7 @@ São as opções da tela ***Advanced Settings***, que apareceu na etapa 3:
 |---|---|
 | ***Secret Recovery Phrase*** | A sua frase-semente |
 | ***Export Private Data*** | Exportar dados privados. O arquivo revela o seu saldo e o seu histórico: não envie a ninguém. |
-| ***Export Viewing Key*** | Exportar a chave de visualização, que deixa outra pessoa ver os seus pagamentos, sem poder gastar. Veja [Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md). |
+| ***Export Viewing Key*** | Exportar a chave de visualização, que deixa outra pessoa ver os seus pagamentos, sem poder gastar. Veja a tela em [Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md#um-exemplo-a-tela-da-zodl). |
 | ***Export Tax File*** | Exportar uma planilha com os envios e recebimentos do ano anterior, útil para a contabilidade. Ela também revela o seu histórico. |
 | ***Choose a Server*** | Escolher o servidor que entrega os dados da rede à carteira. Quem está começando pode deixar como está. |
 | ***Tor Protection*** | Proteção da **Tor**, que esconde o seu endereço de internet (IP) |

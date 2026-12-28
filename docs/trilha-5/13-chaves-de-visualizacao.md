@@ -66,6 +66,33 @@ Isso depende da carteira. Nem todas permitem **exportar** uma chave de visualiza
 
 Confira sempre no site oficial da sua carteira, porque a lista muda.
 
+### Um exemplo: a tela da Zodl
+
+Na Zodl, toque nos três pontinhos da tela inicial, depois em ***Advanced Settings*** (configurações avançadas) e em ***Export Viewing Key*** (exportar chave de visualização). A carteira pergunta qual dos dois tipos você quer:
+
+![Tela Export Viewing Key da Zodl, com as opções Incoming Viewing Key e Full Viewing Key](../assets/telas/zodl-chave-de-visualizacao.webp){ width="300" loading=lazy }
+
+| Na tela | O que é | O que mostra |
+|---|---|---|
+| ***Incoming Viewing Key*** | Chave de visualização **de entrada** | Só o que foi recebido, com valores e memorandos |
+| ***Full Viewing Key*** | Chave de visualização **completa** | Toda a atividade da conta |
+
+No alto, a própria tela avisa: quem recebe a chave vê a atividade da conta, então compartilhe só com pessoas de confiança. Depois de escolher, toque em ***Continue*** (continuar).
+
+Nenhuma das duas permite gastar. A diferença está no uso, como explica a própria Zodl:
+
+- **A chave de entrada** é útil para a contabilidade e para conferir pagamentos. Uma loja, por exemplo, pode usá-la para saber se o cliente pagou.
+- **A chave completa** serve para auditorias e exigências legais, quando é preciso mostrar toda a atividade da conta. Serve também para acompanhar a conta em uma carteira de somente visualização.
+
+**Na dúvida, prefira a chave de entrada**, que mostra menos.
+
+!!! warning "Não tire print da chave"
+    A captura acima mostra só a escolha do tipo, e isso é proposital. A chave e o QR code dela dão acesso ao histórico da conta, e **não há como cancelá-los** depois.
+
+A captura é da versão 3.24.0 para iPhone, de dezembro de 2026. As outras telas da Zodl estão na página [A carteira em imagens](../referencia/carteira-em-imagens.md).
+
+### O caminho antigo
+
 O caminho antigo, pelos comandos do zcashd, deixou de funcionar com o fim do suporte a ele, em julho de 2026.
 
 ## Resumindo
@@ -82,4 +109,5 @@ O caminho antigo, pelos comandos do zcashd, deixou de funcionar com o fim do sup
 - [Zkool Documentation (hhanh00.github.io, em inglês)](https://hhanh00.github.io/zkool2/recipe/restore): suporte a chaves de visualização completas unificadas.
 - [Selective Disclosure in Zcash Explained (zec.eco, em inglês)](https://zec.eco/learn/selective-disclosure/): chaves de visualização como credencial de leitura que não gasta, e diferença de escopo entre elas.
 - [Anúncio da versão 3.15.0 da Zodl (suporte da Zodl no X, em inglês)](https://x.com/zodl_support/status/2104594394468786454): exportação da chave de visualização nas Configurações avançadas, com código QR e texto.
+- Captura de tela da Zodl 3.24.0, feita por Amanda Camargo em dezembro de 2026: os dois tipos de chave e a explicação de cada um.
 - [Is anyone actually using viewing keys for business accounting? (Fórum da Comunidade Zcash, em inglês)](https://forum.zcashcommunity.com/t/is-anyone-actually-using-viewing-keys-for-business-accounting/56300): discussão sobre os dois tipos de chave no uso para contabilidade.
