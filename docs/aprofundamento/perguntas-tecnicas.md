@@ -51,7 +51,7 @@ Imagine uma parede com milhares de caixas de correio trancadas, todas iguais. Pa
 Quanto mais blocos houver para testar, maior a demora. É por isso que restaurar uma carteira antiga leva mais tempo do que abrir uma nova.
 
 !!! tip "Anote a data de nascimento da carteira"
-    A **data de nascimento** (em inglês, *birthday height*) é o número do último bloco que existia quando a carteira foi criada. Com ela, a carteira pula tudo o que veio antes e sincroniza mais rápido. Na Zodl, ela aparece na tela em que você guarda a frase-semente. Se você não a anotou, a Zodl permite informar o mês e o ano aproximados. Na dúvida, escolha uma data **mais antiga**: uma data recente demais pode esconder pagamentos que chegaram antes dela.
+    A **data de nascimento** (em inglês, *birthday height*) é o número do último bloco que existia quando a carteira foi criada. Com ela, a carteira pula tudo o que veio antes e sincroniza mais rápido. Na Zodl, ela aparece na tela em que você guarda a frase-semente (*seed phrase*). Se você não a anotou, a Zodl permite informar o mês e o ano aproximados. Na dúvida, escolha uma data **mais antiga**: uma data recente demais pode esconder pagamentos que chegaram antes dela.
 
 ## Endereços e carteiras
 
@@ -65,11 +65,11 @@ Algumas carteiras, como a Zodl, mostram um endereço blindado novo cada vez que 
 
 Usar muitos endereços também não deixa a carteira mais lenta, porque a mesma chave encontra os pagamentos de todos eles.
 
-### Posso usar a mesma frase-semente em outra carteira?
+### Posso usar a mesma frase-semente (*seed phrase*) em outra carteira? {#posso-usar-a-mesma-frase-semente-em-outra-carteira}
 
 **Muitas vezes, sim, mas o saldo pode não aparecer por inteiro.**
 
-As carteiras de Zcash seguem um padrão comum, a **ZIP 32**, que define como as chaves nascem da frase-semente. Por isso, uma carteira costuma reconhecer a frase criada em outra. Mesmo assim, o saldo pode aparecer incompleto por alguns motivos:
+As carteiras de Zcash seguem um padrão comum, a **ZIP 32**, que define como as chaves nascem da frase-semente (*seed phrase*). Por isso, uma carteira costuma reconhecer a frase criada em outra. Mesmo assim, o saldo pode aparecer incompleto por alguns motivos:
 
 - a carteira nova não trabalha com a pool em que o seu ZEC está;
 - a data de nascimento informada é recente demais;
@@ -78,7 +78,7 @@ As carteiras de Zcash seguem um padrão comum, a **ZIP 32**, que define como as 
 Se isso acontecer, o ZEC não sumiu: ele está registrado na blockchain, e a carteira original continua a mostrá-lo.
 
 !!! warning "Antes de digitar a frase em outro lugar"
-    Cada aplicativo que recebe a sua frase-semente passa a ter acesso ao seu dinheiro. Baixe apenas pelo site oficial da carteira e nunca digite a frase em um site ou em uma conversa de suporte. Se a frase é de uma **carteira de hardware**, não a digite no celular: isso anula a proteção do aparelho. A página [Segurança e golpes](../trilha-3/09-seguranca.md) traz outros cuidados.
+    Cada aplicativo que recebe a sua frase-semente (*seed phrase*) passa a ter acesso ao seu dinheiro. Baixe apenas pelo site oficial da carteira e nunca digite a frase em um site ou em uma conversa de suporte. Se a frase é de uma **carteira de hardware**, não a digite no celular: isso anula a proteção do aparelho. A página [Segurança e golpes](../trilha-3/09-seguranca.md) traz outros cuidados.
 
 ### Por que a corretora não aceita o meu endereço blindado?
 
@@ -129,10 +129,10 @@ A blockchain guarda tudo para sempre. Alguém poderia copiar os dados hoje e ten
 - [ZIP 218: blocos a cada 25 segundos (em inglês)](https://zips.z.cash/zip-0218): intervalo atual entre os blocos.
 - [ZIP 203: expiração de transações (em inglês)](https://zips.z.cash/zip-0203): o que acontece com um envio que não entra em um bloco.
 - [ZIP 307: protocolo para carteiras leves (em inglês)](https://zips.z.cash/zip-0307): como a carteira testa a própria chave em cada envio.
-- [Como recuperar a carteira (suporte da Zodl, em inglês)](https://support.zodl.com/article/13-recovering-your-zodl-wallet): frase-semente e data de nascimento da carteira.
+- [Como recuperar a carteira (suporte da Zodl, em inglês)](https://support.zodl.com/article/13-recovering-your-zodl-wallet): frase-semente (*seed phrase*) e data de nascimento da carteira.
 - [Por que o meu endereço muda? (suporte da Zodl, em inglês)](https://support.zodl.com/article/71-why-does-receiving-address-change): endereços novos a cada uso e validade dos antigos.
-- [ZIP 32: como as chaves nascem da frase-semente (em inglês)](https://zips.z.cash/zip-0032): padrão comum entre carteiras, contas e endereços que não podem ser ligados entre si.
-- [Como conectar uma carteira Keystone (suporte da Zodl, em inglês)](https://support.zodl.com/article/33-connecting-a-keystone-wallet): por que não repetir a frase-semente entre a carteira de hardware e a do celular.
+- [ZIP 32: como as chaves nascem da frase-semente (*seed phrase*), em inglês](https://zips.z.cash/zip-0032): padrão comum entre carteiras, contas e endereços que não podem ser ligados entre si.
+- [Como conectar uma carteira Keystone (suporte da Zodl, em inglês)](https://support.zodl.com/article/33-connecting-a-keystone-wallet): por que não repetir a frase-semente (*seed phrase*) entre a carteira de hardware e a do celular.
 - [Como receber de uma corretora (suporte da Zodl, em inglês)](https://support.zodl.com/article/25-depositing-from-exchanges): a mensagem "endereço inválido" e o uso do endereço transparente.
 - [ZIP 320: endereços que só aceitam ZEC transparente (em inglês)](https://zips.z.cash/zip-0320): os endereços que começam com *tex*.
 - [ZIP 209: proibição de saldo negativo nas pools (em inglês)](https://zips.z.cash/zip-0209): a regra da catraca e o limite total de ZEC.

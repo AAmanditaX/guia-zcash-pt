@@ -36,16 +36,16 @@ Depois, role a página até encontrar o **desenvolvedor**, que é quem publica o
 | Botão | O que significa | Quando usar |
 |---|---|---|
 | ***Create New Wallet*** | Criar uma carteira nova | É a sua primeira vez |
-| ***Restore Existing Wallet*** | Restaurar uma carteira que já existe | Você já tem uma frase-semente e quer recuperar a carteira |
+| ***Restore Existing Wallet*** | Restaurar uma carteira que já existe | Você já tem uma frase-semente (*seed phrase*) e quer recuperar a carteira |
 
-## 3. Guarde a frase-semente
+## 3. Guarde a frase-semente (*seed phrase*) {#3-guarde-a-frase-semente}
 
-A Zodl cria a sua frase-semente **sem mostrá-la na hora**. Segundo a ajuda oficial, ela só pede para você guardar a frase **depois do primeiro recebimento**.
+A Zodl cria a sua frase-semente (*seed phrase*) **sem mostrá-la na hora**. Segundo a ajuda oficial, ela só pede para você guardar a frase **depois do primeiro recebimento**.
 
 !!! warning "Não espere o aviso"
-    Guarde a frase-semente **antes** de receber qualquer valor. Se você perder o celular sem ter a frase, ninguém consegue recuperar o seu dinheiro, nem a equipe da Zodl.
+    Guarde a frase-semente (*seed phrase*) **antes** de receber qualquer valor. Se você perder o celular sem ter a frase, ninguém consegue recuperar o seu dinheiro, nem a equipe da Zodl.
 
-Para ver a frase, toque nos três pontinhos, no alto da tela inicial, e siga este caminho: ***Advanced Settings*** (configurações avançadas) e depois ***Secret Recovery Phrase*** (frase secreta de recuperação). *Recovery phrase* e *seed phrase* são nomes em inglês para a frase-semente.
+Para ver a frase, toque nos três pontinhos, no alto da tela inicial, e siga este caminho: ***Advanced Settings*** (configurações avançadas) e depois ***Secret Recovery Phrase*** (frase secreta de recuperação). *Recovery phrase* é outro nome em inglês para a frase-semente (*seed phrase*).
 
 ![Tela Advanced Settings da Zodl, com a opção Secret Recovery Phrase no alto da lista e o botão vermelho Reset Zodl embaixo](../assets/telas/zodl-configuracoes.webp){ width="300" loading=lazy }
 
@@ -57,7 +57,7 @@ Antes de tocar nessa opção, veja se ninguém está olhando a sua tela e tenha 
 
 Anote também a **data de nascimento** da carteira (*Wallet Birthday Height*), que ajuda a restaurá-la mais rápido.
 
-Não há captura da tela seguinte, e isso é proposital: **a frase-semente nunca deve aparecer em uma imagem**.
+Não há captura da tela seguinte, e isso é proposital: **a frase-semente (*seed phrase*) nunca deve aparecer em uma imagem**.
 
 ## 4. Conheça a tela inicial
 
@@ -164,7 +164,7 @@ Os três pontinhos da tela inicial abrem o menu ***More*** (mais):
 | ***Address Book*** | Agenda, para salvar endereços que você usa sempre |
 | ***Currency Conversion*** | Conversão de moeda, para ver o saldo em reais |
 | ***Beta: Coinholder Polling*** | Votações de quem tem ZEC, em fase de testes. Veja [Como a Zcash decide](../trilha-6/15-governanca-e-votacoes.md). |
-| ***Advanced Settings*** | Configurações avançadas, onde fica a frase-semente |
+| ***Advanced Settings*** | Configurações avançadas, onde fica a frase-semente (*seed phrase*) |
 | ***What's New*** | Novidades da versão |
 | ***About*** | Sobre o aplicativo |
 | ***Send Us Feedback*** | Enviar comentários para a equipe |
@@ -175,7 +175,7 @@ São as opções da tela ***Advanced Settings***, que apareceu na etapa 3:
 
 | Na tela | O que é |
 |---|---|
-| ***Secret Recovery Phrase*** | A sua frase-semente |
+| ***Secret Recovery Phrase*** | A sua frase-semente (*seed phrase*) |
 | ***Export Private Data*** | Exportar dados privados. O arquivo revela o seu saldo e o seu histórico: não envie a ninguém. |
 | ***Export Viewing Key*** | Exportar a chave de visualização, que deixa outra pessoa ver os seus pagamentos, sem poder gastar. Veja a tela em [Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md#um-exemplo-a-tela-da-zodl). |
 | ***Export Tax File*** | Exportar uma planilha com os envios e recebimentos do ano anterior, útil para a contabilidade. Ela também revela o seu histórico. |
@@ -183,7 +183,7 @@ São as opções da tela ***Advanced Settings***, que apareceu na etapa 3:
 | ***Tor Protection*** | Proteção da **Tor**, que esconde o seu endereço de internet (IP) |
 
 !!! danger "Cuidado com *Reset Zodl*"
-    O botão vermelho, no fim dessa tela, serve para **redefinir** a carteira. Não use essa opção nem apague o aplicativo sem ter a frase-semente guardada. Sem ela, você perde o acesso ao seu ZEC.
+    O botão vermelho, no fim dessa tela, serve para **redefinir** a carteira. Não use essa opção nem apague o aplicativo sem ter a frase-semente (*seed phrase*) guardada. Sem ela, você perde o acesso ao seu ZEC.
 
 ## Fontes
 

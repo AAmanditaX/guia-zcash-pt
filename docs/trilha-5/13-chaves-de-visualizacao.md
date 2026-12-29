@@ -19,7 +19,7 @@ Para isso existe a **chave de visualização** (em inglês, *viewing key*). Ela 
 
 Pense na sua carteira como uma casa:
 
-- a **frase-semente** (e a chave de gasto que vem dela) é a chave do **cofre**: quem a tem movimenta o dinheiro;
+- a **frase-semente** (*seed phrase*), assim como a chave de gasto que vem dela, é a chave do **cofre**: quem a tem movimenta o dinheiro;
 - a **chave de visualização** é a chave de uma **janela**: quem a tem pode olhar para dentro, mas não pode mexer em nada.
 
 ## Os dois tipos
@@ -33,7 +33,7 @@ Na Zcash atual, há dois tipos principais, e eles formam uma escada: cada degrau
 
 | Chave | O que quem a recebe vê | Pode gastar? |
 |---|---|---|
-| **Chave de gasto** (a frase-semente) | Tudo, e pode movimentar | **Sim** |
+| **Chave de gasto** (a frase-semente, *seed phrase*) | Tudo, e pode movimentar | **Sim** |
 | **Chave de visualização completa** | O que **entra** e o que **sai** da conta | Não |
 | **Chave de visualização de entrada** | Só o que **entra** (inclusive os memorandos) | Não |
 

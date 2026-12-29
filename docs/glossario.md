@@ -22,7 +22,7 @@ Zcash (ZEC)
 Carteira
 :   Aplicativo ou dispositivo que guarda as suas chaves e permite enviar e receber criptomoedas. Na prática, quem controla as chaves controla o dinheiro.
 
-Frase-semente
+Frase-semente (*seed phrase*)
 :   Sequência de palavras que funciona como a "chave-mestra" da sua carteira. Quem tem essa frase tem acesso aos seus fundos. Nunca deve ser compartilhada.
 
 Nó (*node*)
@@ -263,7 +263,7 @@ Catraca (*turnstile*)
 :   Regra da rede segundo a qual uma pool blindada só pode pagar o que já entrou nela. Limita o estrago caso uma pool tenha uma falha.
 
 Chave de gasto
-:   Chave que permite movimentar o dinheiro de uma conta. É derivada da frase-semente e nunca deve ser compartilhada.
+:   Chave que permite movimentar o dinheiro de uma conta. É derivada da frase-semente (*seed phrase*) e nunca deve ser compartilhada.
 
 Divulgação seletiva
 :   Possibilidade de mostrar partes das suas transações a quem você escolher, por exemplo com uma chave de visualização, sem abrir mão da privacidade diante do público.

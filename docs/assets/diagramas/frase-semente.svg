@@ -1,7 +1,7 @@
 <svg viewBox="0 0 760 296" width="100%" role="img" aria-labelledby="frase-t frase-d" xmlns="http://www.w3.org/2000/svg" style="height:auto;display:block;margin:0 auto">
-<title id="frase-t">A frase-semente vai para o papel</title>
+<title id="frase-t">A frase-semente (seed phrase) vai para o papel</title>
 <desc id="frase-d">Uma folha de papel com 24 linhas numeradas e em branco, onde a pessoa anota as palavras na ordem certa. Ao lado, quatro cuidados: anotar em papel, guardar em lugar seguro, não tirar foto nem print e nunca mostrar a ninguém.</desc>
-<text x="380" y="22" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">A frase-semente vai para o papel</text>
+<text x="380" y="22" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">A frase-semente (seed phrase) vai para o papel</text>
 <rect x="40" y="42" width="400" height="236" rx="10" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
 <text x="240" y="68" text-anchor="middle" style="font-size:13.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">24 palavras, na ordem certa</text>
 <text x="76" y="98" text-anchor="end" style="font-size:11.5px;font-weight:600;fill:var(--md-default-fg-color--light);font-family:inherit">1.</text>

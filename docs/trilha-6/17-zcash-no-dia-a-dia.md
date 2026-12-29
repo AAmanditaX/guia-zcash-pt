@@ -40,7 +40,7 @@ Uma loja ou um profissional pode receber ZEC direto na própria carteira. Para o
 A Zcash Brasil publicou um [tutorial em português](https://zcashbrazil.substack.com/p/tutorial-cipherpaycomo-receber-em). Os pontos principais:
 
 - **Crie uma carteira só para a loja.** A CipherPay pede uma **chave de visualização completa**, que mostra os pagamentos, mas não permite gastar. Com uma carteira separada, os seus gastos pessoais ficam fora disso. Veja a página [Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md).
-- **A frase-semente nunca entra nessa história.** Se alguém pedir, é golpe.
+- **A frase-semente (*seed phrase*) nunca entra nessa história.** Se alguém pedir, é golpe.
 - **Há uma taxa.** Segundo o tutorial, de novembro de 2026, o serviço cobra 1% por pagamento.
 
 ## Quando o outro lado não aceita ZEC

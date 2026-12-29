@@ -4,7 +4,7 @@
 <text x="380" y="22" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Quanto cada chave deixa ver</text>
 <rect x="10" y="44" width="740" height="76" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1.5"/>
 <text x="24" y="72" text-anchor="start" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Chave de gasto</text>
-<text x="24" y="92" text-anchor="start" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">(vem da frase-semente)</text>
+<text x="24" y="92" text-anchor="start" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">(vem da frase-semente, seed phrase)</text>
 <rect x="330" y="64" width="290" height="16" rx="8" style="fill:var(--md-code-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1"/>
 <rect x="330" y="64" width="290.0" height="16" rx="8" style="fill:var(--md-primary-fg-color);stroke:var(--md-primary-fg-color);stroke-width:1"/>
 <text x="330" y="100" text-anchor="start" style="font-size:12.5px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Vê tudo e pode gastar</text>

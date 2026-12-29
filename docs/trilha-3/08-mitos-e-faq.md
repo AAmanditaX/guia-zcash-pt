@@ -36,7 +36,7 @@ Ela tem uma relação de parentesco: foi construída em 2016 a partir do código
 
 Dá. Quem tem uma carteira blindada pode usar uma **chave de visualização** (há dois tipos, de entrada e completa, como vimos na página [Endereços transparentes e blindados](../trilha-2/05-enderecos.md)) para permitir que outra pessoa **veja** determinadas transações, **sem poder gastar o dinheiro**. A privacidade, portanto, não impede a transparência quando você a escolhe. Você decide quem vê o quê. Veja os cuidados na página [Chaves de visualização](../trilha-5/13-chaves-de-visualizacao.md).
 
-## E se eu perder a minha frase-semente?
+## E se eu perder a minha frase-semente (*seed phrase*)? {#e-se-eu-perder-a-minha-frase-semente}
 
 Não há como recuperá-la. Não existe uma central, um suporte ou uma empresa que possa fazer isso por você. O suporte da Zodl, por exemplo, avisa que não tem acesso à frase de ninguém e que, sem ela, o saldo não pode ser recuperado. Ele também avisa que a equipe **nunca pede** essa frase: quem pede está tentando aplicar um golpe.
 

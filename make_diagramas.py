@@ -56,7 +56,7 @@ def pools():
 def chaves():
     b=[]
     b.append(text(380,22,"Quanto cada chave deixa ver",15,700))
-    rows=[("Chave de gasto","(vem da frase-semente)","Vê tudo e pode gastar",1.0,"Cofre","Gasta: sim","on"),
+    rows=[("Chave de gasto","(vem da frase-semente, seed phrase)","Vê tudo e pode gastar",1.0,"Cofre","Gasta: sim","on"),
           ("Chave de visualização completa","","Vê o que entra e o que sai",0.66,"Janela","Gasta: não","off"),
           ("Chave de visualização de entrada","","Vê só o que entra",0.33,"Janela","Gasta: não","off")]
     y=44
@@ -255,7 +255,7 @@ def caverna():
 
 # ---- I: a frase-semente no papel
 def frase():
-    b=[text(380,22,"A frase-semente vai para o papel",15,700)]
+    b=[text(380,22,"A frase-semente (seed phrase) vai para o papel",15,700)]
     b.append(rect(40,42,400,236,BG,PRI,10,None,2))
     b.append(text(240,68,"24 palavras, na ordem certa",13.5,700))
     for i in range(24):
@@ -266,7 +266,7 @@ def frase():
         b.append(f'<circle cx="{cx}" cy="{cy}" r="12" style="fill:{PRI if ok else BG};stroke:{PRI};stroke-width:2"/>')
         b.append(f'<path d="M{cx-5} {cy} L{cx-1} {cy+4} L{cx+6} {cy-4}" style="fill:none;stroke:{PRIT};stroke-width:2.2"/>' if ok else f'<path d="M{cx-4} {cy-4} L{cx+4} {cy+4} M{cx+4} {cy-4} L{cx-4} {cy+4}" style="fill:none;stroke:{PRI};stroke-width:2.2"/>')
         b.append(text(510,y+24,t,13.5,700,FG,"start")); b.append(text(510,y+43,sub,12,400,FG2,"start"))
-    return svg(760,296,"A frase-semente vai para o papel","Uma folha de papel com 24 linhas numeradas e em branco, onde a pessoa anota as palavras na ordem certa. Ao lado, quatro cuidados: anotar em papel, guardar em lugar seguro, não tirar foto nem print e nunca mostrar a ninguém.",b,"frase")
+    return svg(760,296,"A frase-semente (seed phrase) vai para o papel","Uma folha de papel com 24 linhas numeradas e em branco, onde a pessoa anota as palavras na ordem certa. Ao lado, quatro cuidados: anotar em papel, guardar em lugar seguro, não tirar foto nem print e nunca mostrar a ninguém.",b,"frase")
 
 files={"frase-semente.svg":frase(),"caderno-praca.svg":caderno(),"cartao-e-carta.svg":correio(),"caverna.svg":caverna(),"pools.svg":pools(),"escada-chaves.svg":chaves(),"quem-ve-o-que.svg":visivel(),"caminho-decisao.svg":decisao(),"caminho-transacao.svg":caminho()}
 for n,s in files.items():

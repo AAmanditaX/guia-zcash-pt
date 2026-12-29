@@ -75,7 +75,7 @@ O **ZCAP** é o painel de pessoas da comunidade que opina nas consultas e elege 
 
 Grupos abertos também atraem golpistas. Estas regras valem para qualquer canal:
 
-- **Ninguém da comunidade vai pedir a sua frase-semente.** Nem suporte, nem moderação, nem equipe de carteira.
+- **Ninguém da comunidade vai pedir a sua frase-semente (*seed phrase*).** Nem suporte, nem moderação, nem equipe de carteira.
 - **Desconfie de mensagens privadas** que oferecem ajuda, investimento ou prêmio, principalmente logo depois de você fazer uma pergunta em público.
 - **Entre pelos links oficiais.** Existem perfis e grupos falsos com nomes parecidos.
 - **Proteja a sua privacidade.** Não conte quanto ZEC você tem nem publique dados pessoais.

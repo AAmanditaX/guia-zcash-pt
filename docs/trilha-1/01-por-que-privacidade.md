@@ -21,7 +21,7 @@ Existe uma confusão comum: achar que quem defende privacidade tem algo a escond
 
 Você fecha a porta do banheiro. Você não está cometendo crime algum, só não quer que ninguém assista. Você fecha as cortinas de casa à noite. Você não conta seu salário para qualquer pessoa na rua.
 
-**Segredo** é esconder algo errado. **Privacidade** é decidir quem pode ver o quê, e quando. É escolha, não culpa.
+Privacidade é poder escolher quem tem acesso a informações sobre você. Querer preservar essa escolha não significa ter feito algo errado.
 
 ## O que pode dar errado quando tudo é visível
 

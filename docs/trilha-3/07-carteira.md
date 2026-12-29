@@ -69,7 +69,7 @@ Outro ponto que vale comparar é o que a **equipe da carteira** recebe sobre o s
 
 | Carteira | O que a equipe recebe, segundo o projeto |
 |---|---|
-| **Noir** | A versão de 13 de dezembro de 2026 passou a enviar estatísticas de uso **por padrão**. Segundo a política de privacidade, elas podem incluir valores de transações, taxas e saldos, inclusive os protegidos, mas não endereços, chaves ou a frase-semente. **Dá para desligar** em *Settings > Security & Privacy* (Configurações > Segurança e Privacidade). |
+| **Noir** | A versão de 13 de dezembro de 2026 passou a enviar estatísticas de uso **por padrão**. Segundo a política de privacidade, elas podem incluir valores de transações, taxas e saldos, inclusive os protegidos, mas não endereços, chaves ou a frase-semente (*seed phrase*). **Dá para desligar** em *Settings > Security & Privacy* (Configurações > Segurança e Privacidade). |
 | **Vizor** | Diz não usar ferramentas de estatísticas, de publicidade nem de relatórios de falhas. Na App Store, declara que não coleta dados. |
 | **Zingo** | Na App Store, declara que não coleta dados. |
 | **Zkool** | Na App Store, declara que não coleta dados. |
@@ -108,16 +108,16 @@ Baixe pela loja oficial do seu celular (ou pelo site do projeto, no caso do comp
 
 ### 2. Crie uma carteira nova
 
-Ao abrir o aplicativo pela primeira vez, escolha a opção de **criar uma nova carteira**. O aplicativo vai gerar a sua **frase-semente**: uma sequência de palavras que funciona como chave-mestra da carteira.
+Ao abrir o aplicativo pela primeira vez, escolha a opção de **criar uma nova carteira**. O aplicativo vai gerar a sua **frase-semente** (*seed phrase*): uma sequência de palavras que funciona como chave-mestra da carteira.
 
-### 3. Guarde a frase-semente com muito cuidado
+### 3. Guarde a frase-semente (*seed phrase*) com muito cuidado {#3-guarde-a-frase-semente-com-muito-cuidado}
 
-Este é o passo mais importante do guia inteiro. Quem tem a frase-semente tem acesso ao dinheiro, e quem a perde pode perder a carteira para sempre.
+Este é o passo mais importante do guia inteiro. Quem tem a frase-semente (*seed phrase*) tem acesso ao dinheiro, e quem a perde pode perder a carteira para sempre.
 
 - **Anote em papel**, com calma, na ordem certa e sem erros.
 - **Guarde em um lugar seguro**, de preferência em mais de uma cópia, em locais diferentes.
 - **Não tire foto nem print**, não salve em notas do celular, em e-mail ou em nuvem. Fotos costumam ser copiadas para a nuvem sem que a pessoa perceba.
-- **Nunca compartilhe**. Nenhuma carteira, suporte ou projeto sério pede a sua frase-semente.
+- **Nunca compartilhe**. Nenhuma carteira, suporte ou projeto sério pede a sua frase-semente (*seed phrase*).
 
 ### 4. Veja o seu endereço de recebimento
 
@@ -141,7 +141,7 @@ Cole o endereço de quem vai receber, confira os primeiros e os últimos caracte
 
 ## Uma regra de ouro
 
-Sua frase-semente é sua. Não existe uma central para recuperá-la, e é isso que dá autonomia sobre o seu dinheiro. Também é isso que torna o cuidado indispensável.
+Sua frase-semente (*seed phrase*) é sua. Não existe uma central para recuperá-la, e é isso que dá autonomia sobre o seu dinheiro. Também é isso que torna o cuidado indispensável.
 
 ## E agora?
 

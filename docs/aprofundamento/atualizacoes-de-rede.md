@@ -74,7 +74,7 @@ Três cuidados valem para qualquer caso:
 - **Atualize a carteira antes de tudo.** Uma carteira desatualizada pode não reconhecer as regras novas.
 - **A passagem entre pools mostra a quantia.** Ao sair de uma pool e entrar em outra, o valor fica visível na blockchain, como explica a página [Pools: onde o dinheiro fica](../trilha-5/12-pools.md).
     - **Algumas carteiras têm uma proteção extra para essa etapa.** A quantia continua visível, mas elas escondem o seu **endereço de internet (IP)**, para que ninguém consiga ligar aquele valor a você. A **Zodl** usa a rede **Tor** nessa camada de proteção da migração, e a **Zingo** usa a **Nym Mixnet**. A **Noir** também protege a saída da Orchard, com o **ZeroIndexer**. A comparação completa está em [Carteira, passo a passo](../trilha-3/07-carteira.md#troca-de-moedas-e-protecao-do-ip).
-- **Ninguém precisa da sua frase-semente para migrar.** A migração é feita dentro da sua própria carteira. Quem pedir a frase, oferecer ajuda por mensagem privada ou prometer "recuperar" saldo é golpista. Veja a página [Segurança e golpes](../trilha-3/09-seguranca.md).
+- **Ninguém precisa da sua frase-semente (*seed phrase*) para migrar.** A migração é feita dentro da sua própria carteira. Quem pedir a frase, oferecer ajuda por mensagem privada ou prometer "recuperar" saldo é golpista. Veja a página [Segurança e golpes](../trilha-3/09-seguranca.md).
 
 !!! warning "Saldo na Sprout"
     A Sprout deixou de aceitar valores novos em 2020, com a Canopy, mas o saldo que estava nela podia sair até a NU7, em novembro de 2026. Se você acha que ainda tem ZEC na Sprout, procure as fontes oficiais e a comunidade no Fórum, e **desconfie de qualquer serviço que prometa recuperar esse saldo**.

@@ -69,7 +69,7 @@ Um nome antigo em um tutorial pode levar você ao lugar errado. Estes são os ca
 - **Nighthawk** e **Zecwallet Lite:** o código foi arquivado, ou seja, não recebe mais atualizações.
 
 !!! warning "Usa uma dessas?"
-    Não apague o aplicativo antes de conferir se você tem a **frase-semente** guardada. É com ela que se recupera o saldo em outra carteira. Digite a frase somente dentro da carteira nova, baixada do site oficial, e nunca em um site ou em uma conversa. Veja a página [Segurança e golpes](../trilha-3/09-seguranca.md).
+    Não apague o aplicativo antes de conferir se você tem a **frase-semente** (*seed phrase*) guardada. É com ela que se recupera o saldo em outra carteira. Digite a frase somente dentro da carteira nova, baixada do site oficial, e nunca em um site ou em uma conversa. Veja a página [Segurança e golpes](../trilha-3/09-seguranca.md).
 
 ## Para vender e receber
 
