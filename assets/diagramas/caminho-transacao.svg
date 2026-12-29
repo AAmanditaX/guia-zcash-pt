@@ -1,0 +1,62 @@
+<svg viewBox="0 0 760 294" width="100%" role="img" aria-labelledby="caminho-t caminho-d" xmlns="http://www.w3.org/2000/svg" style="height:auto;display:block;margin:0 auto">
+<title id="caminho-t">O caminho de um envio blindado na Zcash</title>
+<desc id="caminho-d">Seis etapas em sequência: a carteira monta o envio e a prova no aparelho; um servidor de dados (lightwalletd ou Zaino) repassa ao nó; o nó Zebra confere e coloca na fila; outros nós da rede recebem e conferem; quem minera inclui o envio em um bloco, a cada 25 segundos em média; a carteira de quem recebe reconhece o pagamento com a chave. Uma faixa lembra que o valor e os endereços seguem lacrados, mas o servidor de dados pode ver o endereço IP de quem envia.</desc>
+<text x="380" y="22" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">O caminho de um envio blindado</text>
+<rect x="10" y="44" width="112" height="158" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="66.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="66.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">1</text>
+<text x="66.0" y="110" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Carteira</text>
+<text x="66.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Monta o envio e</text>
+<text x="66.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">a prova no seu</text>
+<text x="66.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">aparelho</text>
+<path d="M123 123 L130 123" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M128 118 L134 123 L128 128 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="135" y="44" width="112" height="158" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="191.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="191.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">2</text>
+<text x="191.0" y="110" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Servidor</text>
+<text x="191.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">lightwalletd ou</text>
+<text x="191.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Zaino repassa</text>
+<text x="191.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">ao nó</text>
+<path d="M248 123 L255 123" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M253 118 L259 123 L253 128 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="260" y="44" width="112" height="158" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="316.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="316.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">3</text>
+<text x="316.0" y="110" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Nó</text>
+<text x="316.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">O Zebra confere</text>
+<text x="316.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">e põe na fila</text>
+<text x="316.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">(mempool)</text>
+<path d="M373 123 L380 123" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M378 118 L384 123 L378 128 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="385" y="44" width="112" height="158" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="441.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="441.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">4</text>
+<text x="441.0" y="110" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Rede</text>
+<text x="441.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Outros nós</text>
+<text x="441.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">recebem e</text>
+<text x="441.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">conferem também</text>
+<path d="M498 123 L505 123" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M503 118 L509 123 L503 128 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="510" y="44" width="112" height="158" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="566.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="566.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">5</text>
+<text x="566.0" y="110" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Bloco</text>
+<text x="566.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Quem minera</text>
+<text x="566.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">inclui o envio,</text>
+<text x="566.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">a cada 25 s em</text>
+<text x="566.0" y="182" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">média</text>
+<path d="M623 123 L630 123" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M628 118 L634 123 L628 128 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="635" y="44" width="112" height="158" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="691.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="691.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">6</text>
+<text x="691.0" y="110" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Quem recebe</text>
+<text x="691.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">A carteira</text>
+<text x="691.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">reconhece o</text>
+<text x="691.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">pagamento com a</text>
+<text x="691.0" y="182" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">chave</text>
+<rect x="10" y="222" width="740" height="58" rx="10" style="fill:var(--md-code-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1.5"/>
+<text x="380" y="246" text-anchor="middle" style="font-size:13.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Em todo o caminho, o valor e os endereços seguem lacrados.</text>
+<text x="380" y="266" text-anchor="middle" style="font-size:12.5px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">O servidor de dados, porém, pode ver de onde a conexão veio: o seu endereço IP.</text>
+</svg>

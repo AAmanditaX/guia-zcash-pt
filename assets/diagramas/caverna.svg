@@ -1,0 +1,64 @@
+<svg viewBox="0 0 760 384" width="100%" role="img" aria-labelledby="caverna-t caverna-d" xmlns="http://www.w3.org/2000/svg" style="height:auto;display:block;margin:0 auto">
+<title id="caverna-t">A caverna de Ali Babá em três passos</title>
+<desc id="caverna-d">Uma caverna em forma de anel, com a entrada embaixo e uma porta em cima, que separa o lado A do lado B. No passo 1, Peggy entra por um dos lados sem que Victor veja qual. No passo 2, Victor grita por qual lado ela deve sair. No passo 3, Peggy atravessa a porta com a palavra secreta e sai pelo lado pedido. Quem não sabe a palavra acerta só metade das vezes; depois de 20 rodadas certas, Victor se convence sem ter ouvido a palavra.</desc>
+<text x="380" y="22" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">A caverna de Ali Babá</text>
+<rect x="10" y="38" width="240" height="262" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1.5"/>
+<circle cx="130" cy="122" r="50" style="fill:none;stroke:var(--md-default-fg-color--light);stroke-width:31"/>
+<rect x="114.5" y="172" width="31" height="36" rx="0" style="fill:var(--md-default-fg-color--light);stroke:var(--md-default-fg-color--light);stroke-width:0"/>
+<circle cx="130" cy="122" r="50" style="fill:none;stroke:var(--md-code-bg-color);stroke-width:27"/>
+<rect x="116.5" y="168" width="27" height="41" rx="0" style="fill:var(--md-code-bg-color);stroke:var(--md-code-bg-color);stroke-width:0"/>
+<rect x="126.5" y="58.5" width="7" height="27" rx="1" style="fill:var(--md-primary-fg-color);stroke:var(--md-primary-fg-color);stroke-width:0"/>
+<text x="130" y="113" text-anchor="middle" style="font-size:11.5px;font-weight:600;fill:var(--md-default-fg-color);font-family:inherit">porta</text>
+<text x="44" y="126" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">A</text>
+<text x="216" y="126" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">B</text>
+<circle cx="80" cy="114.58" r="5.58" style="fill:var(--md-primary-fg-color)"/><path d="M70.7 134.42 L70.7 131.32 A9.3 9.3 0 0 1 89.3 131.32 L89.3 134.42 Z" style="fill:var(--md-primary-fg-color)"/>
+<circle cx="192" cy="196.75" r="6.75" style="fill:var(--md-default-fg-color--light)"/><path d="M180.75 220.75 L180.75 217.0 A11.25 11.25 0 0 1 203.25 217.0 L203.25 220.75 Z" style="fill:var(--md-default-fg-color--light)"/>
+<text x="192" y="186" text-anchor="middle" style="font-size:11.5px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Victor</text>
+<text x="68" y="198" text-anchor="middle" style="font-size:11.5px;font-weight:600;fill:var(--md-default-fg-color);font-family:inherit">Peggy</text>
+<path d="M70 186 L78 138" style="fill:none;stroke:var(--md-primary-fg-color);stroke-width:1.2" stroke-dasharray="3 3"/>
+<circle cx="32" cy="60" r="12" style="fill:var(--md-primary-fg-color)"/>
+<text x="32" y="64.5" text-anchor="middle" style="font-size:13px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">1</text>
+<text x="130" y="250" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Peggy entra</text>
+<text x="130" y="270" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Victor não vê qual lado</text>
+<text x="130" y="286" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">ela escolheu.</text>
+<rect x="260" y="38" width="240" height="262" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1.5"/>
+<circle cx="380" cy="122" r="50" style="fill:none;stroke:var(--md-default-fg-color--light);stroke-width:31"/>
+<rect x="364.5" y="172" width="31" height="36" rx="0" style="fill:var(--md-default-fg-color--light);stroke:var(--md-default-fg-color--light);stroke-width:0"/>
+<circle cx="380" cy="122" r="50" style="fill:none;stroke:var(--md-code-bg-color);stroke-width:27"/>
+<rect x="366.5" y="168" width="27" height="41" rx="0" style="fill:var(--md-code-bg-color);stroke:var(--md-code-bg-color);stroke-width:0"/>
+<rect x="376.5" y="58.5" width="7" height="27" rx="1" style="fill:var(--md-primary-fg-color);stroke:var(--md-primary-fg-color);stroke-width:0"/>
+<text x="380" y="113" text-anchor="middle" style="font-size:11.5px;font-weight:600;fill:var(--md-default-fg-color);font-family:inherit">porta</text>
+<text x="294" y="126" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">A</text>
+<text x="466" y="126" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">B</text>
+<circle cx="330" cy="114.58" r="5.58" style="fill:var(--md-primary-fg-color)"/><path d="M320.7 134.42 L320.7 131.32 A9.3 9.3 0 0 1 339.3 131.32 L339.3 134.42 Z" style="fill:var(--md-primary-fg-color)"/>
+<circle cx="380" cy="194.75" r="6.75" style="fill:var(--md-default-fg-color--light)"/><path d="M368.75 218.75 L368.75 215.0 A11.25 11.25 0 0 1 391.25 215.0 L391.25 218.75 Z" style="fill:var(--md-default-fg-color--light)"/>
+<rect x="402" y="184" width="78" height="26" rx="13" style="fill:var(--md-primary-fg-color);stroke:var(--md-primary-fg-color);stroke-width:1"/>
+<text x="441" y="201.5" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">Lado B!</text>
+<path d="M405 192 L394 198 L405 203 Z" style="fill:var(--md-primary-fg-color)"/>
+<circle cx="282" cy="60" r="12" style="fill:var(--md-primary-fg-color)"/>
+<text x="282" y="64.5" text-anchor="middle" style="font-size:13px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">2</text>
+<text x="380" y="250" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Victor grita um lado</text>
+<text x="380" y="270" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Ele escolhe na hora,</text>
+<text x="380" y="286" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">sem avisar antes.</text>
+<rect x="510" y="38" width="240" height="262" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1.5"/>
+<circle cx="630" cy="122" r="50" style="fill:none;stroke:var(--md-default-fg-color--light);stroke-width:31"/>
+<rect x="614.5" y="172" width="31" height="36" rx="0" style="fill:var(--md-default-fg-color--light);stroke:var(--md-default-fg-color--light);stroke-width:0"/>
+<circle cx="630" cy="122" r="50" style="fill:none;stroke:var(--md-code-bg-color);stroke-width:27"/>
+<rect x="616.5" y="168" width="27" height="41" rx="0" style="fill:var(--md-code-bg-color);stroke:var(--md-code-bg-color);stroke-width:0"/>
+<rect x="626.5" y="58.5" width="7" height="27" rx="1" style="fill:var(--md-primary-fg-color);stroke:var(--md-primary-fg-color);stroke-width:0"/>
+<text x="630" y="113" text-anchor="middle" style="font-size:11.5px;font-weight:600;fill:var(--md-default-fg-color);font-family:inherit">porta</text>
+<text x="544" y="126" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">A</text>
+<text x="716" y="126" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">B</text>
+<path d="M580 122 A50 50 0 1 1 650 167.8" style="fill:none;stroke:var(--md-primary-fg-color);stroke-width:2.5" stroke-dasharray="5 4"/>
+<path d="M655 158 L642 171 L660 173 Z" style="fill:var(--md-primary-fg-color)"/>
+<circle cx="630" cy="190.75" r="6.75" style="fill:var(--md-primary-fg-color)"/><path d="M618.75 214.75 L618.75 211.0 A11.25 11.25 0 0 1 641.25 211.0 L641.25 214.75 Z" style="fill:var(--md-primary-fg-color)"/>
+<circle cx="692" cy="196.75" r="6.75" style="fill:var(--md-default-fg-color--light)"/><path d="M680.75 220.75 L680.75 217.0 A11.25 11.25 0 0 1 703.25 217.0 L703.25 220.75 Z" style="fill:var(--md-default-fg-color--light)"/>
+<circle cx="532" cy="60" r="12" style="fill:var(--md-primary-fg-color)"/>
+<text x="532" y="64.5" text-anchor="middle" style="font-size:13px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">3</text>
+<text x="630" y="250" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Peggy sai por ali</text>
+<text x="630" y="270" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Se preciso, ela abre a porta</text>
+<text x="630" y="286" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">com a palavra secreta.</text>
+<rect x="10" y="314" width="740" height="58" rx="10" style="fill:var(--md-code-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1.5"/>
+<text x="380" y="338" text-anchor="middle" style="font-size:13.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Quem não sabe a palavra acerta metade das vezes, só na sorte.</text>
+<text x="380" y="358" text-anchor="middle" style="font-size:12.5px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Depois de 20 rodadas certas, Victor se convence, sem nunca ter ouvido a palavra.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg viewBox="0 0 760 286" width="100%" role="img" aria-labelledby="decisao-t decisao-d" xmlns="http://www.w3.org/2000/svg" style="height:auto;display:block;margin:0 auto">
+<title id="decisao-t">O caminho de uma mudança na Zcash</title>
+<desc id="decisao-d">Cinco etapas em sequência: proposta (ZIP), debate no fórum e no GitHub, sinais por votações consultivas, implementação do software e ativação em uma atualização de rede. Uma faixa lembra que as votações informam a decisão, mas a mudança só vale com uma ZIP e uma atualização de rede.</desc>
+<text x="380" y="22" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Do debate à rede: o caminho de uma mudança</text>
+<rect x="10" y="44" width="138" height="150" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="79.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="79.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">1</text>
+<text x="79.0" y="110" text-anchor="middle" style="font-size:15.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Proposta</text>
+<text x="79.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">ZIP em rascunho,</text>
+<text x="79.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">publicada para</text>
+<text x="79.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">todos lerem</text>
+<path d="M149 119 L159 119" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M155 113 L161 119 L155 125 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="160" y="44" width="138" height="150" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="229.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="229.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">2</text>
+<text x="229.0" y="110" text-anchor="middle" style="font-size:15.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Debate</text>
+<text x="229.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Fórum e GitHub:</text>
+<text x="229.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">perguntas, críticas</text>
+<text x="229.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">e revisões</text>
+<path d="M299 119 L309 119" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M305 113 L311 119 L305 125 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="310" y="44" width="138" height="150" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="379.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="379.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">3</text>
+<text x="379.0" y="110" text-anchor="middle" style="font-size:15.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Sinais</text>
+<text x="379.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Votações</text>
+<text x="379.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">consultivas:</text>
+<text x="379.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">painéis e</text>
+<text x="379.0" y="182" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">coinholders</text>
+<path d="M449 119 L459 119" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M455 113 L461 119 L455 125 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="460" y="44" width="138" height="150" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="529.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="529.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">4</text>
+<text x="529.0" y="110" text-anchor="middle" style="font-size:15.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Software</text>
+<text x="529.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Equipes implementam</text>
+<text x="529.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">e publicam as</text>
+<text x="529.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">versões</text>
+<path d="M599 119 L609 119" style="stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<path d="M605 113 L611 119 L605 125 Z" style="fill:var(--md-primary-fg-color)"/>
+<rect x="610" y="44" width="138" height="150" rx="12" style="fill:var(--md-default-bg-color);stroke:var(--md-primary-fg-color);stroke-width:2"/>
+<circle cx="679.0" cy="72" r="14" style="fill:var(--md-primary-fg-color)"/>
+<text x="679.0" y="77" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--md-primary-bg-color);font-family:inherit">5</text>
+<text x="679.0" y="110" text-anchor="middle" style="font-size:15.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Ativação</text>
+<text x="679.0" y="134" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">Atualização de rede</text>
+<text x="679.0" y="150" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">(NU) em data</text>
+<text x="679.0" y="166" text-anchor="middle" style="font-size:12px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">combinada</text>
+<rect x="10" y="214" width="740" height="58" rx="10" style="fill:var(--md-code-bg-color);stroke:var(--md-default-fg-color--lighter);stroke-width:1.5"/>
+<text x="380" y="238" text-anchor="middle" style="font-size:13.5px;font-weight:700;fill:var(--md-default-fg-color);font-family:inherit">Não existe voto que altere a rede sozinho.</text>
+<text x="380" y="258" text-anchor="middle" style="font-size:12.5px;font-weight:400;fill:var(--md-default-fg-color--light);font-family:inherit">As votações informam a decisão. Para valer, a mudança precisa de uma ZIP e de uma atualização de rede.</text>
+</svg>
